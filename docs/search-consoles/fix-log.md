@@ -5,6 +5,8 @@ Newest entry first. One section per issue. Not a page: `docusaurus.config.ts` ex
 
 ## projects-finalization-record#2 (docs home, B) for eatthis-docs · 2026-12-18 · commit: (filled by the commit that ships this entry)
 
+Status: live-verified 2026-12-18 (commit `4151f22`, gh-pages `ed27aa1`). `/`, `/ecosystem/` and `sitemap.xml` byte-identical to `build/`; build has zero warnings and no local paths in client JS; rendered live at 1440 and 390, no overflow, no errors; IndexNow 200 (47 URLs).
+
 Status: **built, deploy pending (main session)**. `eat-this-docs#1` has no open boxes; this entry answers the docs-home standard and
 cross-linking of `aoneahsan/projects-finalization-record#2` (the docs home is indexed; it was 135 words in `<main>`).
 
