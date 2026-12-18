@@ -10,6 +10,8 @@
  * - The home page carries the Yandex ownership meta (eat-this-docs#1 box 1).
  * - Every `sitemap.xml` URL is slashed, exists in the output, and is linked from at least two other pages.
  * - Every redirect stub the site keeps (`REDIRECTS`) exists and lands on a page that exists (SA-P31).
+ * - The home meets the docs-home standard and every page carries "More from Zaions", every word visible
+ *   (projects-finalization-record#2, owner rule 2026-12-18: no crawler-only content).
  */
 import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
@@ -23,6 +25,41 @@ export const REDIRECTS: ReadonlyArray<readonly [string, string]> = [['/docs/deve
 const count = (html: string, pattern: RegExp): number => html.match(pattern)?.length ?? 0;
 const isRedirectPage = (html: string): boolean => /http-equiv=["']?refresh/i.test(html);
 const servedFile = (outDir: string, route: string): string => path.join(outDir, route.replace(/^\/|\/$/g, ''), 'index.html');
+
+const SVG = new Set(['svg', 'path', 'g', 'circle', 'rect', 'use', 'line', 'polyline', 'polygon', 'symbol']);
+const VOID = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr']);
+const HIDING = /(?:^|\s)(?:hidden|inert)(?:[\s=/]|$)|aria-hidden=["']?true|style=["'][^"']*(?:display\s*:\s*none|visibility\s*:\s*hidden)/i;
+
+/**
+ * No crawler-only words (owner rule 2026-12-18): the page's `<main>` may not sit inside, or wrap words in, a
+ * `<noscript>`, `<template>`, `hidden`, `inert`, `aria-hidden="true"` or inline `display: none` container.
+ *
+ * @param html - a built page
+ * @returns one line per hiding container found
+ */
+export function hiddenWordProblems(html: string): string[] {
+  const at = html.search(/<main[\s>]/);
+  if (at < 0) return [];
+  const stack: {name: string; attrs: string}[] = [];
+  const before = html.slice(0, at).replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, '');
+  for (const [, close, raw = '', attrs = ''] of before.matchAll(/<(\/?)([a-zA-Z][\w-]*)([^>]*)>/g)) {
+    const name = raw.toLowerCase();
+    if (close) { const i = stack.map((o) => o.name).lastIndexOf(name); if (i >= 0) stack.length = i; }
+    else if (!VOID.has(name) && !attrs.trim().endsWith('/')) stack.push({name, attrs});
+  }
+  const hides = (name: string, attrs: string): boolean => name === 'noscript' || name === 'template' || HIDING.test(attrs);
+  const problems = stack.filter((o) => hides(o.name, o.attrs)).map((o) => `main sits inside <${o.name}${o.attrs}>`);
+  const end = html.indexOf('</main>', at);
+  for (const [, slash, raw = '', attrs = ''] of html.slice(at, end < 0 ? undefined : end).matchAll(/<(\/?)([a-zA-Z][\w-]*)([^>]*)>/g)) {
+    // Icons carry no words, so an aria-hidden <svg> is fine.
+    if (!slash && !SVG.has(raw.toLowerCase()) && hides(raw.toLowerCase(), attrs)) problems.push(`main wraps words in <${raw}${attrs}>`);
+  }
+  return problems;
+}
+
+/** Visible words of an element's HTML: tags, scripts, styles and svg out. */
+const words = (html: string): number => html.replace(/<(script|style|svg|noscript)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').split(/\s+/).filter(Boolean).length;
+const OWN_HOST = /(^|\.)(aoneahsan\.com|zaions\.com|trizlink\.com)$|^(www\.npmjs\.com|github\.com)$/;
 
 function htmlFiles(dir: string, base = dir): string[] {
   return readdirSync(dir, {withFileTypes: true}).flatMap((entry) => {
@@ -99,10 +136,48 @@ export function siteProblems(outDir: string, config: string): string[] {
     else if (!existsSync(servedFile(outDir, route))) problems.push(`sitemap: ${loc} has no page in the output`);
     else if (route !== '/' && (inbound.get(route)?.size ?? 0) < 2) problems.push(`sitemap: ${loc} is linked from fewer than 2 pages`);
   }
+  problems.push(...homeAndShowcaseProblems(pages));
   for (const [from, to] of REDIRECTS) {
     const file = servedFile(outDir, from);
     if (!existsSync(file) || !isRedirectPage(readFileSync(file, 'utf8'))) problems.push(`redirect ${from} → ${to} was not written`);
     if (!existsSync(servedFile(outDir, to))) problems.push(`redirect target ${to} has no page`);
+  }
+  return problems;
+}
+
+/**
+ * The home-page standard and "More from Zaions" (projects-finalization-record#2 docs-home standard and (B), 2026-12-18).
+ *
+ * @param pages - every built page by its file
+ * @returns the problems found
+ */
+export function homeAndShowcaseProblems(pages: ReadonlyMap<string, string>): string[] {
+  const problems: string[] = [];
+  const home = pages.get('index.html') ?? '';
+  const main = /<main[\s>][\s\S]*?<\/main>/.exec(home)?.[0] ?? '';
+  if (words(main) < 500) problems.push(`index.html: ${words(main)} visible words in <main>, under 500`);
+  const faq = [...home.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/g)].map((m) => { try { return JSON.parse(m[1] ?? '') as {'@type'?: string; mainEntity?: {name: string; acceptedAnswer: {text: string}}[]}; } catch { return {}; } }).find((j) => j['@type'] === 'FAQPage');
+  const n = faq?.mainEntity?.length ?? 0;
+  if (n < 4 || n > 6) problems.push(`index.html: FAQPage has ${n} questions, not 4 to 6`);
+  const text = main.replace(/<[^>]+>/g, '').replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+  for (const q of faq?.mainEntity ?? []) for (const s of [q.name, q.acceptedAnswer.text]) if (!text.includes(s)) problems.push(`index.html: FAQ text not on the page: ${s.slice(0, 40)}`);
+  if (!/<time datetime="\d{4}-\d{2}-\d{2}">/.test(main)) problems.push('index.html: no last-updated <time>');
+  if (!/BreadcrumbList/.test(home)) problems.push('index.html: no BreadcrumbList');
+  for (const href of ['https://eatthis.aoneahsan.com/', 'https://eatthis.aoneahsan.com/pricing', 'https://eatthis.aoneahsan.com/apps', 'https://aoneahsan.com/']) {
+    if (!new RegExp(`<a[^>]+href="${href.replace(/[./]/g, '\\$&')}"[^>]*>`).test(main)) problems.push(`index.html: no body link to ${href}`);
+  }
+  if (!pages.has('ecosystem/index.html')) problems.push('ecosystem/index.html is missing');
+  for (const [file, html] of pages) {
+    if (PAGE_EXCEPTIONS.has(file) || isRedirectPage(html)) continue;
+    problems.push(...hiddenWordProblems(html).map((p) => `${file}: ${p}`));
+    if (file === 'ecosystem/index.html') continue;
+    const block = /<section id="more-from-zaions"[\s\S]*?<\/section>/.exec(html)?.[0] ?? '';
+    const links = [...block.matchAll(/<a href="(https:\/\/[^"]+)"([^>]*)>/g)];
+    const hosts = new Set(links.map(([, href = '']) => new URL(href).host));
+    if (hosts.size < 8 || hosts.size > 12) problems.push(`${file}: "More from Zaions" links ${hosts.size} product hosts, not 8 to 12`);
+    if ([...hosts].some((h) => !OWN_HOST.test(h)) || links.some(([, , attrs = '']) => /nofollow|ugc|sponsored/.test(attrs))) problems.push(`${file}: a "More from Zaions" link is not ours or not followed`);
+    if (hosts.has('eatthis.aoneahsan.com')) problems.push(`${file}: "More from Zaions" lists Eat This itself`);
+    if (!/href="\/ecosystem\/"/.test(html)) problems.push(`${file}: no link to /ecosystem/`);
   }
   return problems;
 }

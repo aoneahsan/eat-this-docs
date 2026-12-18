@@ -3,6 +3,40 @@
 Newest entry first. One section per issue. Not a page: `docusaurus.config.ts` excludes `search-consoles/**`.
 `live-verified` is ours; `indexed` belongs to Google.
 
+## projects-finalization-record#2 (docs home, B) for eatthis-docs · 2026-12-18 · commit: (filled by the commit that ships this entry)
+
+Status: **built, deploy pending (main session)**. `eat-this-docs#1` has no open boxes; this entry answers the docs-home standard and
+cross-linking of `aoneahsan/projects-finalization-record#2` (the docs home is indexed; it was 135 words in `<main>`).
+
+| Box | SA | What was wrong (evidence) | Root fix (file:line) | Contract test | Live proof (command → result) |
+|---|---|---|---|---|---|
+| Docs home: 150-250 word unique intro | SA-P34 | `build/index.html` `<main>`: 135 words, the app's lead reworded | `src/pages/index.tsx`: an intro written for guide readers (why per serving, the 5% floor, the B12 line, sources, warning signs, who the guide is for) | `plugins/seo-contract.mts:154` (≥ 500 words in `<main>`) | `<main>` now 831 words |
+| Start here (3-5) / Popular guides (8-12) | SA-P34 | one "Start here" button | 4 numbered steps; 11 guides, each with its own front-matter line | as above | — |
+| FAQ 4-6 + FAQPage, last-updated | AI-05 | none | 6 questions shown and in FAQPage from one list; BreadcrumbList; `<time datetime="2026-12-18">`; "Built by Ahsan Mahmood at Zaions" (followed) | `seo-contract.mts:154` (4-6, every word on the page) | `curl -s https://eatthis-docs.aoneahsan.com/ \| grep -c FAQPage` → 1 |
+| Body links to product home, /pricing, download | SA-P22 | "Open the app" button only | "go to the Eat This web app", "See Eat This plans and prices", "Get Eat This" (`/apps`) in the body; footer App column and sidebar links (`docusaurus.config.ts:122`, `sidebars.ts:9-10`) | `seo-contract.mts:154` | grep the three hrefs on `/` |
+| "More from Zaions" on every page + `/ecosystem/` | SA-P22 | 1-2 of our hosts | `src/theme/Footer/index.tsx` (wrapper) renders `src/components/MoreFromZaions.tsx` (12 products, this guide's own lines, `src/data/ecosystem.ts`, roster commit 155f8cf) above the footer on every page but `/ecosystem/`; `src/pages/ecosystem.tsx` lists all 22 with CollectionPage JSON-LD; footer link | `seo-contract.mts:154` (8-12 of our hosts on every page, none `nofollow`, never Eat This, `/ecosystem/` linked) | `curl -s https://eatthis-docs.aoneahsan.com/guide/start/ \| grep -c more-from-zaions` → 1 |
+| Owner rule 2026-12-18 · no crawler-only words | — | (prevention) | `hiddenWordProblems` (`seo-contract.mts:40`) | runs on every page; planted `noscript`, `hidden`, `inert`, `aria-hidden`, `display:none` wrappers and a hidden `<p>` inside `<main>` each caught | — |
+
+Prevention gate: `plugins/seo-contract.mts` (`yarn build` → `yarn seo:contract`). On the pre-change build it reported 101 problems; after
+this pass: "the build passes".
+
+### Pending
+
+| Box | Why not done | Who | Next action |
+|---|---|---|---|
+| Publish to gh-pages, live proof, IndexNow | This pass never commits or deploys | main session | README `USE_SSH=true yarn deploy` or the worktree route in the root tracker's `docsDeployHowTo`; Retest below |
+| `/ecosystem/<id>` detail pages | Unique-angle copy for 22 products is a content batch | owner | as the app's fix-log |
+| Build warning "Cannot infer the update date for some files, as they are not tracked by git" | The new files (`src/pages/ecosystem.tsx` and the rest) are untracked until the main session commits them; it was absent on the clean HEAD build | main session | rebuild after the commit and confirm zero warnings |
+
+### Retest
+
+```
+curl -s https://eatthis-docs.aoneahsan.com/ | python3 -c "import re,sys;h=sys.stdin.read();m=re.search(r'<main[\s>][\s\S]*?</main>',h).group(0);print(len(re.sub(r'<[^>]+>',' ',m).split()))"   # ≥ 500
+curl -s https://eatthis-docs.aoneahsan.com/ | grep -c '"FAQPage"'
+curl -sI https://eatthis-docs.aoneahsan.com/ecosystem/ | head -1   # 200
+curl -s https://eatthis-docs.aoneahsan.com/sitemap.xml | grep -c '/ecosystem/<'   # 1
+```
+
 ## eat-this-docs#1 — eatthis: indexing issues found in Google/Bing/Yandex audit · 2026-11-27 · commit: (filled by the commit that ships this entry)
 
 Live-verified 2026-11-27 (IndexNow 200): Yandex meta present; `/guide/reminders` → 301 → 200; WebSite, Person, Organization and
