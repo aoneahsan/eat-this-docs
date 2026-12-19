@@ -19,6 +19,8 @@ import {fileURLToPath} from 'node:url';
 
 const SITE = 'https://eatthis-docs.aoneahsan.com';
 const PAGE_EXCEPTIONS = new Set(['404.html']);
+/** Eat This on the builder's portfolio, linked do-follow from the footer of every page. */
+const PROJECT_PAGE_URL = 'https://aoneahsan.com/projects/com.aoneahsan.eatthis';
 /** Old addresses kept as static redirect pages in `static/` (from → to). */
 export const REDIRECTS: ReadonlyArray<readonly [string, string]> = [['/docs/developers/', '/guide/developers/']];
 
@@ -101,6 +103,10 @@ export function pageProblems(html: string, file: string): string[] {
   for (const need of ['Person https://aoneahsan.com/#person', 'Organization https://zaions.com/#organization', `WebSite ${SITE}/#website`, 'SoftwareApplication https://eatthis.aoneahsan.com/#app offers:3']) {
     if (!types.includes(need)) problems.push(`publisher @graph lacks ${need}`);
   }
+  // Search-audit "raise indexing odds", part 3: every page links the aoneahsan.com project page, followed.
+  const projectLink = [...html.matchAll(/<a\s[^>]*>/g)].map(([anchor]) => anchor).find((anchor) => anchor.includes(`href="${PROJECT_PAGE_URL}"`) || anchor.includes(`href=${PROJECT_PAGE_URL}`));
+  if (!projectLink) problems.push('no link to the Eat This project page');
+  else if (/rel=["']?[^"'>]*(?:nofollow|ugc|sponsored)/.test(projectLink)) problems.push('the Eat This project page link is not followed');
   return problems.map((problem) => `${file}: ${problem}`);
 }
 
@@ -174,7 +180,7 @@ export function homeAndShowcaseProblems(pages: ReadonlyMap<string, string>): str
     const block = /<section id="more-from-zaions"[\s\S]*?<\/section>/.exec(html)?.[0] ?? '';
     const links = [...block.matchAll(/<a href="(https:\/\/[^"]+)"([^>]*)>/g)];
     const hosts = new Set(links.map(([, href = '']) => new URL(href).host));
-    if (hosts.size < 8 || hosts.size > 12) problems.push(`${file}: "More from Zaions" links ${hosts.size} product hosts, not 8 to 12`);
+    if (hosts.size < 15 || hosts.size > 20) problems.push(`${file}: "More from Zaions" links ${hosts.size} product hosts, not 15 to 20`);
     if ([...hosts].some((h) => !OWN_HOST.test(h)) || links.some(([, , attrs = '']) => /nofollow|ugc|sponsored/.test(attrs))) problems.push(`${file}: a "More from Zaions" link is not ours or not followed`);
     if (hosts.has('eatthis.aoneahsan.com')) problems.push(`${file}: "More from Zaions" lists Eat This itself`);
     if (!/href="\/ecosystem\/"/.test(html)) problems.push(`${file}: no link to /ecosystem/`);

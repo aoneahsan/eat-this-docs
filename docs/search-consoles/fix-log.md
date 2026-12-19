@@ -3,6 +3,22 @@
 Newest entry first. One section per issue. Not a page: `docusaurus.config.ts` excludes `search-consoles/**`.
 `live-verified` is ours; `indexed` belongs to Google.
 
+## 2026-12-19 — "More from Zaions" in the owner's order
+
+The vendored roster follows the owner's order of 2026-12-19 (`projects-finalization-record` commit `18807c9`). The band before the footer shows every product with a `mainOrder`, lowest number first, without this host's own product. `/ecosystem` shows every product, main ones first, then the rest by id. aoneahsan.com (button "Visit aoneahsan.com") and SlackVault joined the list, each with a line written for this site.
+
+The build's contract counts the band's followed product links, so a short or missing band stops the build. Retest: open the home page without scripts and compare the band with the roster's `mainOrder`.
+
+## 2026-12-19 — aoneahsan/eat-this-docs#1 (raise indexing odds, part 3): link to the aoneahsan.com project page
+
+**Why.** The search audit's "raise indexing odds" box asks that product, docs and the aoneahsan.com project page link each other both ways with descriptive anchors. The project page (`https://aoneahsan.com/projects/com.aoneahsan.eatthis`, 200) had no link back from the docs.
+
+**Fix.** Footer column "App": "The Eat This project page" (`docusaurus.config.ts:122`), so every page carries it, do-follow.
+
+**Contract.** `plugins/seo-contract.mts:23`, `:106-109` (chained after the build) requires the link on every page and refuses nofollow/ugc/sponsored. Removing it from `build/index.html` fails ("index.html: no link to the Eat This project page", exit 1); restored, "seo-contract: the build passes".
+
+**Live proof.** pending deploy (gh-pages).
+
 ## projects-finalization-record#2 (docs home, B) for eatthis-docs · 2026-12-18 · commit: (filled by the commit that ships this entry)
 
 Status: live-verified 2026-12-18 (commit `4151f22`, gh-pages `ed27aa1`). `/`, `/ecosystem/` and `sitemap.xml` byte-identical to `build/`; build has zero warnings and no local paths in client JS; rendered live at 1440 and 390, no overflow, no errors; IndexNow 200 (47 URLs).

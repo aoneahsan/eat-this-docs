@@ -16,7 +16,7 @@ export default function MoreFromZaions() {
             <li key={p.id} className="zaions-band__card">
               <p className="zaions-band__name">{p.name}</p>
               <p className="zaions-band__line">{p.line}</p>
-              <a href={p.liveUrl} target="_blank" rel="noopener">Visit {p.name} ↗</a>
+              <a href={p.liveUrl} target="_blank" rel="noopener">Visit {p.visitName ?? p.name} ↗</a>
             </li>
           ))}
         </ul>

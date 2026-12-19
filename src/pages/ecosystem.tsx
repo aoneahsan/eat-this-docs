@@ -25,7 +25,7 @@ export default function Ecosystem() {
               <h2>{p.name}</h2>
               <p style={{flex: 1}}>{p.line}</p>
               <p>
-                <a href={p.liveUrl} target="_blank" rel="noopener">Visit {p.name} ↗</a>
+                <a href={p.liveUrl} target="_blank" rel="noopener">Visit {p.visitName ?? p.name} ↗</a>
                 {p.docsUrl ? <a href={p.docsUrl} target="_blank" rel="noopener">{p.name} guide ↗</a> : null}
               </p>
             </li>
