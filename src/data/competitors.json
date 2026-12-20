@@ -1,7 +1,7 @@
 {
   "product": "Eat This",
   "variant": "product",
-  "lastChecked": "2026-11-16",
+  "lastChecked": "2026-12-20",
   "productLines": [
     {
       "key": "food-apps",
@@ -86,7 +86,7 @@
       "line": "food-apps",
       "officialUrl": "https://www.myfitnesspal.com",
       "whatItIs": "A food diary for nutrition, weight and exercise, with scanning and macro goals in Premium.",
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-20",
       "prices": [
         {
           "plan": "Free",
@@ -95,7 +95,7 @@
           "period": null,
           "note": "Nutrition, weight and exercise tracking",
           "source": "https://www.myfitnesspal.com/premium",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         {
           "plan": "Premium",
@@ -104,7 +104,7 @@
           "period": "month",
           "note": null,
           "source": "https://www.myfitnesspal.com/premium",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         {
           "plan": "Premium",
@@ -113,7 +113,7 @@
           "period": "year",
           "note": "The page calls this 57% savings over monthly",
           "source": "https://www.myfitnesspal.com/premium",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       ],
       "features": {
@@ -129,7 +129,7 @@
         "compare-foods": {
           "status": "partial",
           "source": "https://www.myfitnesspal.com/premium",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "Food Insights & Comparison is a Premium feature"
         },
         "named-sources": {
@@ -141,12 +141,12 @@
         "food-diary": {
           "status": "yes",
           "source": "https://www.myfitnesspal.com/premium",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         "barcode": {
           "status": "partial",
           "source": "https://www.myfitnesspal.com/premium",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "Barcode Scan is a Premium feature"
         }
       },
@@ -160,6 +160,10 @@
         {
           "on": "2026-11-16",
           "what": "Rechecked; no change"
+        },
+        {
+          "on": "2026-12-20",
+          "what": "Rechecked; no change"
         }
       ]
     },
@@ -169,7 +173,7 @@
       "line": "food-apps",
       "officialUrl": "https://cronometer.com",
       "whatItIs": "A detailed nutrient tracker that logs vitamins and minerals as well as calories.",
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-20",
       "prices": [
         {
           "plan": "Basic",
@@ -178,7 +182,7 @@
           "period": "month",
           "note": null,
           "source": "https://cronometer.com/gold/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         {
           "plan": "Gold",
@@ -187,7 +191,7 @@
           "period": "month",
           "note": "Billed monthly",
           "source": "https://cronometer.com/gold/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         {
           "plan": "Gold",
@@ -196,14 +200,14 @@
           "period": "year",
           "note": "Shown as $4.99 a month, billed annually",
           "source": "https://cronometer.com/gold/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       ],
       "features": {
         "nutrient-picks": {
           "status": "partial",
           "source": "https://cronometer.com/gold/",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "Food Suggestions and Oracle Nutrient Search are Gold features"
         },
         "three-tiers": {
@@ -224,16 +228,16 @@
         "food-diary": {
           "status": "yes",
           "source": "https://cronometer.com/gold/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         "barcode": {
           "status": "yes",
           "source": "https://cronometer.com/gold/",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "In Basic and Gold"
         }
       },
-      "strongerThere": "Choose Cronometer if you want to log what you eat and see your daily totals for more than 80 nutrients.",
+      "strongerThere": "Choose Cronometer if you want to log what you eat and see your daily totals for up to 95 nutrients.",
       "strongerHere": "Choose Eat This if you want the best food for one nutrient named straight away, a cheap pick beside it, and no logging.",
       "changeLog": [
         {
@@ -243,6 +247,10 @@
         {
           "on": "2026-11-16",
           "what": "Rechecked; no change"
+        },
+        {
+          "on": "2026-12-20",
+          "what": "Prices unchanged; the Gold page now says Basic tracks up to 95 nutrients, so our line says 95 where it said more than 80"
         }
       ]
     },
@@ -252,7 +260,7 @@
       "line": "food-apps",
       "officialUrl": "https://www.mynetdiary.com",
       "whatItIs": "A calorie and nutrition tracker with a food database checked by its staff.",
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-20",
       "prices": [
         {
           "plan": "Premium",
@@ -261,7 +269,7 @@
           "period": "year",
           "note": "The page puts it at $5 a month",
           "source": "https://www.mynetdiary.com/upgrade-to-mynetdiary-maximum.html",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         {
           "plan": "Premium Plus",
@@ -270,14 +278,14 @@
           "period": null,
           "note": "Adds AI Coach, meal suggestions, menu scan and voice logging; monthly, annual and lifetime options are shown in the app, with no price on the pages we checked",
           "source": "https://www.mynetdiary.com/premium-plus-and-plateai.html",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       ],
       "features": {
         "nutrient-picks": {
           "status": "partial",
           "source": "https://www.mynetdiary.com/",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "AI Menu Scan picks and swaps are in Premium Plus"
         },
         "three-tiers": {
@@ -298,12 +306,12 @@
         "food-diary": {
           "status": "yes",
           "source": "https://www.mynetdiary.com/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         "barcode": {
           "status": "yes",
           "source": "https://www.mynetdiary.com/",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "Free"
         }
       },
@@ -317,6 +325,10 @@
         {
           "on": "2026-11-16",
           "what": "Added the Premium Plus tier"
+        },
+        {
+          "on": "2026-12-20",
+          "what": "Rechecked; no change"
         }
       ]
     },
@@ -326,16 +338,16 @@
       "line": "food-apps",
       "officialUrl": "https://www.yazio.com",
       "whatItIs": "A calorie counter with photo and barcode logging, recipes and fasting timers.",
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-20",
       "prices": [
         {
           "plan": "Yazio Pro",
           "amount": null,
           "currency": null,
           "period": null,
-          "note": "Bought in the app or on the website; no price on the pages we checked",
-          "source": "https://help.yazio.com/hc/en-us/articles/208127729-How-can-I-purchase-Yazio-Pro",
-          "checkedOn": "2026-11-16"
+          "note": "Named as the paid plan; no price on the pages we checked",
+          "source": "https://www.yazio.com/en/yazio-vs-myfitnesspal",
+          "checkedOn": "2026-12-20"
         }
       ],
       "features": {
@@ -360,12 +372,12 @@
         "food-diary": {
           "status": "yes",
           "source": "https://www.yazio.com/en",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         "barcode": {
           "status": "yes",
           "source": "https://www.yazio.com/en",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       },
       "strongerThere": "Choose YAZIO if you want calorie counting with fasting plans like 16:8 in the same app.",
@@ -378,6 +390,10 @@
         {
           "on": "2026-11-16",
           "what": "The home page no longer names the paid plan; the source is now YAZIO's help article on buying Yazio Pro"
+        },
+        {
+          "on": "2026-12-20",
+          "what": "YAZIO's help article on buying Pro refused our read (HTTP 403); the paid plan is now sourced from YAZIO's own comparison page, which names Pro and states no price"
         }
       ]
     },
@@ -387,7 +403,7 @@
       "line": "food-apps",
       "officialUrl": "https://lifesum.com",
       "whatItIs": "A healthy-eating tracker with photo, voice and barcode logging, recipes and meal plans.",
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-20",
       "prices": [
         {
           "plan": "Premium",
@@ -396,7 +412,7 @@
           "period": null,
           "note": "No price on the pages we checked; shown in the app",
           "source": "https://lifesum.com/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       ],
       "features": {
@@ -421,12 +437,12 @@
         "food-diary": {
           "status": "yes",
           "source": "https://lifesum.com/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         "barcode": {
           "status": "yes",
           "source": "https://lifesum.com/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       },
       "strongerThere": "Choose Lifesum if you want meal plans and tracking that syncs with a smartwatch.",
@@ -439,6 +455,10 @@
         {
           "on": "2026-11-16",
           "what": "Rechecked; no change"
+        },
+        {
+          "on": "2026-12-20",
+          "what": "Rechecked; no change"
         }
       ]
     },
@@ -448,7 +468,7 @@
       "line": "food-apps",
       "officialUrl": "https://www.loseit.com",
       "whatItIs": "A calorie counter and food log built around a weight-loss plan.",
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-20",
       "prices": [
         {
           "plan": "Premium",
@@ -457,7 +477,7 @@
           "period": null,
           "note": "No price on the pages we checked; shown in the app",
           "source": "https://www.loseit.com/how-it-works/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       ],
       "features": {
@@ -482,12 +502,12 @@
         "food-diary": {
           "status": "yes",
           "source": "https://www.loseit.com/how-it-works/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         "barcode": {
           "status": "yes",
           "source": "https://www.loseit.com/how-it-works/",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "Scans package barcodes with the camera"
         }
       },
@@ -501,6 +521,10 @@
         {
           "on": "2026-11-16",
           "what": "Barcode scanning now stated on How it works"
+        },
+        {
+          "on": "2026-12-20",
+          "what": "Rechecked; no change"
         }
       ]
     },
@@ -510,7 +534,7 @@
       "line": "food-apps",
       "officialUrl": "https://www.fooducate.com",
       "whatItIs": "A food tracker that grades the foods you scan or log.",
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-20",
       "prices": [
         {
           "plan": "PRO",
@@ -519,7 +543,7 @@
           "period": null,
           "note": "A 3-day free trial is offered; no price on the pages we checked",
           "source": "https://www.fooducate.com/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       ],
       "features": {
@@ -544,12 +568,12 @@
         "food-diary": {
           "status": "yes",
           "source": "https://www.fooducate.com/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         "barcode": {
           "status": "yes",
           "source": "https://www.fooducate.com/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       },
       "strongerThere": "Choose Fooducate if you shop packaged food and want a grade for each product you scan.",
@@ -562,6 +586,10 @@
         {
           "on": "2026-11-16",
           "what": "Rechecked; no change"
+        },
+        {
+          "on": "2026-12-20",
+          "what": "Rechecked; no change"
         }
       ]
     },
@@ -571,7 +599,7 @@
       "line": "food-apps",
       "officialUrl": "https://yuka.io/en/",
       "whatItIs": "A phone scanner for packaged products, with alerts for your food preferences.",
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-20",
       "prices": [
         {
           "plan": "Premium",
@@ -580,7 +608,7 @@
           "period": "year",
           "note": "Open pricing: members can choose to pay more",
           "source": "https://yuka.io/en/premium-member/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       ],
       "features": {
@@ -608,7 +636,7 @@
         "barcode": {
           "status": "yes",
           "source": "https://yuka.io/en/premium-member/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       },
       "strongerThere": "Choose Yuka if you want to scan packaged products in a shop and get alerts for your food preferences.",
@@ -621,6 +649,10 @@
         {
           "on": "2026-11-16",
           "what": "Rechecked; no change"
+        },
+        {
+          "on": "2026-12-20",
+          "what": "Rechecked; no change"
         }
       ]
     },
@@ -630,7 +662,7 @@
       "line": "food-apps",
       "officialUrl": "https://www.myfooddata.com",
       "whatItIs": "A free nutrient tracker and database, with a tool that ranks foods by a nutrient you choose.",
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-20",
       "prices": [
         {
           "plan": "Free",
@@ -639,7 +671,7 @@
           "period": null,
           "note": "\"Free · No credit card required\"",
           "source": "https://www.myfooddata.com/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         {
           "plan": "Premium",
@@ -648,7 +680,7 @@
           "period": "month",
           "note": null,
           "source": "https://userpage.myfooddata.com/premium",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         {
           "plan": "Premium",
@@ -657,23 +689,23 @@
           "period": "year",
           "note": "Shown as $2.50 a month, billed annually",
           "source": "https://userpage.myfooddata.com/premium",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         {
           "plan": "Premium",
-          "amount": 79.99,
+          "amount": 59.99,
           "currency": "USD",
           "period": null,
-          "note": "One payment for 3 years of Premium",
+          "note": "Sale price, shown as ending on 11 January 2027; the usual price beside it is $89. One payment for 3 years of Premium",
           "source": "https://userpage.myfooddata.com/premium",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       ],
       "features": {
         "nutrient-picks": {
           "status": "yes",
           "source": "https://tools.myfooddata.com/nutrient-ranking-tool",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "Nutrient Ranking Tool sorts foods by a nutrient you choose"
         },
         "three-tiers": {
@@ -685,12 +717,12 @@
         "compare-foods": {
           "status": "yes",
           "source": "https://www.myfooddata.com/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         "named-sources": {
           "status": "yes",
           "source": "https://tools.myfooddata.com/nutrient-ranking-tool",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "The tool says its data comes from the USDA food database"
         },
         "local-names": {
@@ -699,12 +731,12 @@
         "food-diary": {
           "status": "yes",
           "source": "https://www.myfooddata.com/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         "barcode": {
           "status": "yes",
           "source": "https://www.myfooddata.com/",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "Free"
         }
       },
@@ -718,6 +750,10 @@
         {
           "on": "2026-11-16",
           "what": "Premium prices now on the pricing page; nutrient ranking and its USDA source moved to the Nutrient Ranking Tool page"
+        },
+        {
+          "on": "2026-12-20",
+          "what": "3-year licence: $79.99 is now a sale price of $59.99 (usual price shown as $89, sale ends 11 January 2027); monthly and yearly prices unchanged"
         }
       ]
     },
@@ -727,7 +763,7 @@
       "line": "food-apps",
       "officialUrl": "https://www.nutritionvalue.org",
       "whatItIs": "A nutrition facts database with top-food lists by nutrient.",
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-20",
       "prices": [
         {
           "plan": "Lookup",
@@ -736,14 +772,14 @@
           "period": null,
           "note": "No plan or price stated on the pages we checked",
           "source": "https://www.nutritionvalue.org/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       ],
       "features": {
         "nutrient-picks": {
           "status": "yes",
           "source": "https://www.nutritionvalue.org/",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "Top Foods by Mineral and by vitamin"
         },
         "three-tiers": {
@@ -755,13 +791,13 @@
         "compare-foods": {
           "status": "yes",
           "source": "https://www.nutritionvalue.org/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         "named-sources": {
           "status": "yes",
           "source": "https://www.nutritionvalue.org/",
-          "checkedOn": "2026-11-16",
-          "note": "Data from USDA National Nutrient Database"
+          "checkedOn": "2026-12-20",
+          "note": "Names USDA FoodData Central and the Australian Food Composition Database as its sources"
         },
         "local-names": {
           "status": "not-stated"
@@ -769,13 +805,13 @@
         "food-diary": {
           "status": "yes",
           "source": "https://www.nutritionvalue.org/",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "Needs a login"
         },
         "barcode": {
           "status": "partial",
           "source": "https://www.nutritionvalue.org/",
-          "checkedOn": "2026-11-16",
+          "checkedOn": "2026-12-20",
           "note": "Look up by UPC code"
         }
       },
@@ -789,6 +825,10 @@
         {
           "on": "2026-11-16",
           "what": "Rechecked; no change"
+        },
+        {
+          "on": "2026-12-20",
+          "what": "The home page now names USDA FoodData Central and the Australian Food Composition Database as its sources"
         }
       ]
     },
@@ -798,7 +838,7 @@
       "line": "food-apps",
       "officialUrl": "https://fdc.nal.usda.gov",
       "whatItIs": "The US government food composition database.",
-      "lastChecked": "2026-11-16",
+      "lastChecked": "2026-12-20",
       "prices": [
         {
           "plan": "Database",
@@ -807,7 +847,7 @@
           "period": null,
           "note": "Public domain data (CC0 1.0)",
           "source": "https://fdc.nal.usda.gov/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         }
       ],
       "features": {
@@ -826,7 +866,7 @@
         "named-sources": {
           "status": "yes",
           "source": "https://fdc.nal.usda.gov/",
-          "checkedOn": "2026-11-16"
+          "checkedOn": "2026-12-20"
         },
         "local-names": {
           "status": "not-stated"
@@ -847,6 +887,10 @@
         },
         {
           "on": "2026-11-16",
+          "what": "Rechecked; no change"
+        },
+        {
+          "on": "2026-12-20",
           "what": "Rechecked; no change"
         }
       ]

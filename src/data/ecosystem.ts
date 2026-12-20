@@ -16,7 +16,7 @@ export interface EcoProduct {
 export const ECOSYSTEM: readonly EcoProduct[] = [
   {
     "id": "rentparty",
-    "name": "RentParty",
+    "name": "Rent Party",
     "category": "web-app",
     "liveUrl": "https://rentparty.aoneahsan.com",
     "docsUrl": "https://rentparty-docs.aoneahsan.com",
@@ -155,8 +155,8 @@ export const ECOSYSTEM: readonly EcoProduct[] = [
     "id": "macleanup",
     "name": "macleanup",
     "category": "desktop-app-cli",
-    "liveUrl": "https://github.com/aoneahsan/macleanup",
-    "docsUrl": null,
+    "liveUrl": "https://macleanup.aoneahsan.com",
+    "docsUrl": "https://macleanup-docs.aoneahsan.com",
     "line": "28 numbered sections; some move files to the Trash and some delete for good, and each says which."
   },
   {
@@ -203,7 +203,7 @@ export const ECOSYSTEM: readonly EcoProduct[] = [
     "id": "strata-storage",
     "name": "Strata Storage",
     "category": "package",
-    "liveUrl": "https://www.npmjs.com/package/strata-storage",
+    "liveUrl": "https://stratastorage.aoneahsan.com",
     "docsUrl": "https://stratastorage-docs.aoneahsan.com",
     "line": "Zero dependencies, with the iOS Keychain and Android encrypted preferences for secure values."
   }
