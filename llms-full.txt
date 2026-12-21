@@ -1,0 +1,3082 @@
+# Eat This docs
+
+> Eat This names a plain, whole food for a nutrient, a feeling or the time of day, with the amount one serving gives, a cheap pick and one worth paying more for.
+
+# Eat This, and here’s why.
+
+Source: https://eatthis-docs.aoneahsan.com/
+
+The guide behind every answer: how a food gets on a list, where its number comes from, and when the app sends you to a doctor instead.
+Eat This names a plain, whole food for a nutrient, a feeling or the time of day, with the amount one serving gives, a cheap pick and one worth paying more for. This guide is the working behind that. It explains why lists are ranked per serving and not per 100 g, why a food needs to give at least 5% of a day’s need to count, and why a vegan list for vitamin B12 says there is no good plant source instead of offering a weak one. It shows which records the numbers come from, so you can check any of them yourself, and how the “I’m feeling…” pages grade their evidence and look for warning signs before they list a single food.
+It is written for people using the app, for parents reading the Mother & baby pages week by week, and for developers who want their own favourites and reminder times in a script or an assistant. If you only want an answer, go to the Eat This web app ; if you want to know whether to trust it, start below.
+Start here Open the app
+
+- 128 whole foods , every value linked to USDA FoodData Central or IFCT 2017.
+- 10 nutrients , each opening with the best food, the best cheap one and the one worth paying more for.
+- 10 feelings , each checking warning signs before it lists a single food.
+
+## Start here
+
+- Read Start here : what Eat This does in a minute, and the three things to set first.
+- Set your diet and filters : diet, budget, allergens and preparation, which every list then follows.
+- Pick a way in : Now, I need…, I’m feeling… or Search, and what each one shows.
+- See how a list is ranked : per serving, the 5% floor, and the three rows at the top.
+
+## Popular guides
+
+- Where the numbers come from
+USDA FoodData Central, IFCT 2017 and the FDA daily values, with what’s still missing.
+- Evidence and safety
+How “I’m feeling…” pages grade evidence and check warning signs first.
+- Mother & baby
+Foods for trying for a baby, each week and trimester of pregnancy, and breastfeeding, with warning signs checked first.
+- Reminders
+One food and one reason at the times you choose, quiet hours, and why one can arrive a few minutes late.
+- Daily plan
+Five plain foods for today, one for each meal, with what the day adds up to.
+- Ask and Speak
+Ask a food question in your own words, typed or spoken. Answers use only foods from Eat This.
+- Your account
+Sign in with Google to keep favourites, settings and reminder times on every device.
+- Plans and privacy
+What’s free, what Plus adds, and what Eat This keeps about you.
+- Other apps compared
+What 11 food and nutrition apps cost and do, read on their own pages, and how to use Eat This beside them.
+- Eat This for developers
+Your favourites, reminder times and food settings from a script, Claude or ChatGPT, your server or your calendar.
+- Questions
+Short answers to the questions people ask most.
+
+## Plans and where to get it
+
+Everything to read is free and needs no account. See Eat This plans and prices for what Plus and Family add. Eat This runs in the browser on any phone or computer; Get Eat This lists every place it is published.
+
+## Questions about this guide
+
+Who is this guide for?
+Anyone using Eat This who wants to know why an answer says what it says, and developers who read their own favourites, reminder times and food settings from a script or an assistant.
+
+Why is a food I eat often missing from a list?
+A food counts only if one ordinary serving gives at least 5% of a day’s need. Lists are ranked per serving, not per 100 g, so a food you eat in small amounts can drop off.
+
+How sure is a suggestion on an “I’m feeling…” page?
+Each food is graded strong, some or traditional, and warning signs are checked first. If one matches, the page tells you to see a doctor and lists no foods.
+
+Where do the numbers come from?
+USDA FoodData Central (SR Legacy, April 2018) for 124 foods, the Indian Food Composition Tables 2017 for South Asian foods USDA lacks, and the FDA daily values. A value nobody measured shows as “not measured”, never zero.
+
+What does Plus cost?
+Plus is $9.99 a month and Family is $8.99 per person a month, from 3 people. Every food, list and comparison stays free.
+
+Is this medical advice?
+No. Eat This suggests foods and never diagnoses. Check with your doctor, especially if you’re pregnant, on medication or managing a condition.
+
+Page last updated 18 December 2026 . Built by Ahsan Mahmood at Zaions .
+
+---
+
+# Get Eat This
+
+Source: https://eatthis-docs.aoneahsan.com/apps/
+
+Eat This runs in your browser on any phone or computer. Keep the guide a tab away.
+Eat This web app
+
+## In your browser
+
+Pick a nutrient, a feeling or the time of day and get the plain food that does it, with the number for one serving.
+Open Eat This Guide
+
+## This guide
+
+How Eat This ranks foods, where the numbers come from, and when a question is one for your doctor.
+You're reading it
+
+---
+
+# More from Zaions
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/
+
+Eat This guide / More from Zaions
+Zaions is the small team behind Eat This. Here is everything else we make: what each one does, a link to it, and its guide where it has one.
+
+- Web app
+
+## Rent Party
+
+Deeds stay where they were when a paused Rent Party game resumes, and the app runs the bank.
+Visit Rent Party ↗ Rent Party guide ↗
+
+- Web app
+
+## LifeWell
+
+Generations deep: LifeWell's family tree grows, with photos and notes filed beside each person and day.
+Visit LifeWell ↗ LifeWell guide ↗
+
+- Developer service
+
+## Native Update
+
+Three SDKs: Capacitor bundles, Flutter images and config, and React Native JavaScript, all updated over the air.
+Visit Native Update ↗ Native Update guide ↗
+
+- Portfolio
+
+## Ahsan Mahmood
+
+Eight years and counting: production software shipped since January 2018 by the developer of Eat This.
+Visit aoneahsan.com ↗ Ahsan Mahmood guide ↗
+
+- Web app
+
+## LabFlow
+
+Draft to released: LabFlow's validation workflow, with billing, inventory and quality control built in.
+Visit LabFlow ↗ LabFlow guide ↗
+
+- Browser extension
+
+## Video Controls Plus
+
+0.1× to 16× speed, audio boost to 400% and 40+ shortcuts for any HTML5 video.
+Visit Video Controls Plus ↗ Video Controls Plus guide ↗
+
+- Web app
+
+## ZTools
+
+A random picker that runs in your browser is one of ZTools' formatters, converters and generators.
+Visit ZTools ↗ ZTools guide ↗
+
+- Desktop and command line
+
+## windowsweep
+
+Two ways in, npx or a Windows desktop app, aimed at the package, build and browser caches a disk fills up with.
+Visit windowsweep ↗
+
+- Web app
+
+## AchatAI
+
+Zero phone numbers needed: AchatAI finds people by username, invite link or QR code.
+Visit AchatAI ↗ AchatAI guide ↗
+
+- Web app
+
+## ClearHire
+
+50+ career tools, a salary calculator among them, sit beside ClearHire's resume builder.
+Visit ClearHire ↗ ClearHire guide ↗
+
+- Android app
+
+## NetCage
+
+Days and times on a profile decide when NetCage's per-app network rules apply.
+Visit NetCage ↗ NetCage guide ↗
+
+- Web app
+
+## HabitForge
+
+Every check-in thickens HabitForge's rope; a skipped day leaves a visible fray.
+Visit HabitForge ↗ HabitForge guide ↗
+
+- WordPress plugin
+
+## Empora
+
+Zero modules are on until a WooCommerce merchant picks them; Empora's web dashboard holds the licences.
+Visit Empora ↗ Empora guide ↗
+
+- Web app
+
+## Trizlink
+
+One slug you pick stays put while its destination changes, so a printed Trizlink keeps working.
+Visit Trizlink ↗ Trizlink guide ↗
+
+- Android app
+
+## CallVault
+
+Playback, search, notes and export: the four things CallVault's on-phone library does with a recording.
+Visit CallVault ↗ CallVault guide ↗
+
+- Web app
+
+## PregnancyPal
+
+One page: the doctor-visit report PregnancyPal builds from logged blood pressure, kicks and visits.
+Visit PregnancyPal ↗ PregnancyPal guide ↗
+
+- Web app
+
+## Tilawah
+
+One-on-one live recitation, booked in your own timezone, alongside recorded Tajweed lessons.
+Visit Tilawah ↗
+
+- Desktop and command line
+
+## macleanup
+
+28 numbered sections; some move files to the Trash and some delete for good, and each says which.
+Visit macleanup ↗ macleanup guide ↗
+
+- Desktop and command line
+
+## linux-cleanup
+
+MIT-licensed; its scan and dry run never delete, and a receipt follows every real run.
+Visit linux-cleanup ↗ linux-cleanup guide ↗
+
+- Android app
+
+## Waylock
+
+One chosen stop held in place while the rest are reordered around it: a control Waylock plans.
+Visit Waylock ↗ Waylock guide ↗
+
+- Developer package
+
+## Capacitor Auth Manager
+
+Version 4.x enables one provider, Google, and needs no Firebase dependency.
+Visit Capacitor Auth Manager ↗ Capacitor Auth Manager guide ↗
+
+- Web app
+
+## SlackVault
+
+Zero dollars, one plan, no seat count: a team's Slack history kept in a Firebase project it owns.
+Visit SlackVault ↗ SlackVault guide ↗
+
+- Android app
+
+## SMS App
+
+A CSV file, your contacts or typed numbers become one SMS job that waits until you release it.
+Visit SMS App ↗ SMS App guide ↗
+
+- Developer package
+
+## Strata Storage
+
+Zero dependencies, with the iOS Keychain and Android encrypted preferences for secure values.
+Visit Strata Storage ↗ Strata Storage guide ↗
+
+---
+
+# Your account
+
+Source: https://eatthis-docs.aoneahsan.com/guide/account/
+
+You don't need an account to read anything. Signing in with Google keeps your favourites, settings and reminder times on
+every device and gives you 10 AI questions a day instead of 3.
+
+## Signing in
+
+Press Continue with Google on the sign-in page . In the Android app, your
+phone's own Google account sheet opens instead. The first time you sign in, what you had saved on that device goes up
+to your account; after that, each device follows the account.
+
+## Two-step sign-in and other apps
+
+Under Settings → Security you can add a code from your phone to every sign-in: see
+Two-step sign-in . Under Settings → Other apps you can let a script, Claude or
+ChatGPT, your own server or your calendar use your favourites and reminder times: see
+Eat This for developers .
+
+## Invite friends
+
+Your account page has an invite link. Every 3 friends who sign up with it and confirm their email earn you a month of
+Plus, up to 6 months a year. A month earned this way is added on top of any plan you already have.
+
+## Family
+
+On Family, the person who pays invites the others by email from Account → Family . Each person signs in with Google
+using that email address and keeps their own diet, reminder times and favourites. The owner sees who has joined, never
+anyone's settings.
+
+## Deleting your account
+
+Open Delete your account , sign in with Google if you aren't already,
+type delete and press Delete my account for good . Your profile, favourites, reminders, usage, invite rewards and
+Family place go straight away, and a paid plan ends with the account. In the Android app, tap the person icon at the top,
+then Delete my account . Payment records Polar must keep by law stay with Polar, no longer linked to you. What's saved
+on your phone stays until you clear it with Clear everything on this device . Can't get into the Google account? Write
+to aoneahsan@gmail.com with the address the account used; it is deleted within 30 days.
+
+---
+
+# Ask and Speak
+
+Source: https://eatthis-docs.aoneahsan.com/guide/ask/
+
+Ask answers a food question in your own words: "Cheap protein for a vegetarian?"
+or "What should I eat when I'm tired in the afternoon?"
+
+- Answers name up to five foods from the Eat This list, each with one line on what it gives. Tap a food for its numbers.
+
+- Your diet and the foods you leave out shape the answer.
+
+- No doses, no medicines, no diagnoses. A sudden or severe symptom gets "talk to a doctor" and no foods.
+
+- Questions a day: 3 as a guest, 10 signed in, 50 on Plus, 60 each on Family. The count resets every morning.
+
+## Speak
+
+Signed in, press Speak , say your question (up to a minute) and press Stop . The words land in the box so you can
+check them before you press Ask . The recording is kept only while it's turned into words, then deleted.
+
+---
+
+# Other apps compared
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/
+
+Most food apps are diaries: you log what you ate and they add it up. Eat This works the other way round. You say what
+you need, and it names the food and the number. Each page below says what the other app costs and does, as its own
+pages put it on the date shown, and how to use Eat This beside it.
+
+- Cronometer : A detailed nutrient tracker that logs vitamins and minerals as well as calories. (read 20 Dec 2026)
+- Fooducate : A food tracker that grades the foods you scan or log. (read 20 Dec 2026)
+- Lifesum : A healthy-eating tracker with photo, voice and barcode logging, recipes and meal plans. (read 20 Dec 2026)
+- Lose It! : A calorie counter and food log built around a weight-loss plan. (read 20 Dec 2026)
+- MyFitnessPal : A food diary for nutrition, weight and exercise, with scanning and macro goals in Premium. (read 20 Dec 2026)
+- MyFoodData : A free nutrient tracker and database, with a tool that ranks foods by a nutrient you choose. (read 20 Dec 2026)
+- MyNetDiary : A calorie and nutrition tracker with a food database checked by its staff. (read 20 Dec 2026)
+- NutritionValue.org : A nutrition facts database with top-food lists by nutrient. (read 20 Dec 2026)
+- USDA FoodData Central : The US government food composition database. (read 20 Dec 2026)
+- YAZIO : A calorie counter with photo and barcode logging, recipes and fasting timers. (read 20 Dec 2026)
+- Yuka : A phone scanner for packaged products, with alerts for your food preferences. (read 20 Dec 2026)
+
+The app has the same comparison with every row side by side: eatthis.aoneahsan.com/compare-apps .
+
+---
+
+# Moving from Cronometer
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/cronometer/
+
+Cronometer: A detailed nutrient tracker that logs vitamins and minerals as well as calories. Read on Cronometer's own pages on 20 Dec 2026 . Prices change, so the sources are at the bottom.
+
+## How they differ
+
+Choose Cronometer if you want to log what you eat and see your daily totals for up to 95 nutrients.
+Choose Eat This if you want the best food for one nutrient named straight away, a cheap pick beside it, and no logging.
+What it does | Cronometer | Eat This |
+Names the best foods for a nutrient you choose | Partly (Food Suggestions and Oracle Nutrient Search are Gold features) | Yes |
+Shows a cheap pick and one worth paying more for | Not stated on the pages we checked | Yes |
+Food for how you feel, with doctor warning signs checked first | Not stated on the pages we checked | Yes |
+Compares foods side by side | Not stated on the pages we checked | Yes |
+Names the public source behind its numbers | Not stated on the pages we checked | Yes |
+Uses South Asian local food names | Not stated on the pages we checked | Yes |
+A food diary for logging what you eat | Yes | No |
+Barcode scanner | Yes (In Basic and Gold) | No |
+
+## What it costs
+
+- Cronometer Basic: Free
+- Cronometer Gold: USD 10.99 a month (Billed monthly)
+- Cronometer Gold: USD 59.99 a year (Shown as $4.99 a month, billed annually)
+Eat This: every food, list and comparison is free with no account. Plus and Family add more AI answers and a daily plan; the current prices are on the pricing page .
+
+## Using Eat This beside Cronometer
+
+There's nothing to export or import. Eat This keeps no diary and needs no account, so Cronometer can stay where it is.
+
+- Open Eat This and set how you eat once: your diet, what to leave out and your budget. See Filters .
+- Start from what you need: Now for this hour, I need… for a nutrient, I'm feeling… for a day like today. See The four ways in .
+- Read the three rows: best, best cheap and worth paying more for. See How we rank .
+- Tap the source chip on any number to open the public record behind it. See Where the numbers come from .
+
+## Check it yourself
+
+Every fact about Cronometer here comes from these pages, read on 20 Dec 2026:
+
+- cronometer.com
+- cronometer.com/gold/
+The same comparison, with every row: Eat This and Cronometer .
+
+---
+
+# Moving from Fooducate
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/fooducate/
+
+Fooducate: A food tracker that grades the foods you scan or log. Read on Fooducate's own pages on 20 Dec 2026 . Prices change, so the sources are at the bottom.
+
+## How they differ
+
+Choose Fooducate if you shop packaged food and want a grade for each product you scan.
+Choose Eat This if you eat whole foods and want the best ones for a need, with a cheap pick.
+What it does | Fooducate | Eat This |
+Names the best foods for a nutrient you choose | Not stated on the pages we checked | Yes |
+Shows a cheap pick and one worth paying more for | Not stated on the pages we checked | Yes |
+Food for how you feel, with doctor warning signs checked first | Not stated on the pages we checked | Yes |
+Compares foods side by side | Not stated on the pages we checked | Yes |
+Names the public source behind its numbers | Not stated on the pages we checked | Yes |
+Uses South Asian local food names | Not stated on the pages we checked | Yes |
+A food diary for logging what you eat | Yes | No |
+Barcode scanner | Yes | No |
+
+## What it costs
+
+- Fooducate PRO: Not on their pages (A 3-day free trial is offered; no price on the pages we checked)
+Eat This: every food, list and comparison is free with no account. Plus and Family add more AI answers and a daily plan; the current prices are on the pricing page .
+
+## Using Eat This beside Fooducate
+
+There's nothing to export or import. Eat This keeps no diary and needs no account, so Fooducate can stay where it is.
+
+- Open Eat This and set how you eat once: your diet, what to leave out and your budget. See Filters .
+- Start from what you need: Now for this hour, I need… for a nutrient, I'm feeling… for a day like today. See The four ways in .
+- Read the three rows: best, best cheap and worth paying more for. See How we rank .
+- Tap the source chip on any number to open the public record behind it. See Where the numbers come from .
+
+## Check it yourself
+
+Every fact about Fooducate here comes from these pages, read on 20 Dec 2026:
+
+- www.fooducate.com
+- www.fooducate.com/
+The same comparison, with every row: Eat This and Fooducate .
+
+---
+
+# Moving from Lifesum
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/lifesum/
+
+Lifesum: A healthy-eating tracker with photo, voice and barcode logging, recipes and meal plans. Read on Lifesum's own pages on 20 Dec 2026 . Prices change, so the sources are at the bottom.
+
+## How they differ
+
+Choose Lifesum if you want meal plans and tracking that syncs with a smartwatch.
+Choose Eat This if you want one plain answer for a need, with the cheap option named, and nothing to log.
+What it does | Lifesum | Eat This |
+Names the best foods for a nutrient you choose | Not stated on the pages we checked | Yes |
+Shows a cheap pick and one worth paying more for | Not stated on the pages we checked | Yes |
+Food for how you feel, with doctor warning signs checked first | Not stated on the pages we checked | Yes |
+Compares foods side by side | Not stated on the pages we checked | Yes |
+Names the public source behind its numbers | Not stated on the pages we checked | Yes |
+Uses South Asian local food names | Not stated on the pages we checked | Yes |
+A food diary for logging what you eat | Yes | No |
+Barcode scanner | Yes | No |
+
+## What it costs
+
+- Lifesum Premium: Not on their pages (No price on the pages we checked; shown in the app)
+Eat This: every food, list and comparison is free with no account. Plus and Family add more AI answers and a daily plan; the current prices are on the pricing page .
+
+## Using Eat This beside Lifesum
+
+There's nothing to export or import. Eat This keeps no diary and needs no account, so Lifesum can stay where it is.
+
+- Open Eat This and set how you eat once: your diet, what to leave out and your budget. See Filters .
+- Start from what you need: Now for this hour, I need… for a nutrient, I'm feeling… for a day like today. See The four ways in .
+- Read the three rows: best, best cheap and worth paying more for. See How we rank .
+- Tap the source chip on any number to open the public record behind it. See Where the numbers come from .
+
+## Check it yourself
+
+Every fact about Lifesum here comes from these pages, read on 20 Dec 2026:
+
+- lifesum.com
+- lifesum.com/
+The same comparison, with every row: Eat This and Lifesum .
+
+---
+
+# Moving from Lose It!
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/lose-it/
+
+Lose It!: A calorie counter and food log built around a weight-loss plan. Read on Lose It!'s own pages on 20 Dec 2026 . Prices change, so the sources are at the bottom.
+
+## How they differ
+
+Choose Lose It! if your goal is a weight-loss plan with a daily calorie budget.
+Choose Eat This if you want to know which plain foods give the most of a nutrient, without a calorie plan.
+What it does | Lose It! | Eat This |
+Names the best foods for a nutrient you choose | Not stated on the pages we checked | Yes |
+Shows a cheap pick and one worth paying more for | Not stated on the pages we checked | Yes |
+Food for how you feel, with doctor warning signs checked first | Not stated on the pages we checked | Yes |
+Compares foods side by side | Not stated on the pages we checked | Yes |
+Names the public source behind its numbers | Not stated on the pages we checked | Yes |
+Uses South Asian local food names | Not stated on the pages we checked | Yes |
+A food diary for logging what you eat | Yes | No |
+Barcode scanner | Yes (Scans package barcodes with the camera) | No |
+
+## What it costs
+
+- Lose It! Premium: Not on their pages (No price on the pages we checked; shown in the app)
+Eat This: every food, list and comparison is free with no account. Plus and Family add more AI answers and a daily plan; the current prices are on the pricing page .
+
+## Using Eat This beside Lose It!
+
+There's nothing to export or import. Eat This keeps no diary and needs no account, so Lose It! can stay where it is.
+
+- Open Eat This and set how you eat once: your diet, what to leave out and your budget. See Filters .
+- Start from what you need: Now for this hour, I need… for a nutrient, I'm feeling… for a day like today. See The four ways in .
+- Read the three rows: best, best cheap and worth paying more for. See How we rank .
+- Tap the source chip on any number to open the public record behind it. See Where the numbers come from .
+
+## Check it yourself
+
+Every fact about Lose It! here comes from these pages, read on 20 Dec 2026:
+
+- www.loseit.com
+- www.loseit.com/how-it-works/
+The same comparison, with every row: Eat This and Lose It! .
+
+---
+
+# Moving from MyFitnessPal
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/myfitnesspal/
+
+MyFitnessPal: A food diary for nutrition, weight and exercise, with scanning and macro goals in Premium. Read on MyFitnessPal's own pages on 20 Dec 2026 . Prices change, so the sources are at the bottom.
+
+## How they differ
+
+Choose MyFitnessPal if you want to log every meal and count calories against a goal.
+Choose Eat This if you want to know what to eat for a need before you eat it, with the number and its source, and no diary.
+What it does | MyFitnessPal | Eat This |
+Names the best foods for a nutrient you choose | Not stated on the pages we checked | Yes |
+Shows a cheap pick and one worth paying more for | Not stated on the pages we checked | Yes |
+Food for how you feel, with doctor warning signs checked first | Not stated on the pages we checked | Yes |
+Compares foods side by side | Partly (Food Insights & Comparison is a Premium feature) | Yes |
+Names the public source behind its numbers | Not stated on the pages we checked | Yes |
+Uses South Asian local food names | Not stated on the pages we checked | Yes |
+A food diary for logging what you eat | Yes | No |
+Barcode scanner | Partly (Barcode Scan is a Premium feature) | No |
+
+## What it costs
+
+- MyFitnessPal Free: Free (Nutrition, weight and exercise tracking)
+- MyFitnessPal Premium: PKR 1,000 a month
+- MyFitnessPal Premium: PKR 5,200 a year (The page calls this 57% savings over monthly)
+Eat This: every food, list and comparison is free with no account. Plus and Family add more AI answers and a daily plan; the current prices are on the pricing page .
+
+## Using Eat This beside MyFitnessPal
+
+There's nothing to export or import. Eat This keeps no diary and needs no account, so MyFitnessPal can stay where it is.
+
+- Open Eat This and set how you eat once: your diet, what to leave out and your budget. See Filters .
+- Start from what you need: Now for this hour, I need… for a nutrient, I'm feeling… for a day like today. See The four ways in .
+- Read the three rows: best, best cheap and worth paying more for. See How we rank .
+- Tap the source chip on any number to open the public record behind it. See Where the numbers come from .
+
+## Check it yourself
+
+Every fact about MyFitnessPal here comes from these pages, read on 20 Dec 2026:
+
+- www.myfitnesspal.com
+- www.myfitnesspal.com/premium
+The same comparison, with every row: Eat This and MyFitnessPal .
+
+---
+
+# Moving from MyFoodData
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/myfooddata/
+
+MyFoodData: A free nutrient tracker and database, with a tool that ranks foods by a nutrient you choose. Read on MyFoodData's own pages on 20 Dec 2026 . Prices change, so the sources are at the bottom.
+
+## How they differ
+
+Choose MyFoodData if you want to log meals and see 100+ nutrients for free, with food lists to browse.
+Choose Eat This if you want a short answer first: the best, the best cheap and the one worth more, filtered to your diet.
+What it does | MyFoodData | Eat This |
+Shows a cheap pick and one worth paying more for | Not stated on the pages we checked | Yes |
+Food for how you feel, with doctor warning signs checked first | Not stated on the pages we checked | Yes |
+Uses South Asian local food names | Not stated on the pages we checked | Yes |
+A food diary for logging what you eat | Yes | No |
+Barcode scanner | Yes (Free) | No |
+
+## What it costs
+
+- MyFoodData Free: Free ("Free · No credit card required")
+- MyFoodData Premium: USD 9.99 a month
+- MyFoodData Premium: USD 29.99 a year (Shown as $2.50 a month, billed annually)
+- MyFoodData Premium: USD 59.99 (Sale price, shown as ending on 11 January 2027; the usual price beside it is $89. One payment for 3 years of Premium)
+Eat This: every food, list and comparison is free with no account. Plus and Family add more AI answers and a daily plan; the current prices are on the pricing page .
+
+## Using Eat This beside MyFoodData
+
+There's nothing to export or import. Eat This keeps no diary and needs no account, so MyFoodData can stay where it is.
+
+- Open Eat This and set how you eat once: your diet, what to leave out and your budget. See Filters .
+- Start from what you need: Now for this hour, I need… for a nutrient, I'm feeling… for a day like today. See The four ways in .
+- Read the three rows: best, best cheap and worth paying more for. See How we rank .
+- Tap the source chip on any number to open the public record behind it. See Where the numbers come from .
+
+## Check it yourself
+
+Every fact about MyFoodData here comes from these pages, read on 20 Dec 2026:
+
+- www.myfooddata.com
+- www.myfooddata.com/
+- userpage.myfooddata.com/premium
+- tools.myfooddata.com/nutrient-ranking-tool
+The same comparison, with every row: Eat This and MyFoodData .
+
+---
+
+# Moving from MyNetDiary
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/mynetdiary/
+
+MyNetDiary: A calorie and nutrition tracker with a food database checked by its staff. Read on MyNetDiary's own pages on 20 Dec 2026 . Prices change, so the sources are at the bottom.
+
+## How they differ
+
+Choose MyNetDiary if you want a food diary with deep nutrient totals and diabetes tracking.
+Choose Eat This if you want to start from a need, like more iron or a snack at 4 pm, and get plain foods with the reason.
+What it does | MyNetDiary | Eat This |
+Names the best foods for a nutrient you choose | Partly (AI Menu Scan picks and swaps are in Premium Plus) | Yes |
+Shows a cheap pick and one worth paying more for | Not stated on the pages we checked | Yes |
+Food for how you feel, with doctor warning signs checked first | Not stated on the pages we checked | Yes |
+Compares foods side by side | Not stated on the pages we checked | Yes |
+Names the public source behind its numbers | Not stated on the pages we checked | Yes |
+Uses South Asian local food names | Not stated on the pages we checked | Yes |
+A food diary for logging what you eat | Yes | No |
+Barcode scanner | Yes (Free) | No |
+
+## What it costs
+
+- MyNetDiary Premium: USD 60 a year (The page puts it at $5 a month)
+- MyNetDiary Premium Plus: Not on their pages (Adds AI Coach, meal suggestions, menu scan and voice logging; monthly, annual and lifetime options are shown in the app, with no price on the pages we checked)
+Eat This: every food, list and comparison is free with no account. Plus and Family add more AI answers and a daily plan; the current prices are on the pricing page .
+
+## Using Eat This beside MyNetDiary
+
+There's nothing to export or import. Eat This keeps no diary and needs no account, so MyNetDiary can stay where it is.
+
+- Open Eat This and set how you eat once: your diet, what to leave out and your budget. See Filters .
+- Start from what you need: Now for this hour, I need… for a nutrient, I'm feeling… for a day like today. See The four ways in .
+- Read the three rows: best, best cheap and worth paying more for. See How we rank .
+- Tap the source chip on any number to open the public record behind it. See Where the numbers come from .
+
+## Check it yourself
+
+Every fact about MyNetDiary here comes from these pages, read on 20 Dec 2026:
+
+- www.mynetdiary.com
+- www.mynetdiary.com/upgrade-to-mynetdiary-maximum.html
+- www.mynetdiary.com/premium-plus-and-plateai.html
+- www.mynetdiary.com/
+The same comparison, with every row: Eat This and MyNetDiary .
+
+---
+
+# Moving from NutritionValue.org
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/nutritionvalue/
+
+NutritionValue.org: A nutrition facts database with top-food lists by nutrient. Read on NutritionValue.org's own pages on 20 Dec 2026 . Prices change, so the sources are at the bottom.
+
+## How they differ
+
+Choose NutritionValue.org if you want full nutrition facts and long ranked lists for any food, brands included.
+Choose Eat This if you want whole foods only, a price band beside each pick, and a short answer on a phone.
+What it does | NutritionValue.org | Eat This |
+Shows a cheap pick and one worth paying more for | Not stated on the pages we checked | Yes |
+Food for how you feel, with doctor warning signs checked first | Not stated on the pages we checked | Yes |
+Uses South Asian local food names | Not stated on the pages we checked | Yes |
+A food diary for logging what you eat | Yes (Needs a login) | No |
+Barcode scanner | Partly (Look up by UPC code) | No |
+
+## What it costs
+
+- NutritionValue.org Lookup: Not on their pages (No plan or price stated on the pages we checked)
+Eat This: every food, list and comparison is free with no account. Plus and Family add more AI answers and a daily plan; the current prices are on the pricing page .
+
+## Using Eat This beside NutritionValue.org
+
+There's nothing to export or import. Eat This keeps no diary and needs no account, so NutritionValue.org can stay where it is.
+
+- Open Eat This and set how you eat once: your diet, what to leave out and your budget. See Filters .
+- Start from what you need: Now for this hour, I need… for a nutrient, I'm feeling… for a day like today. See The four ways in .
+- Read the three rows: best, best cheap and worth paying more for. See How we rank .
+- Tap the source chip on any number to open the public record behind it. See Where the numbers come from .
+
+## Check it yourself
+
+Every fact about NutritionValue.org here comes from these pages, read on 20 Dec 2026:
+
+- www.nutritionvalue.org
+- www.nutritionvalue.org/
+The same comparison, with every row: Eat This and NutritionValue.org .
+
+---
+
+# Moving from USDA FoodData Central
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/usda-fooddata-central/
+
+USDA FoodData Central: The US government food composition database. Read on USDA FoodData Central's own pages on 20 Dec 2026 . Prices change, so the sources are at the bottom.
+
+## How they differ
+
+Choose FoodData Central if you need the raw lab data for a food, across all its data types.
+Choose Eat This if you want that data turned into an answer: which food, how much, and why. Many of our numbers come from it.
+What it does | USDA FoodData Central | Eat This |
+Names the best foods for a nutrient you choose | Not stated on the pages we checked | Yes |
+Shows a cheap pick and one worth paying more for | Not stated on the pages we checked | Yes |
+Food for how you feel, with doctor warning signs checked first | Not stated on the pages we checked | Yes |
+Compares foods side by side | Not stated on the pages we checked | Yes |
+Uses South Asian local food names | Not stated on the pages we checked | Yes |
+A food diary for logging what you eat | Not stated on the pages we checked | No |
+Barcode scanner | Not stated on the pages we checked | No |
+
+## What it costs
+
+- USDA FoodData Central Database: Free (Public domain data (CC0 1.0))
+Eat This: every food, list and comparison is free with no account. Plus and Family add more AI answers and a daily plan; the current prices are on the pricing page .
+
+## Using Eat This beside USDA FoodData Central
+
+There's nothing to export or import. Eat This keeps no diary and needs no account, so USDA FoodData Central can stay where it is.
+
+- Open Eat This and set how you eat once: your diet, what to leave out and your budget. See Filters .
+- Start from what you need: Now for this hour, I need… for a nutrient, I'm feeling… for a day like today. See The four ways in .
+- Read the three rows: best, best cheap and worth paying more for. See How we rank .
+- Tap the source chip on any number to open the public record behind it. See Where the numbers come from .
+
+## Check it yourself
+
+Every fact about USDA FoodData Central here comes from these pages, read on 20 Dec 2026:
+
+- fdc.nal.usda.gov
+- fdc.nal.usda.gov/
+The same comparison, with every row: Eat This and USDA FoodData Central .
+
+---
+
+# Moving from YAZIO
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/yazio/
+
+YAZIO: A calorie counter with photo and barcode logging, recipes and fasting timers. Read on YAZIO's own pages on 20 Dec 2026 . Prices change, so the sources are at the bottom.
+
+## How they differ
+
+Choose YAZIO if you want calorie counting with fasting plans like 16:8 in the same app.
+Choose Eat This if you want food picks by nutrient, by feeling and by time of day, each with its source.
+What it does | YAZIO | Eat This |
+Names the best foods for a nutrient you choose | Not stated on the pages we checked | Yes |
+Shows a cheap pick and one worth paying more for | Not stated on the pages we checked | Yes |
+Food for how you feel, with doctor warning signs checked first | Not stated on the pages we checked | Yes |
+Compares foods side by side | Not stated on the pages we checked | Yes |
+Names the public source behind its numbers | Not stated on the pages we checked | Yes |
+Uses South Asian local food names | Not stated on the pages we checked | Yes |
+A food diary for logging what you eat | Yes | No |
+Barcode scanner | Yes | No |
+
+## What it costs
+
+- YAZIO Yazio Pro: Not on their pages (Named as the paid plan; no price on the pages we checked)
+Eat This: every food, list and comparison is free with no account. Plus and Family add more AI answers and a daily plan; the current prices are on the pricing page .
+
+## Using Eat This beside YAZIO
+
+There's nothing to export or import. Eat This keeps no diary and needs no account, so YAZIO can stay where it is.
+
+- Open Eat This and set how you eat once: your diet, what to leave out and your budget. See Filters .
+- Start from what you need: Now for this hour, I need… for a nutrient, I'm feeling… for a day like today. See The four ways in .
+- Read the three rows: best, best cheap and worth paying more for. See How we rank .
+- Tap the source chip on any number to open the public record behind it. See Where the numbers come from .
+
+## Check it yourself
+
+Every fact about YAZIO here comes from these pages, read on 20 Dec 2026:
+
+- www.yazio.com
+- www.yazio.com/en/yazio-vs-myfitnesspal
+- www.yazio.com/en
+The same comparison, with every row: Eat This and YAZIO .
+
+---
+
+# Moving from Yuka
+
+Source: https://eatthis-docs.aoneahsan.com/guide/compare/yuka/
+
+Yuka: A phone scanner for packaged products, with alerts for your food preferences. Read on Yuka's own pages on 20 Dec 2026 . Prices change, so the sources are at the bottom.
+
+## How they differ
+
+Choose Yuka if you want to scan packaged products in a shop and get alerts for your food preferences.
+Choose Eat This if you're choosing between whole foods like daal, eggs or amla rather than packaged products.
+What it does | Yuka | Eat This |
+Names the best foods for a nutrient you choose | Not stated on the pages we checked | Yes |
+Shows a cheap pick and one worth paying more for | Not stated on the pages we checked | Yes |
+Food for how you feel, with doctor warning signs checked first | Not stated on the pages we checked | Yes |
+Compares foods side by side | Not stated on the pages we checked | Yes |
+Names the public source behind its numbers | Not stated on the pages we checked | Yes |
+Uses South Asian local food names | Not stated on the pages we checked | Yes |
+A food diary for logging what you eat | Not stated on the pages we checked | No |
+Barcode scanner | Yes | No |
+
+## What it costs
+
+- Yuka Premium: EUR 15 a year (Open pricing: members can choose to pay more)
+Eat This: every food, list and comparison is free with no account. Plus and Family add more AI answers and a daily plan; the current prices are on the pricing page .
+
+## Using Eat This beside Yuka
+
+There's nothing to export or import. Eat This keeps no diary and needs no account, so Yuka can stay where it is.
+
+- Open Eat This and set how you eat once: your diet, what to leave out and your budget. See Filters .
+- Start from what you need: Now for this hour, I need… for a nutrient, I'm feeling… for a day like today. See The four ways in .
+- Read the three rows: best, best cheap and worth paying more for. See How we rank .
+- Tap the source chip on any number to open the public record behind it. See Where the numbers come from .
+
+## Check it yourself
+
+Every fact about Yuka here comes from these pages, read on 20 Dec 2026:
+
+- yuka.io/en/
+- yuka.io/en/premium-member/
+The same comparison, with every row: Eat This and Yuka .
+
+---
+
+# Daily plan
+
+Source: https://eatthis-docs.aoneahsan.com/guide/daily-plan/
+
+Plus and Family include a daily plan : five foods for today, one each for
+breakfast, mid-morning, lunch, the afternoon and the evening.
+
+- Each meal takes the food that gives the most of what that time of day leads with (protein at breakfast, vitamin C
+mid-morning, iron at lunch), within your diet, the foods you leave out and your budget.
+
+- No food appears twice in a day, and the plan changes every day.
+
+- Swap moves one meal to its next pick.
+
+- Under the meals, the day's protein, fibre, iron, calcium and vitamin C are added up against a day's need.
+
+On Free you can see today's plan as a preview. To be nudged at those times instead of opening the plan, set
+reminder times : each names the top pick for its part of the day.
+
+---
+
+# Eat This for developers
+
+Source: https://eatthis-docs.aoneahsan.com/guide/developers/
+
+Your saved foods, reminder times and food settings can be used from outside Eat This. A script can save a week's
+shopping list as favourites, Claude can move your lunch reminder to 1:30, your server can hear the moment you save a
+food, and your calendar can show your reminder times. All of it lives under
+Settings → Other apps , on every plan, Free included.
+
+## Four ways in
+
+Way | What it's for | Read |
+Access key and the API | Your own script or app reads and changes your data, the way you would | Access keys , The API |
+An assistant | Ask Claude, ChatGPT, Claude Code or Cursor to "save paneer to my favourites" | Assistants |
+Webhooks | Eat This tells your server when something changes | Webhooks |
+Calendar feed | Your reminder times as daily events in Google or Apple Calendar | Calendar feed |
+
+## What an outside app can reach
+
+| What | Why |
+Read and change | Your favourites, reminder times and food settings | They're yours; an app does what you could do in Eat This |
+Read only | Your plan and today's usage, and your Family | Other people are in a Family, so only Eat This itself changes it |
+Anyone | Foods, nutrients and feelings | They're public. Every key and assistant can read them |
+Never | Your plan or payment, your email, two-step sign-in, anyone else's account | There is nothing to tick for them |
+
+Removing is off unless you tick it, and only your own saved foods and reminder times can be removed from outside. When
+an assistant asks to remove one, nothing goes until you press Remove in Eat This
+( how that works ).
+
+The API hands out named fields only. A field Eat This adds later stays private until someone decides otherwise, so an
+outside app never sees a Family member's email, your invite code, what you paid, or the words of your questions.
+
+## Limits on each plan
+
+| Free | Plus | Family |
+Access keys | 5 | 25 | 50 |
+Requests a day | 5,000 | 50,000 | 100,000 |
+Webhook addresses | 3 | 20 | 40 |
+Assistant connections | 3 | 10 | 25 |
+Calendar feeds | 2 | 10 | 20 |
+
+Family numbers are for each person in it. Requests a day count every key and assistant you have, together, and start
+again at midnight UTC. Each key is also held to 120 requests a minute, so a script stuck in a loop stops itself. See
+how many you've used under Settings → Other apps → Use against your plan .
+
+## For machines
+
+- OpenAPI: /v1/openapi.json , and the
+same as Markdown at /v1/openapi.md .
+
+- MCP server: https://mbznqopsynqehmpddwbr.supabase.co/functions/v1/mcp , with its sign-in details at
+/.well-known/oauth-protected-resource .
+
+Anything here that answers about feelings or foods is a suggestion, not a diagnosis, as it is in the app.
+
+---
+
+# Access keys
+
+Source: https://eatthis-docs.aoneahsan.com/guide/developers/access-keys/
+
+An access key lets your own script or app use your Eat This data the way you would, and it does only what you ticked
+when you made it. Keys start with et_pat_ and are made under
+Settings → Other apps → Access keys .
+
+## Making a key
+
+- Press Make a key .
+
+- Under What is it for? , name it after where it will live: "Kitchen tablet", "Shopping script".
+
+- Under What it may do , tick what it may read and change (the table below).
+
+- Under Runs out after , pick 30, 90 or 365 days, or Never for a key that only reads.
+
+- Press Make the key and copy it. We email you to say a key was made.
+
+If you didn't sign in during the last 10 minutes, Eat This asks you to sign in again first. With
+two-step sign-in on, it asks for a code too.
+
+A key looks like et_pat_ followed by 43 letters, digits, - or _ , then _ and an 8-character check. A key with a
+typo in it is refused before anything else happens.
+
+## What a key may do
+
+You tick | Scope | It lets the key |
+Favourites: read | favourites:read | list the foods you saved |
+Favourites: change | favourites:write | save a food |
+Remove a saved food | favourites:delete | remove a saved food |
+Reminder times: read | reminders:read | list your reminder times, and read them as daily events |
+Reminder times: change | reminders:write | add or move a time, or turn one on or off |
+Remove a time | reminders:delete | remove a reminder time |
+Food settings: read | preferences:read | read your diet, foods you leave out, units, region and quiet hours |
+Food settings: change | preferences:write | change them |
+Plan and usage: read | account:read | read your plan, past plans and questions asked each day |
+Family: read | household:read | read your Family plan and who is in it, by the name each one shows |
+(nothing to tick) | catalogue:read | read foods, nutrients and feelings. Every key has it |
+
+The two Remove ticks are off unless you tick them. Your Family has only a read tick: other people are in it.
+
+## When a key runs out
+
+A key that changes anything runs out after 30, 90 or 365 days, so a key you forgot about stops by itself. Only a key
+that just reads may be set to Never . Each key in the list shows when it runs out and when it was last used.
+
+## Showing a key again
+
+The key shows by itself once, when you make it. After that, Show the key works only within 10 minutes of a sign-in,
+and with two-step sign-in on, that sign-in must have included the code (a remembered browser doesn't count). Outside
+those 10 minutes the button reads Sign in again to show it . It's how Eat This knows the person at the screen is
+still you. Webhook signing secrets and calendar addresses follow the same rule.
+
+## Replacing a key
+
+Press Replace when a key may have been seen by someone else, or to swap it on a schedule. You get a new key with the
+same name and ticks. The old one keeps working for 24 hours, then stops, so you have a day to swap it in. If the old
+key had an end date, the new one runs 90 days; a Never key stays Never . Replacing follows the 10-minute rule,
+like making one.
+
+## Removing a key
+
+Press Remove , then press again. Anything using the key stops working at once.
+
+## Checking a key
+
+GET /v1/token tells you what the key you sent is and what it may do:
+
+```
+curl -s https://mbznqopsynqehmpddwbr.supabase.co/functions/v1/api/v1/token \
+
+-H "Authorization: Bearer $EATTHIS_KEY"
+```
+
+```
+{
+
+"data": {
+
+"kind": "pat",
+
+"user_id": "your account id",
+
+"client_id": null,
+
+"scopes": ["catalogue:read", "favourites:read", "favourites:write"]
+
+}
+
+}
+```
+
+## Keeping it safe
+
+A key acts as you. Keep it on your own server or computer, in an environment variable rather than in code you share.
+Eat This's API doesn't answer web pages on other sites, so a key never needs to sit in a browser.
+
+---
+
+# The Eat This API
+
+Source: https://eatthis-docs.aoneahsan.com/guide/developers/api/
+
+The API answers at one base URL, takes an access key in the Authorization header and answers in
+JSON. The full machine description is the
+OpenAPI document ; this page is the same
+thing for people.
+
+```
+BASE=https://mbznqopsynqehmpddwbr.supabase.co/functions/v1/api/v1
+
+EATTHIS_KEY=et_pat_your_key_here
+```
+
+Every example below uses those two. The OpenAPI document needs no key:
+
+```
+curl -s "$BASE/openapi.json"
+```
+
+## Signing requests
+
+Send the key as a bearer token:
+
+```
+curl -s "$BASE/favourites" -H "Authorization: Bearer $EATTHIS_KEY"
+```
+
+An app you connected through Eat This's own sign-in page sends its OAuth token the same way. The API is for servers and
+scripts: it doesn't answer web pages on other sites.
+
+## What comes back
+
+One record is wrapped in data . A list adds meta :
+
+```
+{
+
+"data": [
+
+{ "id": "…", "food_slug": "almonds", "food_name": "Almonds", "created_at": "2026-11-21T08:02:11.401Z" }
+
+],
+
+"meta": { "next_cursor": null, "limit": 20 }
+
+}
+```
+
+A removal with an access key answers 204 with no body. Bodies you send are JSON objects with
+Content-Type: application/json , 64 KB at most.
+
+## Errors
+
+Every error has the same shape, and correlation_id lets us find the request in our logs if you write to us:
+
+```
+{
+
+"error": {
+
+"code": "invalid_token",
+
+"message": "The credential is missing, invalid, expired or revoked.",
+
+"correlation_id": "req_091c4318fbce525c"
+
+}
+
+}
+```
+
+That one is real: it's what curl -s "$BASE/foods" answers without a key.
+
+Code | Status | What happened |
+invalid_request | 400 | A field, filter, sort, limit or cursor isn't valid. details.issues names the fields |
+invalid_token | 401 | No key, or it's mistyped, expired, replaced past its 24 hours, or removed |
+scope_required | 403 | The key wasn't given this. details.scope names the tick it needs |
+not_found | 404 | Nothing at this address for this key. Someone else's record answers the same |
+method_not_allowed | 405 | This address doesn't do that, such as writing to your Family |
+conflict | 409 | A rule of your plan, such as "That's all 3 reminder times on Free." |
+payload_too_large | 413 | The body is over 64 KB |
+rate_limited | 429 | Over 120 a minute for this key, or your plan's requests a day |
+internal | 500 | Our side. Try again; quote the correlation_id if it keeps happening |
+
+## Pages of results
+
+A list returns 20 records unless you ask for between 1 and 50 with limit . When there are more, meta.next_cursor
+holds a cursor; send it back as cursor , with the same sort and filters, for the next page. null means the last
+page. A cursor that doesn't match its query, or has run out, answers 400 : start again without it.
+
+```
+curl -s "$BASE/favourites?limit=50&sort=created_at" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/favourites?limit=50&sort=created_at&cursor=CURSOR_FROM_META" -H "Authorization: Bearer $EATTHIS_KEY"
+```
+
+## Rate limits
+
+Every answer carries RateLimit-Limit , RateLimit-Remaining and RateLimit-Reset (seconds until the window
+resets) for whichever limit is closest. A 429 adds Retry-After . Each key may make 120 requests a minute; each
+person may make 5,000 a day on Free, 50,000 on Plus and 100,000 on Family, across every key and assistant, reset at
+midnight UTC.
+
+## Favourites
+
+The foods you saved, newest first. A favourite's id is its food's id. Save a food by the name in its Eat This
+address ( eatthis.aoneahsan.com/food/almonds → almonds ); saving one already saved gives the same favourite back.
+There is nothing to change on a favourite, so there is no update.
+
+Field | |
+id | the food's id |
+food_slug | the food's name in its address; the only field you send |
+food_name | the food's name |
+created_at | when you saved it |
+
+```
+# list: favourites:read
+
+curl -s "$BASE/favourites" -H "Authorization: Bearer $EATTHIS_KEY"
+
+# one: favourites:read
+
+curl -s "$BASE/favourites/FOOD_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+
+# save: favourites:write, answers 201
+
+curl -s -X POST "$BASE/favourites" -H "Authorization: Bearer $EATTHIS_KEY" \
+
+-H "Content-Type: application/json" -d '{"food_slug":"almonds"}'
+
+# remove: favourites:delete, answers 204
+
+curl -s -X DELETE "$BASE/favourites/FOOD_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+```
+
+## Reminder times
+
+When Eat This reminds you to eat. You send the time on your own clock, HH:MM in 24 hours; times come back as
+HH:MM:SS . Eat This works out the part of the day it falls in, and the reminder itself still arrives as a
+notification on your phone.
+
+Field | |
+id | the reminder time |
+at_local | the time of day, such as 13:30 |
+slot | worked out from the time: early-morning 04:00–06:59, breakfast 07:00–09:59, mid-morning 10:00–11:59, lunch 12:00–14:59, afternoon 15:00–17:59, evening 18:00–20:59, late-night the rest |
+is_on | false keeps the time but sends no reminder; new times are on unless you send false |
+created_at , updated_at | when it was added and last changed |
+
+Free holds 3 reminder times and Plus and Family 8. A new time past that answers 409 .
+
+```
+# list, earliest first: reminders:read
+
+curl -s "$BASE/reminders" -H "Authorization: Bearer $EATTHIS_KEY"
+
+# one: reminders:read
+
+curl -s "$BASE/reminders/REMINDER_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+
+# add: reminders:write, answers 201
+
+curl -s -X POST "$BASE/reminders" -H "Authorization: Bearer $EATTHIS_KEY" \
+
+-H "Content-Type: application/json" -d '{"at_local":"13:30"}'
+
+# move, or turn off: reminders:write
+
+curl -s -X PATCH "$BASE/reminders/REMINDER_ID" -H "Authorization: Bearer $EATTHIS_KEY" \
+
+-H "Content-Type: application/json" -d '{"at_local":"14:00","is_on":false}'
+
+# remove: reminders:delete, answers 204
+
+curl -s -X DELETE "$BASE/reminders/REMINDER_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+```
+
+## Food settings
+
+One record: the settings every list in Eat This follows. Change any of them with PATCH .
+
+Field | Values |
+diet | everything , pescatarian , eggetarian , vegetarian , vegan |
+exclude_allergens | foods you leave out, any of dairy , eggs , fish , gluten , peanuts , sesame , shellfish , soy , tree-nuts |
+region_code | where you buy food, such as PK |
+units | metric or us |
+quiet_from , quiet_to | quiet hours, HH:MM |
+id , updated_at | read only |
+
+```
+# read: preferences:read (a list of one)
+
+curl -s "$BASE/preferences" -H "Authorization: Bearer $EATTHIS_KEY"
+
+# one, by its id from the list: preferences:read
+
+curl -s "$BASE/preferences/PREFERENCES_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+
+# change: preferences:write
+
+curl -s -X PATCH "$BASE/preferences/PREFERENCES_ID" -H "Authorization: Bearer $EATTHIS_KEY" \
+
+-H "Content-Type: application/json" -d '{"diet":"vegetarian","exclude_allergens":["peanuts","sesame"]}'
+```
+
+## Plan and usage
+
+All three need account:read and are read only.
+
+- account , one record: plan , plan_name , plan_source ( polar , admin or referral ), plan_ends_at ,
+renews , limits (what your plan allows), ai_questions_today , ai_questions_per_day , and your invites:
+invites_confirmed , invites_pending , invites_needed .
+
+- plans , every plan you've had, newest first: plan , source , starts_at , ends_at , renews , created_at .
+
+- ai_usage , questions asked each day, newest first: day , questions . Filter with day.gte and day.lt .
+
+```
+curl -s "$BASE/account" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/account/ACCOUNT_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/plans" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/plans/PLAN_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/ai_usage?day.gte=2026-11-01&day.lt=2026-12-01" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/ai_usage/USAGE_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+```
+
+## Family
+
+Read only, with household:read , because other people are in it: no key or assistant can invite, join or leave. A
+write answers 405 .
+
+- household : seats , members , my_role ( owner or member ), created_at .
+
+- household_members : everyone in it, by the name each one shows: household_id , display_name , role ,
+joined_at . Never an email.
+
+```
+curl -s "$BASE/household" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/household/HOUSEHOLD_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/household_members" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/household_members/MEMBER_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+```
+
+## Reminder days
+
+Your reminder times that are on, as one event a day from a week back to eight weeks ahead, at your region's time:
+reminder_id , title (such as "Breakfast · Eat This"), starts_at , ends_at (15 minutes later), updated_at . It
+needs reminders:read . The calendar feed serves the same events.
+
+```
+curl -s "$BASE/reminder_days?limit=50" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/reminder_days/REMINDER_DAY_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+```
+
+## The food catalogue
+
+Foods, nutrients and feelings are public, and every key and assistant can read them without a tick. Published foods
+only, as the site shows them.
+
+- foods : slug , name , food_group , diet ( plant , dairy , egg , fish , shellfish , meat ),
+allergens , prep ( ready , cook , soak , grind ), serving_grams , serving_label . Filter with slug.eq .
+
+- nutrients : the ten nutrients Eat This measures, each with its id (such as magnesium ), name , unit and
+daily_value .
+
+- food_nutrients : how much of a nutrient a food holds per 100 g ( per_100g ), with the public record it comes from
+( source_ref , source_checked_on ). Empty means not measured. Filter with food_id.eq and nutrient_key.eq .
+
+- feelings : slug , name , nutrients_of_interest , and red_flags : signs that call for a doctor or emergency
+care, not food, most serious first.
+
+- feeling_foods : the foods suggested for a feeling, with evidence ( strong , some or traditional ), basis
+and citation_refs . Filter with feeling_id.eq .
+
+```
+curl -s "$BASE/foods?slug.eq=almonds" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/foods/FOOD_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/nutrients" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/nutrients/magnesium" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/food_nutrients?food_id.eq=FOOD_ID&nutrient_key.eq=magnesium" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/food_nutrients/FOOD_ID:magnesium" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/feelings" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/feelings/FEELING_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/feeling_foods?feeling_id.eq=FEELING_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+
+curl -s "$BASE/feeling_foods/FEELING_FOOD_ID" -H "Authorization: Bearer $EATTHIS_KEY"
+```
+
+```
+{
+
+"data": [
+
+{
+
+"id": "…",
+
+"slug": "almonds",
+
+"name": "Almonds",
+
+"food_group": "nuts",
+
+"diet": "plant",
+
+"allergens": ["tree-nuts"],
+
+"prep": "ready",
+
+"serving_grams": 28.35,
+
+"serving_label": "1 oz (23 almonds)"
+
+}
+
+],
+
+"meta": { "next_cursor": null, "limit": 20 }
+
+}
+```
+
+What the catalogue says about a feeling is a suggestion, not a diagnosis. Show its red_flags before its foods, as Eat
+This does.
+
+---
+
+# Connect Claude, ChatGPT, Claude Code or Cursor
+
+Source: https://eatthis-docs.aoneahsan.com/guide/developers/assistants/
+
+Add one address to your assistant, sign in to Eat This when it asks, and tick what it may do. Then you can ask it things
+like "save paneer to my favourites" or "move my lunch reminder to 1:30", and it does it in your Eat This. The address:
+
+```
+https://mbznqopsynqehmpddwbr.supabase.co/functions/v1/mcp
+```
+
+It is the same for everyone; signing in is what ties it to your account. The steps are also under
+Settings → Other apps → Connect an assistant .
+
+## Claude
+
+- In Claude, open Settings , then Connectors , and choose Add custom connector .
+
+- Call it Eat This and paste the address above.
+
+- Press Connect . Eat This opens; tick what Claude may do and press Approve .
+
+## ChatGPT
+
+- In ChatGPT, open Settings , then Apps & Connectors , then Advanced , and turn on Developer mode .
+
+- Choose Create , call it Eat This, paste the address and pick OAuth .
+
+- Press Create . Sign in to Eat This when it asks, tick what ChatGPT may do and approve.
+
+## Claude Code
+
+-
+In a terminal, run:
+
+```
+claude mcp add --transport http eat-this https://mbznqopsynqehmpddwbr.supabase.co/functions/v1/mcp
+```
+
+-
+Start Claude Code, type /mcp , pick eat-this and choose Authenticate .
+
+-
+Your browser opens Eat This. Tick what it may do and approve.
+
+## Cursor
+
+-
+Open Cursor Settings , then MCP , and choose Add new MCP server .
+
+-
+Add eat-this under mcpServers :
+
+```
+{
+
+"mcpServers": {
+
+"eat-this": { "url": "https://mbznqopsynqehmpddwbr.supabase.co/functions/v1/mcp" }
+
+}
+
+}
+```
+
+-
+Cursor shows Needs login next to eat-this. Press it and approve in Eat This.
+
+## What you approve
+
+Eat This's own page shows which app is asking and where it will send you back. Reading is ticked for you; changing and
+removing are up to you, from the same list as access keys . Your Family stays read
+only. Your plan, payment, email and two-step sign-in are never reachable. You can give the connection your own name
+under Call this connection , and the page shows how many connections your plan has left (3 on Free, 10 on Plus, 25
+on Family). We email you when an app connects.
+
+The assistant sees only the tools your ticks allow, plus the public food catalogue. Each record type has list_ and
+get_ tools, such as list_favourites or get_reminders ; where you allowed changes there are create_favourites ,
+create_reminders , update_reminders and update_preferences ; where you allowed removing there are
+prepare_delete_favourites and prepare_delete_reminders . A list returns up to 50 items with a cursor for more.
+
+## Removing things waits for you
+
+An assistant never removes anything by itself. When it asks to remove a saved food or a reminder time, Eat This makes a
+link, eatthis.aoneahsan.com/developers/confirm/… , which the assistant hands to you. The request also shows under
+Settings → Other apps → Connected apps → Waiting for you .
+
+The page shows what would go: one saved food (its page stays, and you can save it again), or one reminder time (your
+phone stops reminding you at that time; the others stay). Nothing happens unless you press Remove . Keep it
+leaves everything as it is, and the request runs out by itself 10 minutes after the assistant asked. A request that ran
+out removes nothing.
+
+The same holds for any app you connected through Eat This's sign-in page and that uses the API: its removal answers
+202 with a confirm_url and an expires_at instead of removing.
+
+## Disconnecting
+
+Open Settings → Other apps → Connected apps and press Remove next to the assistant. It can't reach your Eat This
+from that moment, even with a token it already holds. Rename changes the name you see there.
+
+Assistant requests count towards your plan's requests a day , with your access keys.
+
+---
+
+# Reminder times in your calendar
+
+Source: https://eatthis-docs.aoneahsan.com/guide/developers/calendar-feed/
+
+Eat This can give you a private calendar address that your calendar app checks by itself. Each reminder time that is on
+shows as a daily event, at your region's time. The address reaches your reminder times and nothing else in your
+account.
+
+## Making the address
+
+- Open Settings → Other apps → Reminder times in your calendar .
+
+- Press Make a calendar address and copy it. We email you to say an address was made.
+
+- Paste it into your calendar app:
+
+- Google Calendar: Other calendars, then From URL .
+
+- Apple Calendar: File, then New Calendar Subscription .
+
+Making an address, and showing it again later, follow the 10-minute rule . Free
+holds 2 addresses, Plus 10 and Family 20.
+
+The address looks like this, with your own feed id and an et_cal_ key in place of the capitals:
+
+```
+https://mbznqopsynqehmpddwbr.supabase.co/functions/v1/api/v1/calendar/FEED_ID.ics?k=et_cal_KEY
+```
+
+## What it shows
+
+- One event a day for each reminder time that is on, from a week back to eight weeks ahead.
+
+- Each event starts at the reminder time, lasts 15 minutes and is named after its part of the day, such as
+"Breakfast · Eat This" or "Lunch · Eat This".
+
+- Times follow the time zone of the region in your food settings.
+
+Move, add or turn off a reminder time in Eat This and the calendar follows the next time your app checks. Calendar apps
+choose how often that is, and some wait hours between checks. The reminders themselves still come as
+notifications on your phone ( how reminders work ); the calendar is another place to see them.
+
+## Keeping it private
+
+Anyone with the address sees your reminder times, so keep it to yourself. If it gets out, press Remove : calendars
+using it stop updating, and you can make a new one.
+
+---
+
+# Developer changelog
+
+Source: https://eatthis-docs.aoneahsan.com/guide/developers/changelog/
+
+## 2026-11-21: the open platform
+
+Eat This can now be used from outside the app, on every plan.
+
+- API v1 at https://mbznqopsynqehmpddwbr.supabase.co/functions/v1/api/v1 : favourites, reminder times and food
+settings to read and change; plan, usage and Family to read; foods, nutrients and feelings for any key. OpenAPI at
+/v1/openapi.json . See The API .
+
+- Access keys ( et_pat_… ) with ticks for what each may do, an end date, a 24-hour overlap when replaced, and the
+10-minute rule for showing one again. See Access keys .
+
+- An MCP server for Claude, ChatGPT, Claude Code and Cursor, where a removal waits for your yes. See
+Assistants .
+
+- Webhooks for ten events, signed with Standard Webhooks. See Webhooks .
+
+- A calendar feed of your reminder times. See Calendar feed .
+
+- Two-step sign-in , optional for everyone and required for staff. See Two-step sign-in .
+
+---
+
+# Two-step sign-in
+
+Source: https://eatthis-docs.aoneahsan.com/guide/developers/two-step-sign-in/
+
+With two-step sign-in on, signing in to Eat This asks for Google and then a six-digit code from an app on your phone, so
+someone with your Google password still can't get in. It's optional, on every plan, and takes about two minutes to set
+up under Settings → Security .
+
+## Setting it up
+
+- Press Set up two-step sign-in .
+
+- Scan the QR code with an authenticator app: Google Authenticator, Microsoft Authenticator, 2FAS or any app that
+shows six-digit codes. Can't scan it? Type the setup key instead.
+
+- Type the six digits the app shows.
+
+- Keep the ten recovery codes: Copy all ten or Download as a file , tick I have saved these codes somewhere
+safe , and press Finish . This is the only time they show.
+
+From then on, keys, webhook secrets and calendar addresses ask for a code as well as a recent sign-in before they
+show again ( the 10-minute rule ).
+
+Five wrong codes in a row pause codes for ten minutes. If codes keep failing, check the time on your phone is set
+automatically.
+
+## Recovery codes
+
+Each code works once, in place of the six digits. Settings → Security shows how many of the ten are left and warns
+when three or fewer remain. Make new recovery codes asks for a code from your app, then replaces the whole set:
+the old ones stop working at once. Keep them somewhere other than your phone. We email you whenever one is used.
+
+## Remembering a browser
+
+After a code, tick Remember this browser for 7 days and that browser signs in with Google alone until the date
+shown. Only tick it on your own phone or computer. The 7 days run from that sign-in and aren't extended by visits.
+Showing a key or secret, changing two-step sign-in, and admin screens still ask for a code.
+
+Settings → Security lists every remembered browser, marks the one you're on, and lets you Forget one or Forget
+every browser . Signing out forgets the browser you sign out of. Turning two-step sign-in off forgets them all.
+
+## A new phone, or a lost one
+
+- You still have the old phone: Settings → Security → Set up a new phone , type a code from the old one, then
+scan the new code on the new phone. Your recovery codes stay the same.
+
+- The phone is lost or reset: sign in with Google, choose Use a recovery code instead and type one of your ten.
+You're in, and two-step sign-in stays on. Press Set up the new phone straight away; you have ten minutes to scan
+the new code before you'd need another recovery code.
+
+## Turning it off
+
+Settings → Security → Turn off two-step sign-in , then type a code from your app. Signing in then needs Google only.
+Staff accounts that run Eat This's admin screens can't turn it off: those screens stay closed without it.
+
+## Lost both the phone and the codes
+
+Write to aoneahsan@gmail.com from the email address your Eat This account uses. Before
+anything changes, support checks it's you with at least two of these:
+
+- you wrote from the account's own email address;
+
+- you named your plan and the month it started;
+
+- you named two foods you've saved.
+
+Support then turns two-step sign-in off for your account, which also clears your recovery codes and remembered
+browsers, and we email you to say so. Sign in with Google and set it up again.
+
+What support can't do: see your recovery codes (we keep only a scrambled copy of each), see a key, secret or
+calendar address in full (support sees names and the first characters), or skip the checks above. Every reset is
+recorded against the support request it came from.
+
+## Recent sign-ins
+
+Settings → Security also shows the last ten times your account signed in, and how: Google, Google and a code, a
+remembered browser, or a recovery code. One you don't recognise? Press Sign out everywhere else , then turn on
+two-step sign-in.
+
+---
+
+# Webhooks
+
+Source: https://eatthis-docs.aoneahsan.com/guide/developers/webhooks/
+
+Eat This sends your server a signed POST the moment something changes: a food saved, a reminder moved, a plan
+started. Add your server's address under
+Settings → Other apps → Webhooks , tick the events to send, and
+check each signature with the secret Eat This gives you.
+
+## Adding an address
+
+- Press Add an address and paste your server's address.
+
+- Under Send me these , tick the events you want.
+
+- Press Add the address and copy the signing secret into your server. It starts with whsec_ . We email you
+to say an address was added.
+
+The address must be https:// on port 443 or 8443, with no name or password in it, and it must be public: an address on
+your own network, a private address, or Eat This itself is refused. Adding an address, and showing its secret again
+later, follow the 10-minute rule . Free holds 3 addresses, Plus 20 and Family 40.
+
+## What we send
+
+Every delivery has the same body:
+
+```
+{
+
+"type": "favourite.added",
+
+"timestamp": "2026-11-21T08:02:11.401Z",
+
+"data": {
+
+"id": "…",
+
+"food_slug": "almonds",
+
+"food_name": "Almonds",
+
+"created_at": "2026-11-21T08:02:11.401Z"
+
+}
+
+}
+```
+
+data carries the same fields the API gives for that record, no more. Events from the app and from the API
+are the same: a food saved on your phone sends favourite.added just as one saved by a script does.
+
+Event | When | data |
+favourite.added | A food is saved | id (the food's), food_slug , food_name , created_at |
+favourite.removed | A saved food is removed | the same |
+reminder.created | A time is added | id , slot , at_local , is_on , created_at , updated_at |
+reminder.updated | A time is moved, or turned on or off | the same |
+reminder.deleted | A time is removed | the same |
+preferences.updated | Diet, foods left out, units, region or quiet hours change | id only |
+plan.started | Plus or Family starts | id , plan , source , starts_at , ends_at , renews , created_at |
+plan.ended | A plan ends, including early | the same |
+household.member_joined | Someone joins your Family | id (the person's), household_id , display_name , role , joined_at |
+household.member_left | Someone leaves your Family | the same |
+webhook.test | You press Send a test event | { "message": "Test event" } |
+
+preferences.updated carries only the id : the foods you leave out are allergy information, so your server reads them
+with its own key ( GET /v1/preferences ) rather than finding them in every delivery log. A Family join or leave goes to
+everyone in that Family, and to the person who joined or left.
+
+## Checking the signature
+
+Each delivery carries three headers, per Standard Webhooks :
+
+Header | Holds |
+webhook-id | the event's id, msg_… , the same on every retry |
+webhook-timestamp | when this try was sent, in Unix seconds |
+webhook-signature | v1, and a base64 HMAC-SHA256; two of them, space-separated, while a secret is being replaced |
+
+The signature is the HMAC-SHA256 of webhook-id , . , webhook-timestamp , . and the raw body, keyed with the secret
+after whsec_ , base64-decoded. Check it against the body exactly as it arrived, before any JSON parsing, and refuse a
+timestamp more than five minutes off.
+
+### Node
+
+```
+import { createHmac, timingSafeEqual } from 'node:crypto';
+
+/** True when the request really came from Eat This. `rawBody` is the body exactly as received. */
+
+export function verifyEatThis(secret, headers, rawBody) {
+
+const id = headers['webhook-id'];
+
+const timestamp = headers['webhook-timestamp'];
+
+const signatures = headers['webhook-signature'];
+
+if (!id || !timestamp || !signatures) return false;
+
+if (Math.abs(Date.now() / 1000 - Number(timestamp)) > 300) return false;
+
+const key = Buffer.from(secret.replace(/^whsec_/, ''), 'base64');
+
+const expected = createHmac('sha256', key).update(`${id}.${timestamp}.${rawBody}`).digest();
+
+return signatures.split(' ').some((part) => {
+
+const [version, value] = part.split(',');
+
+if (version !== 'v1' || !value) return false;
+
+const given = Buffer.from(value, 'base64');
+
+return given.length === expected.length && timingSafeEqual(given, expected);
+
+});
+
+}
+```
+
+With Express, take the body raw so it isn't re-serialised:
+
+```
+app.post('/eat-this', express.raw({ type: 'application/json' }), (req, res) => {
+
+if (!verifyEatThis(process.env.EATTHIS_WEBHOOK_SECRET, req.headers, req.body.toString('utf8'))) {
+
+return res.status(401).end();
+
+}
+
+const event = JSON.parse(req.body.toString('utf8'));
+
+res.status(204).end();
+
+console.log(event.type, event.data);
+
+});
+```
+
+### Python
+
+```
+import base64
+
+import hashlib
+
+import hmac
+
+import time
+
+def verify_eat_this(secret: str, headers, raw_body: bytes) -> bool:
+
+"""True when the request really came from Eat This. raw_body is the body exactly as received."""
+
+msg_id = headers.get("webhook-id")
+
+timestamp = headers.get("webhook-timestamp")
+
+signatures = headers.get("webhook-signature")
+
+if not (msg_id and timestamp and signatures and timestamp.isdigit()):
+
+return False
+
+if abs(time.time() - int(timestamp)) > 300:
+
+return False
+
+key = base64.b64decode(secret.removeprefix("whsec_"))
+
+signed = f"{msg_id}.{timestamp}.".encode() + raw_body
+
+expected = base64.b64encode(hmac.new(key, signed, hashlib.sha256).digest()).decode()
+
+for part in signatures.split(" "):
+
+version, _, value = part.partition(",")
+
+if version == "v1" and hmac.compare_digest(value, expected):
+
+return True
+
+return False
+```
+
+In Flask, pass request.headers and request.get_data() . Both samples were checked against signatures made the way
+Eat This makes them, including the two-secret case. The official Standard Webhooks libraries work too.
+
+## Answering
+
+Answer with any 2xx within 10 seconds, then do the work. Eat This doesn't follow redirects and reads only the start
+of your answer. Keep the webhook-id s you've handled: a retry, or Send again , repeats the same id, so your server
+can tell it's a repeat.
+
+## Retries and turning off
+
+A try fails when your server answers anything but 2xx , or nothing within 10 seconds. Each event gets eight tries:
+straight away, then 5 seconds, 5 minutes, 30 minutes, 2 hours, 5 hours, 10 hours and 10 hours after the one before,
+about 27 hours in all. After the eighth, that event stops, and you can send it again from What we sent .
+
+Eat This turns the address off, and emails you, when your server answers 410 Gone , or when deliveries have failed
+without a break for 5 days. Fix the server, then press Turn back on ; new events go out from then, and nothing is
+lost from What we sent , which keeps 30 days.
+
+## Managing an address
+
+- Send a test event sends webhook.test to that address only. Its answer shows under What we sent .
+
+- What we sent lists each event, your server's answer, how long it took and which try it was. Send again
+repeats one.
+
+- Pause holds events; they wait and go when you press Resume .
+
+- Replace the secret makes a new one. For 24 hours both the old and the new secret sign every event, so you can
+swap it without missing one.
+
+- Remove stops everything to that address.
+
+---
+
+# Evidence and safety
+
+Source: https://eatthis-docs.aoneahsan.com/guide/evidence-and-safety/
+
+## Warning signs come first
+
+Every "I'm feeling…" page starts with warning signs taken from NHS condition pages, sorted into three levels:
+
+Level | What happens |
+Emergency | The page tells you to call your local emergency number. No foods are shown. |
+See a doctor today | The page says so, and no foods are shown. |
+Book a doctor | The advice comes first, with the foods below it. |
+
+## Three evidence grades
+
+Grade | Meaning |
+Strong | A guideline, position stand or WHO statement backs this use of the food or its nutrient. |
+Some | At least one trial or review supports it. Often the trial used a supplement or extract, and the page says so. |
+Traditional | Common traditional use with no good trial behind it. Listed last, and labelled. |
+
+Each food on a feeling page links the study or guideline behind its grade.
+
+## What Eat This never does
+
+It never diagnoses, treats or promises an outcome. It never suggests a dose, a supplement or a medicine. If something
+feels seriously wrong, it's not a food question: call your local emergency number.
+
+---
+
+# Questions
+
+Source: https://eatthis-docs.aoneahsan.com/guide/faq/
+
+Is one amla really worth four oranges?
+Gram for gram it's worth 4.7. Fruit for fruit it's about one, because a market amla weighs about a quarter of an
+orange. See Where the numbers come from .
+
+How many eggs give 30 g of protein?
+About 5. One large egg gives 6.3 g.
+
+Why isn't my favourite healthy food on the protein list?
+A food counts only if one serving gives at least 5% of a day's need. See How we rank .
+
+Do you sell supplements?
+No. Eat This lists whole foods only, and takes no money from food brands.
+
+Can I use it without an account?
+Yes. Everything to read works without one, and your settings stay on your device.
+
+Is this medical advice?
+No. It's a suggestion, not a diagnosis. Check with your doctor, especially if you're pregnant, on medication or managing
+a condition.
+
+---
+
+# Filters
+
+Source: https://eatthis-docs.aoneahsan.com/guide/filters/
+
+Every list and search has the same filter bar.
+
+- Diet: everything, vegetarian (plants and dairy), eggetarian (plus eggs), vegan (plants only), pescatarian (no meat).
+
+- Budget: any price, cheap only, or up to moderate.
+
+- Preparation: ready to eat, needs cooking, soak first, grind first.
+
+- Leave out: dairy, eggs, gluten, tree nuts, peanuts, soy, sesame, fish, shellfish.
+
+- Sort: most per serving, most for the money, fewest calories, most per 100 g.
+
+Filters live in the page address, so a filtered list can be bookmarked or shared.
+
+## When a list runs thin
+
+Some filters leave few real sources, and we say so rather than padding the list. The clearest case is vitamin B12 for
+vegans: no natural plant food on our list gives a meaningful amount. The page tells you that, and suggests asking your
+doctor about it.
+
+Halal only or no pork? Nothing on our list is pork, and how meat is slaughtered is up to your butcher, so neither filter
+would hide a food.
+
+---
+
+# Mother & baby
+
+Source: https://eatthis-docs.aoneahsan.com/guide/mother/
+
+Three stages, each with its own daily needs, foods to take care with, and feelings and conditions:
+
+- Trying for a baby
+
+- Pregnancy , by trimester and by week, 1 to 42
+
+- Breastfeeding
+
+Open it in the app: Mother & baby in Eat This .
+
+## It suggests, it never diagnoses
+
+Every page names foods and gives the reason. None of it is medical advice, a dose or a plan. A suggestion, not a
+diagnosis. Check with your doctor or midwife.
+
+Folic acid and vitamin D come up in pregnancy, but Eat This never gives an amount. Ask your doctor, midwife or
+pharmacist which one is right for you.
+
+## Warning signs come first
+
+Every feeling and condition starts with its warning signs. If one matches, you get who to contact, not a food list.
+The levels are the same as the rest of the app: Evidence and safety .
+
+## Your stage stays on your phone
+
+Picking a stage only changes what you see: the foods, the limits and the feelings for that stage. The choice is kept
+on your phone and never sent anywhere, so Eat This holds no health data about you.
+
+## In this section
+
+- Stages and daily needs
+
+- What to avoid or limit
+
+- Feelings and conditions
+
+- How we checked this
+
+---
+
+# Feelings and conditions
+
+Source: https://eatthis-docs.aoneahsan.com/guide/mother/feelings/
+
+Each page in the app checks warning signs before anything else. They come in three levels:
+
+Level | What to do |
+Emergency | Call your local emergency number now. No foods are shown. |
+Urgent | Contact your midwife or doctor today. No foods are shown. |
+Doctor | Book a visit. The foods are shown below the advice. |
+
+Food grades are explained in Evidence and safety .
+
+## Warning signs on every pregnancy page
+
+These are checked on every feeling and condition that covers pregnancy, alongside its own signs.
+
+- Emergency, call your local emergency number now. Severe tummy pain or heavy bleeding.
+
+- Urgent, contact your midwife or doctor today. Your baby is moving less, has stopped moving, or the pattern has changed.
+
+- Urgent, contact your midwife or doctor today. Sudden swelling of your face, hands or feet, a severe headache, or blurred vision or flashing lights.
+
+- Urgent, contact your midwife or doctor today. Sudden shortness of breath, or breathlessness with chest pain.
+
+- Urgent, contact your midwife or doctor today. Bleeding from the vagina, or fluid leaking.
+
+- Urgent, contact your midwife or doctor today. A high temperature, or itchy skin.
+
+Sources: NHS, pregnancy symptoms you need to get help for · NHS, stomach pain in pregnancy · NHS, your baby's movements
+
+On breastfeeding pages this one is checked too:
+
+- Emergency, call your local emergency number now. You feel you can't keep yourself or someone else safe.
+
+Source: NHS, where to get urgent help for mental health
+
+## Feeling sick or being sick
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- Urgent, contact your midwife or doctor today. You can't keep food or fluids down for 24 hours, or your pee is very dark or you haven't peed for 8 hours.
+
+- Urgent, contact your midwife or doctor today. You're vomiting blood, have tummy pain or a high temperature, feel very weak or faint when you stand, or have lost weight.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- Dry toast or a plain biscuit in the morning.
+
+- Small, frequent meals of plain foods.
+
+- Cold food if the smell of hot meals makes you feel sick.
+
+- Sip drinks little and often.
+
+Foods
+
+- Ginger: strong evidence. The NHS suggests foods or drinks with ginger.
+
+- Brown rice: strong evidence. The NHS names bread and rice as plain, high-carbohydrate, low-fat foods.
+
+- Whole wheat flour: strong evidence. The NHS names bread and rice as plain, high-carbohydrate, low-fat foods.
+
+Source: NHS, vomiting and morning sickness
+
+## Heartburn or indigestion
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- Urgent, contact your midwife or doctor today. Heartburn that doesn't go away with antacids, severe pain just below your ribs, or feeling very unwell.
+
+- Doctor, book a visit. Trouble swallowing, a hoarse voice, a cough that keeps coming back, swollen glands on both sides of your neck, pain or swelling in your stomach, or weight loss.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- Smaller meals more often.
+
+- Nothing in the 3 hours before bed.
+
+- Sit upright while you eat and for a while after.
+
+- Less caffeine, and fewer rich, spicy or fatty foods.
+
+Foods: none. No food is named for heartburn. How and when you eat makes the difference.
+
+Sources: NHS, indigestion and heartburn in pregnancy · NHS, swollen ankles, feet and fingers in pregnancy
+
+## Constipation
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- None of its own.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- Drink plenty of water with the extra fibre.
+
+Foods
+
+- Prunes: strong evidence. High-fibre; dried fruit is an NHS pregnancy snack.
+
+- Dried figs: strong evidence. High-fibre dried fruit.
+
+- Red lentils: strong evidence. High-fibre pulse.
+
+- Chickpeas: strong evidence. High-fibre pulse.
+
+- Pear: strong evidence. Fruit with fibre.
+
+- Brown rice: strong evidence. Wholegrain, higher-fibre starch.
+
+Sources: NHS, common health problems in pregnancy · NHS, have a healthy diet in pregnancy
+
+## Piles
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- None of its own.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- Plenty of water.
+
+- Ask your doctor, midwife or pharmacist before using any cream or medicine for piles.
+
+Foods
+
+- Whole wheat flour: strong evidence. Wholemeal bread or roti keeps stools soft.
+
+- Red lentils: strong evidence. High-fibre.
+
+- Apple: strong evidence. Fruit with fibre.
+
+Sources: NHS, piles in pregnancy · NHS, common health problems in pregnancy
+
+## Tired all the time
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- Doctor, book a visit. You can't sleep and also feel hopeless or have lost interest in things you enjoyed.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- No tea, coffee or cola in the evening.
+
+- Ask your midwife about an iron check if you're tired all the time.
+
+Foods
+
+- Red lentils: strong evidence. Iron; tiredness can be low iron.
+
+- Spinach: strong evidence. Dark-green leafy vegetable with iron.
+
+- Dried apricots: strong evidence. Dried fruit with iron.
+
+Sources: NHS, tiredness and sleep problems in pregnancy · NHS, iron deficiency anaemia
+
+## Low iron or anaemia (low red blood cells)
+
+For: Trying for a baby, pregnancy (all trimesters) and breastfeeding.
+
+Warning signs
+
+- Doctor, book a visit. You think your iron may be low: tired, short of breath, a racing heart, or paler skin than usual.
+
+- Doctor, book a visit. Craving things that aren't food, such as paper or ice.
+
+- Plus the pregnancy signs above and the breastfeeding sign above.
+
+Tips
+
+- Large amounts of tea, coffee, milk and dairy make iron harder to absorb.
+
+- Liver is rich in iron but is not advised in pregnancy.
+
+- Your iron is checked at your booking appointment and around 28 weeks.
+
+- Food may not be enough on its own: your GP or midwife may recommend iron tablets.
+
+Foods
+
+- Spinach: strong evidence. Dark-green leafy vegetable.
+
+- Kale: strong evidence. Dark-green leafy vegetable.
+
+- Mustard greens: strong evidence. Dark-green leafy vegetable.
+
+- Lean beef: strong evidence. Meat.
+
+- Goat meat: strong evidence. Meat.
+
+- Red lentils: strong evidence. Pulse.
+
+- Chickpeas: strong evidence. Pulse.
+
+- Kidney beans: strong evidence. Pulse.
+
+- Dried apricots: strong evidence. Dried fruit.
+
+- Raisins: strong evidence. Dried fruit.
+
+Sources: NHS, iron deficiency anaemia · NHS, foods to avoid in pregnancy · NHS, vitamins, supplements and nutrition in pregnancy
+
+## Leg cramps
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- None of its own.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- A review of the trials found that magnesium supplements gave mixed results for cramps in pregnancy.
+
+- Regular gentle exercise, especially ankle and leg movements.
+
+Foods: none. No food has good evidence for leg cramps in pregnancy. The NHS says regular gentle exercise, especially ankle and leg movements, may help prevent cramp.
+
+Sources: Cochrane Database of Systematic Reviews 2020, Interventions for leg cramps during pregnancy · NHS, common health problems in pregnancy
+
+## Back pain
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- Emergency, call your local emergency number now. Back pain with loss of feeling in one or both legs, your bottom or your genitals.
+
+- Urgent, contact your midwife or doctor today. Back pain in the second or third trimester (it can be early labour), with a fever, bleeding or pain when you pee, or pain in your side under your ribs.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- Bend your knees and keep your back straight when you lift, and wear flat shoes.
+
+- A warm bath, a massage, or a back care class.
+
+Foods: none. No food treats back pain. The app shows the foods for your stage, with the NHS self-care tips.
+
+Source: NHS, back pain in pregnancy
+
+## Pelvic pain
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- Doctor, book a visit. Moving is difficult, or getting out of a car, turning over in bed or using stairs hurts.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- Stay active but stop what makes it worse; sit down to dress; a pillow between your legs in bed.
+
+Foods: none. No food treats pelvic pain. A physiotherapist can help: ask your midwife.
+
+Source: NHS, pelvic pain in pregnancy
+
+## Swollen or sore feet and ankles
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- Urgent, contact your midwife or doctor today. Sudden swelling of your face, hands or feet, a severe headache, vision problems, severe pain just below your ribs, heartburn that antacids don't ease, feeling very unwell, or feeling sick and vomiting.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- Feet up when you can; comfortable shoes; avoid standing for long.
+
+- Foot exercises: move each foot up and down 30 times, then circle it 8 times each way.
+
+Foods: none. The NHS gives no food advice for swollen or sore feet. Gradual swelling late in pregnancy is common.
+
+Source: NHS, swollen ankles, feet and fingers in pregnancy
+
+## Upset tummy or diarrhoea
+
+For: Pregnancy (all trimesters) and breastfeeding.
+
+Warning signs
+
+- Emergency, call your local emergency number now. Vomiting blood or vomit like coffee grounds, green vomit, a sudden severe tummy ache or headache, a stiff neck with pain in bright light, confusion, or severe trouble breathing.
+
+- Urgent, contact your midwife or doctor today. Blood in your poo or bleeding from your bottom, or you can't keep fluids down.
+
+- Urgent, contact your midwife or doctor today. Vomiting or diarrhoea for more than 48 hours (pregnancy only).
+
+- Urgent, contact your midwife or doctor today. Diarrhoea for more than 7 days, or vomiting for more than 2 days (breastfeeding only).
+
+- Plus the pregnancy signs above and the breastfeeding sign above.
+
+Tips
+
+- Small sips of fluids, often.
+
+- Eat when you feel able; avoid fatty or spicy foods.
+
+- Avoid fruit juice and fizzy drinks for now.
+
+- If you're pregnant, call your midwife, GP or your local health line for advice.
+
+- Keep breastfeeding your baby (breastfeeding only).
+
+Foods: none. Fluids come first. No food is named for an upset tummy.
+
+Sources: NHS, diarrhoea and vomiting · NHS, foods to avoid in pregnancy
+
+## Headache
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- Urgent, contact your midwife or doctor today. A severe headache, blurred vision or flashing lights, pain just below your ribs, vomiting, or sudden swelling.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- Drink plenty of fluids.
+
+Foods: none. No food is named for headaches in pregnancy. Fluids help.
+
+Source: NHS, headaches in pregnancy
+
+## Low mood or anxious
+
+For: Pregnancy (all trimesters) and breastfeeding.
+
+Warning signs
+
+- Emergency, call your local emergency number now. You don't feel you can keep yourself or someone else safe.
+
+- Doctor, book a visit. Stress, anxiety or low mood that affects your daily life, or you're worried about your mental health.
+
+- Plus the pregnancy signs above and the breastfeeding sign above.
+
+Tips
+
+- A healthy, balanced diet, and telling your midwife or doctor how you really feel.
+
+Foods: none. No food treats low mood. Talk to your midwife or doctor about how you feel.
+
+Sources: NHS, where to get urgent help for mental health · NHS, pregnancy symptoms you need to get help for · NHS, mental health in pregnancy
+
+## Can't sleep
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- Doctor, book a visit. You can't sleep and also feel hopeless or have lost interest in things.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- No tea, coffee or cola in the evening.
+
+Foods: none. No food is named for sleep in pregnancy. Less caffeine later in the day helps.
+
+Source: NHS, tiredness and sleep problems in pregnancy
+
+## Gestational diabetes
+
+For: Pregnancy (all trimesters).
+
+Warning signs
+
+- Doctor, book a visit. Very thirsty, peeing more, a dry mouth, tiredness, blurred eyesight, or genital itching or thrush.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- Changing what you eat and being more active may lower blood sugar. Ask your midwife or doctor about a food plan.
+
+Foods: none. Ask your midwife or doctor about food for gestational diabetes, so Eat This shows no picks here.
+
+Source: NHS, gestational diabetes
+
+## The last weeks (36 weeks on)
+
+For: Third trimester.
+
+Warning signs
+
+- None of its own.
+
+- Plus the pregnancy signs above.
+
+Tips
+
+- Keep eating a varied diet; you don't need extra food.
+
+Foods
+
+- Dates: some evidence. Small trials linked eating dates in the last weeks with a shorter early or active phase of labour; the trials were low to moderate quality.
+
+Sources: NHS, have a healthy diet in pregnancy · BMC Pregnancy Childbirth 2020, Effects of date fruit on labor and delivery outcomes: a systematic review and meta-analysis · Explore (NY) 2021, The effect of late pregnancy date fruit consumption on delivery progress: a meta-analysis
+
+A suggestion, not a diagnosis. Check with your doctor or midwife.
+
+---
+
+# What to avoid or limit
+
+Source: https://eatthis-docs.aoneahsan.com/guide/mother/food-safety/
+
+## How the app uses this
+
+While a stage is on, foods marked avoid are left out of every list for that stage. Every other food here stays in
+the lists and carries a label with its rule.
+
+Label | Meaning |
+Avoid | Not advised at this stage; hidden from lists |
+Limit | Fine within the stated limit |
+Cook well | Fine when cooked as stated |
+Pasteurised only | Fine when pasteurised |
+Cooking amounts only | Fine in cooking amounts only |
+Fine as stated | Fine, as stated |
+
+## Pregnancy
+
+### Avoid
+
+- Chicken liver and beef liver. Liver is high in vitamin A, which can harm your baby. ( NHS, foods to avoid in pregnancy )
+
+### Limit
+
+- Salmon, mackerel and rainbow trout. Cooked only, and no more than 2 portions of oily fish a week (about 140 g each). Smoked fish should be cooked until steaming hot. ( NHS, fish and shellfish )
+
+- Green tea. Caffeine: no more than 200 mg a day. A cup of green tea has about 75 mg. ( NHS, foods to avoid in pregnancy )
+
+- Chamomile tea. No more than 4 cups of herbal tea a day. ( NHS, foods to avoid in pregnancy )
+
+### Cook well
+
+- Eggs and egg whites. Eat eggs well cooked. ( NHS, foods to avoid in pregnancy )
+
+- Chicken breast, chicken thigh and turkey. Cook until there's no trace of pink or blood. ( NHS, foods to avoid in pregnancy )
+
+- Lean beef, goat meat and lamb. Cook mince, burgers and kebabs until there's no pink or blood. Whole cuts need cooking through on the outside. ( NHS, foods to avoid in pregnancy )
+
+- Anchovies, tilapia and rohu. Cooked only, never raw. ( NHS, foods to avoid in pregnancy )
+
+- Shrimp, oysters, mussels and clams. Cooked only. Raw shellfish can make you seriously unwell. ( NHS, foods to avoid in pregnancy )
+
+### Pasteurised only
+
+- Cow's milk, buffalo milk, plain yogurt and Greek yogurt. Pasteurised only. ( NHS, foods to avoid in pregnancy )
+
+- Cottage cheese, ricotta and paneer. Fine when made from pasteurised milk. ( NHS, foods to avoid in pregnancy )
+
+### Cooking amounts only
+
+- Fenugreek seeds. Believed safe in the amounts found in food. Not safe in pregnancy in larger amounts. ( NIH NCCIH, fenugreek )
+
+### Fine as stated
+
+- Cheddar cheese and parmesan. Hard cheeses are fine, pasteurised or not. ( NHS, foods to avoid in pregnancy )
+
+- Peanuts. Peanuts and other nuts are fine unless you're allergic or have been told not to have them. ( NHS, foods to avoid in pregnancy )
+
+## Trying for a baby
+
+### Limit
+
+- Salmon, mackerel and rainbow trout. No more than 2 portions of oily fish a week. ( NHS, fish and shellfish )
+
+## Breastfeeding
+
+### Limit
+
+- Salmon, mackerel and rainbow trout. No more than 2 portions of oily fish a week. ( NHS, breastfeeding and diet )
+
+- Green tea. Caffeine: no more than 200 mg a day. Cutting down matters most while your baby is under 6 months. A mug of green tea has about 38 mg. ( NHS, breastfeeding and diet )
+
+### Cooking amounts only
+
+- Fenugreek seeds. Fine in cooking. Little is known about larger amounts while breastfeeding. ( NIH NCCIH, fenugreek )
+
+A suggestion, not a diagnosis. Check with your doctor or midwife.
+
+---
+
+# How we checked this
+
+Source: https://eatthis-docs.aoneahsan.com/guide/mother/how-we-check/
+
+Every line in Mother & baby was checked against its source on 11 November 2026 . NHS warning signs are
+paraphrased, and UK phone numbers are replaced by your local emergency number. Folate is in µg DFE. Daily needs are
+the National Academies RDA and AI for ages 19–30.
+
+## The calls we made
+
+- Feeling sick or being sick: its warning signs are shown as urgent, contact your midwife or doctor today. That's a step up from the NHS, which lists them as non-urgent.
+
+- A high temperature and itchy skin in pregnancy are shown as urgent.
+
+- Fenugreek leaves (methi) get no food-safety row, because a vegetable portion is already a food amount. Fenugreek seeds do have one.
+
+- Guava and orange were taken off the low iron list, because the NHS line they rested on is about iron tablets.
+
+- The emergency line on low mood comes from the NHS page on urgent help for mental health.
+
+- Trimesters follow the NHS week-by-week guide: weeks 1–12, 13–27, and 28 on.
+
+## Sources
+
+29 sources, all checked on 11 November 2026.
+
+Page | Publisher | Reference |
+Foods to avoid in pregnancy | NHS (UK) | NHS:pregnancy/keeping-well/foods-to-avoid |
+Have a healthy diet in pregnancy | NHS (UK) | NHS:pregnancy/keeping-well/have-a-healthy-diet |
+Vitamins, supplements and nutrition in pregnancy | NHS (UK) | NHS:pregnancy/keeping-well/pregnancy-vitamins-and-supplements |
+Pregnancy symptoms you need to get help for | NHS (UK) | NHS:pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for |
+Vomiting and morning sickness | NHS (UK) | NHS:pregnancy/common-symptoms/vomiting-and-morning-sickness |
+Indigestion and heartburn in pregnancy | NHS (UK) | NHS:pregnancy/common-symptoms/indigestion-and-heartburn |
+Common health problems in pregnancy | NHS (UK) | NHS:pregnancy/common-symptoms/common-health-problems |
+Piles in pregnancy | NHS (UK) | NHS:pregnancy/common-symptoms/piles |
+Back pain in pregnancy | NHS (UK) | NHS:pregnancy/common-symptoms/back-pain |
+Pelvic pain in pregnancy | NHS (UK) | NHS:pregnancy/common-symptoms/pelvic-pain |
+Swollen ankles, feet and fingers in pregnancy | NHS (UK) | NHS:pregnancy/common-symptoms/swollen-ankles-feet-and-fingers |
+Tiredness and sleep problems in pregnancy | NHS (UK) | NHS:pregnancy/common-symptoms/tiredness |
+Headaches in pregnancy | NHS (UK) | NHS:pregnancy/common-symptoms/headaches |
+Stomach pain in pregnancy | NHS (UK) | NHS:pregnancy/common-symptoms/stomach-pain |
+Mental health in pregnancy | NHS (UK) | NHS:pregnancy/keeping-well/mental-health |
+Your baby's movements | NHS (UK) | NHS:pregnancy/keeping-well/your-babys-movements |
+Gestational diabetes | NHS (UK) | NHS:conditions/gestational-diabetes |
+Iron deficiency anaemia | NHS (UK) | NHS:conditions/iron-deficiency-anaemia |
+Diarrhoea and vomiting | NHS (UK) | NHS:conditions/diarrhoea-and-vomiting |
+Fish and shellfish | NHS (UK) | NHS:live-well/eat-well/food-types/fish-and-shellfish-nutrition |
+Breastfeeding and diet | NHS (UK) | NHS:baby/breastfeeding-and-bottle-feeding/breastfeeding-and-lifestyle/diet |
+Planning your pregnancy | NHS (UK) | NHS:pregnancy/trying-for-a-baby/planning-your-pregnancy |
+Fenugreek | NIH National Center for Complementary and Integrative Health | NCCIH:fenugreek |
+Dietary Reference Intakes: summary tables (RDA and AI, pregnancy and lactation, ages 19–30) | National Academies of Sciences, Engineering, and Medicine | NAP:13050/24 |
+Effects of date fruit on labor and delivery outcomes: a systematic review and meta-analysis | BMC Pregnancy Childbirth 2020 | PMID:32290818 |
+The effect of late pregnancy date fruit consumption on delivery progress: a meta-analysis | Explore (NY) 2021 | PMID:32563673 |
+Interventions for leg cramps during pregnancy | Cochrane Database of Systematic Reviews 2020 | DOI:10.1002/14651858.CD010655.pub3 |
+Week-by-week guide to pregnancy | NHS (UK) | NHS:best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy |
+Where to get urgent help for mental health | NHS (UK) | NHS:nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health |
+
+The rest of the app's numbers are covered in Where the numbers come from .
+
+---
+
+# Stages and daily needs
+
+Source: https://eatthis-docs.aoneahsan.com/guide/mother/stages/
+
+## Daily needs
+
+Pregnancy needs are the same in all three trimesters. Values are for ages 19–30, from the
+National Academies Dietary Reference Intakes .
+
+Nutrient | Pregnancy | Breastfeeding |
+Protein | 71 g | 71 g |
+Fibre (AI) | 28 g | 29 g |
+Calcium | 1,000 mg | 1,000 mg |
+Iron | 27 mg | 9 mg |
+Magnesium | 350 mg | 310 mg |
+Zinc | 11 mg | 12 mg |
+Vitamin C | 85 mg | 120 mg |
+Vitamin B12 | 2.6 µg | 2.8 µg |
+Vitamin D | 15 µg | 15 µg |
+Vitamin A | 770 µg | 1,300 µg |
+Folate | 600 µg DFE | 500 µg DFE |
+Vitamin B6 | 1.9 mg | 2.0 mg |
+Alpha-linolenic acid, plant omega-3 (AI) | 1.4 g | 1.3 g |
+
+AI marks an adequate intake. The other figures are recommended dietary allowances (RDA).
+
+Trying for a baby has no separate figures. It uses the app's usual daily values, listed in
+Where the numbers come from .
+
+## The trimesters
+
+Weeks are from the NHS week-by-week guide to pregnancy .
+
+Trimester | Weeks | Foods ranked for |
+First | 1–12 | folate, vitamin B12, iron |
+Second | 13–27 | iron, calcium, protein |
+Third | 28–42 | iron, fibre, calcium |
+
+## What each stage notes
+
+### Trying for a baby
+
+Foods ranked for folate, iron and vitamin B12.
+
+- The NHS advises a daily folic acid tablet from before you start trying until week 12. Ask your pharmacist or doctor
+which one is right for you.
+
+- Keep oily fish to 2 portions a week, and don't eat shark, swordfish or marlin.
+
+- Avoiding alcohol is advised while you try.
+
+Sources: NHS, vitamins and supplements in pregnancy · NHS, fish and shellfish · NHS, planning your pregnancy
+
+### First trimester (weeks 1–12)
+
+- The NHS advises a daily folic acid tablet until week 12. Ask your midwife or pharmacist about it, and about vitamin D.
+
+- Feeling sick is common early on. It usually clears up by weeks 16 to 20.
+
+- You don't need to eat for two, even with twins or triplets.
+
+- Caffeine: no more than 200 mg a day. A cup of tea, black or green, has about 75 mg; instant coffee about 100 mg.
+
+- It's safest to avoid alcohol.
+
+- Wash fruit, vegetables and salad well to remove soil.
+
+Sources: NHS, vitamins and supplements in pregnancy · NHS, vomiting and morning sickness · NHS, a healthy diet in pregnancy · NHS, foods to avoid in pregnancy
+
+### Second trimester (weeks 13–27)
+
+- Most people first feel their baby move between 16 and 24 weeks. If you haven't by 24 weeks, tell your midwife.
+
+- Heartburn is more common from 12 weeks on. Smaller meals and nothing in the 3 hours before bed help.
+
+- Two portions of fish a week, one of them oily, but no more than 2 portions of oily fish.
+
+- Smoked fish such as smoked salmon should be cooked until steaming hot.
+
+Sources: NHS, your baby's movements · NHS, indigestion and heartburn · NHS, a healthy diet in pregnancy · NHS, foods to avoid in pregnancy
+
+### Third trimester (weeks 28–42)
+
+- Your iron is checked again around 28 weeks.
+
+- Some swelling of feet and ankles is normal late on. Sudden swelling of your face, hands or feet needs checking
+straight away.
+
+- A change in your baby's movements means calling your midwife or maternity unit now, even at night.
+
+Sources: NHS, vitamins and supplements in pregnancy · NHS, swollen ankles, feet and fingers · NHS, your baby's movements
+
+### Breastfeeding
+
+Foods ranked for calcium, protein and vitamin B12.
+
+- You don't need a special diet. Keep a drink nearby while you feed: water, lower-fat milk or diluted fruit juice.
+
+- Caffeine: no more than 200 mg a day. Cutting down matters most while your baby is under 6 months. A mug of green tea
+has about 38 mg.
+
+- No more than 2 portions of oily fish a week. If you eat no animal foods, you may need vitamin B12 from foods or a
+supplement: ask your doctor.
+
+- Ask your doctor or health visitor about vitamin D, especially in autumn and winter.
+
+Source: NHS, breastfeeding and diet
+
+## Week by week
+
+Pick a week in the app and it shows the notes for that week, with the foods that lead your trimester.
+
+Weeks | Note |
+1–12 | Folic acid is advised until week 12. |
+1–20 | Feeling sick is common. It usually clears up by weeks 16 to 20. |
+12 on | Heartburn is more common from 12 weeks on. |
+16–24 | Most people first feel their baby move between 16 and 24 weeks. |
+24 | If you haven't felt your baby move by 24 weeks, tell your midwife. |
+24 on | A change in your baby's movements means calling your midwife or maternity unit now, even at night. |
+28 | Your iron is checked again around now. |
+36 on | In small trials, eating dates in the last weeks went with a shorter early or active phase of labour. One review found no change in the length of labour's stages overall. The trials were low to moderate quality. |
+
+The dates note is from a 2020 systematic review in BMC Pregnancy and Childbirth . The rest are from the NHS pages above.
+
+A suggestion, not a diagnosis. Check with your doctor or midwife.
+
+---
+
+# Plans and privacy
+
+Source: https://eatthis-docs.aoneahsan.com/guide/plans-and-privacy/
+
+## Free, Plus and Family
+
+Everything to read is free: every food, list, comparison and warning sign, signed in or not.
+
+| Free | Plus | Family |
+Price | free | $9.99 a month | $8.99 per person a month, from 3 people |
+Questions a day | 3 as a guest, 10 signed in | 50 | 60 each |
+Reminder times | 3 | 8 | 8 each |
+Daily plan | no | yes | yes |
+
+Every 3 friends who sign up with your link and confirm their email earn you a month of Plus, up to 6 months a year.
+Payment is by card on Polar's own checkout page. See the Terms for how plans renew and end.
+
+## What we keep
+
+- Without an account, everything stays on your device.
+
+- With an account (Google sign-in): your name and email, your diet and filters, favourites, reminder times, your plan,
+and how many questions you've asked today.
+
+- Never: your exact location, health conditions, symptoms, or the text of your questions. The Mother & baby stage
+you pick stays on your phone.
+
+- Speak: a spoken question is kept by our file service only while it's turned into words, then deleted.
+
+- Counting and errors: Google Analytics counts page visits (the address of each page, including search words);
+Microsoft Clarity records how signed-out visitors use public pages; Sentry gets the kind of error and where it
+happened, never what you typed.
+
+Full details: Privacy policy .
+
+---
+
+# How we rank foods
+
+Source: https://eatthis-docs.aoneahsan.com/guide/ranking/
+
+## Per serving, never per 100 g
+
+Nobody eats 100 g of chia seeds. We rank by one ordinary serving: one egg, a handful of peanuts, a cup of cooked
+daal. Each serving weight comes from the same dataset as the food's nutrients.
+
+## A 5% floor
+
+A food counts as a source only if one serving gives at least 5% of what you need in a day . For omega-3 the floor is
+0.1 g of plant ALA, or 0.05 g of fish EPA plus DHA. Below that, a food isn't listed as a source, however healthy it is.
+
+## The three rows
+
+Every nutrient list opens the same way:
+
+Row | What it is |
+Best | the most in one serving, of anything that fits your filters |
+Best cheap | the most from a food in the cheap price band (it can be the same food as Best) |
+Worth paying more for | the most from a premium food, never the same as the other two, with one line on what the extra buys |
+
+Price bands are for Pakistan (cheap, moderate or premium), checked on 9 November 2026.
+
+## Spices, herbs, drinks and honey
+
+They have their own pages, but they aren't ranked: the amounts people actually use are too small to count.
+
+---
+
+# Reminders
+
+Source: https://eatthis-docs.aoneahsan.com/guide/reminders/
+
+A reminder is a nudge at a time you choose, naming one food that fits how you eat and the number behind it. It comes
+from your phone, in the Eat This app for Android, so it works offline. Open Reminders in the app to add a time,
+turn one off or remove it.
+
+## What a reminder says
+
+Each reminder carries the name of its part of the day as the title and one line under it:
+food: amount nutrient in serving. With no filters set, a breakfast reminder reads:
+
+Breakfast
+Soybeans (cooked): 31 g protein in 1 cup cooked.
+
+The food is the top pick for that part of the day on Now , worked out on your phone from your own
+filters : your diet, the foods you leave out, and the cheap band if you chose to keep it cheap. Change a
+filter and the next reminder follows it. When nothing on the list fits every filter for that time, the reminder says
+so instead of guessing: "Lunch: open Eat This for a pick that fits your diet."
+
+## Which nutrient each time leads with
+
+When you add a time, Eat This files it under the part of the day the time falls in. That part decides the nutrient.
+
+Part of the day | From | To | Leads with |
+Early morning | 04:00 | 07:00 | fibre |
+Breakfast | 07:00 | 10:00 | protein |
+Mid-morning | 10:00 | 12:00 | vitamin C |
+Lunch | 12:00 | 15:00 | iron |
+Afternoon | 15:00 | 18:00 | protein |
+Evening | 18:00 | 21:00 | protein |
+Late night | 21:00 | 04:00 | calcium |
+
+These are the same parts of the day the daily plan fills, one meal each.
+
+## How many times you can set
+
+| Free | Plus | Family |
+Reminder times | 3 | 8 | 8 each |
+
+A new install starts with two, both on: 08:00 (breakfast) and 16:00 (afternoon). Once the list is full, the page says
+so; remove one to add another. See Plans and privacy for what else each plan includes.
+
+## Quiet hours
+
+Nothing arrives during your quiet hours. They run from 22:00 to 07:00 until you change them in Settings . A reminder
+time inside them stays in your list, marked inside quiet hours, so it stays silent , and starts again if you move
+the quiet hours.
+
+## On Android, in a browser, and across devices
+
+- Android: the app asks once for permission to show notifications. If you say no, the Reminders page tells you,
+and the reminders start as soon as you allow notifications for Eat This in your phone's settings.
+
+- In a browser: reminders don't arrive. Your times are kept for when you install the app.
+
+- Signed in: your reminder times are saved to your account, so a new phone starts with the same list. On Family,
+each person keeps their own (see Your account ).
+
+## Why one can arrive a few minutes late
+
+Eat This never asks for the exact-alarm permission. Google Play keeps that permission for alarm clocks and calendars,
+and a food nudge doesn't need to land to the second. Without it, Android may hold a reminder back a little to save
+battery, so it can arrive a few minutes after the time you set. That's on purpose.
+
+## Reminders, news and your calendar
+
+- News from Eat This is a separate switch at the bottom of the Reminders page: a note when a food, a feeling or a
+correction to a number is added, a few a month at most. Reminders work without it.
+
+- Calendar: your reminder times can also show as daily events in Google Calendar or Apple Calendar, through a
+private address. See
+Calendar feed .
+
+- Other apps: an access key with the reminder scopes can list, add, move or remove times. See
+Access keys .
+
+Deleting your account removes your reminder times with everything else. A reminder is a suggestion, not a diagnosis.
+Check with your doctor, especially if you're pregnant, on medication or managing a condition.
+
+---
+
+# Where the numbers come from
+
+Source: https://eatthis-docs.aoneahsan.com/guide/sources/
+
+No number without a source. Every value on a food page links the public record it came from.
+
+What | Source |
+124 foods | USDA FoodData Central, SR Legacy (April 2018), public domain |
+Amla, paneer, rohu, methi leaves | Indian Food Composition Tables 2017 (National Institute of Nutrition, Hyderabad) |
+Amla's serving (30 g) | PROTA, Phyllanthus emblica : cultivated fruits weigh 28–50 g |
+Daily values | FDA: protein 50 g, B12 2.4 µg, vitamin C 90 mg, iron 18 mg, calcium 1,300 mg, magnesium 420 mg, fibre 28 g, zinc 11 mg, vitamin D 20 µg |
+Plant omega-3 | Institute of Medicine (2002) adequate intake: 1.6 g a day for men, 1.1 g for women |
+
+## A worked check: amla against orange
+
+Gram for gram, amla has 4.7 times the vitamin C of an orange (252 mg against 53 mg per 100 g). A market amla weighs
+about 30 g and an orange about 131 g, so fruit for fruit they come out almost level: 76 mg against 70 mg .
+
+## What we don't have yet
+
+- Basil seeds (tukh malanga): neither dataset has them. They stay off until a published analysis exists.
+
+- Vitamin B12 in IFCT foods: IFCT 2017 doesn't measure it, so paneer and rohu show "not measured", never zero.
+
+- Rohu's vitamin B6 and methi's vitamin D are waiting on a check against the printed IFCT table. Until then methi's
+vitamin D is shown but not ranked.
+
+---
+
+# Start here
+
+Source: https://eatthis-docs.aoneahsan.com/guide/start/
+
+Eat This answers one question fast: what natural food should I eat for this, and how much?
+
+Open eatthis.aoneahsan.com . You don't need an account.
+
+## Set these once
+
+- Your diet. Everything, vegetarian, eggetarian, vegan or pescatarian. Every list follows it.
+
+- Foods to leave out. Dairy, eggs, gluten, nuts, peanuts, soy, sesame, fish or shellfish.
+
+- Price. "Keep it cheap" or "best regardless".
+
+All three live under Settings , or on the welcome screen the first time you open the app.
+
+## Then pick a way in
+
+- Now: good foods for this hour.
+
+- I need…: one of ten nutrients.
+
+- I'm feeling…: one of ten everyday feelings.
+
+- Search: any food, in English or its local name.
+
+Every answer ends with the same line, and we mean it: a suggestion, not a diagnosis. Check with your doctor,
+especially if you're pregnant, on medication or managing a condition.
+
+---
+
+# The four ways in
+
+Source: https://eatthis-docs.aoneahsan.com/guide/ways-in/
+
+## Now
+
+Eat This reads your phone's clock and shows three to five foods for the time slot: early morning, breakfast,
+mid-morning, lunch, afternoon, evening or late night. Each slot leads with one nutrient. Breakfast leads with protein,
+mid-morning with vitamin C, lunch with iron. You can look ahead to any other slot. The same picks are what
+reminders name at the times you choose .
+
+## I need…
+
+Ten nutrients: protein, vitamin B12, omega-3, vitamin C, iron, calcium, magnesium, fibre, zinc and vitamin D.
+Each page opens with three rows (see How we rank ) and then the top 10.
+
+Omega-3 has two tabs. Plant (ALA) covers foods like flax and chia. Fish (EPA + DHA) covers foods like mackerel
+and salmon. They aren't the same thing, so we don't mix them.
+
+## I'm feeling…
+
+Ten everyday feelings, such as bloated, low energy, can't sleep or after a workout. Each page asks about warning signs
+first. See Evidence and safety .
+
+## Search
+
+Search finds any of the 128 foods by English or local name: daal, methi, anday, makhana. It forgives typos.
+
+---
+
+# What a licence covers
+
+Source: https://eatthis-docs.aoneahsan.com/guide/white-label/delivery/
+
+## The platform group
+
+A licence is priced per platform group. Eat This offers the groups it ships, and the
+pricing page lists exactly which ones are on sale today.
+
+Mobile is the Android app and the iOS app together. We deliver iOS once you provide or fund an Apple developer
+account, because an iOS app has to be published from one.
+
+## What we run for you
+
+- Hosting and deployment of your copy
+
+- Your domain connected
+
+- Your name, logo and colours across the app
+
+- A licence key, and a licence file on your site that anyone can check
+
+- Six months of updates from the day you buy
+
+## What a licence leaves out
+
+- The source code. It changes hands only with a buyout.
+
+- Changes only for you , such as your own foods or a new screen. That's
+custom work , quoted on its own.
+
+- Your own accounts and costs : your domain, a store developer account, and any paid service you choose.
+
+---
+
+# White-label questions
+
+Source: https://eatthis-docs.aoneahsan.com/guide/white-label/faq/
+
+Do I get the code with a licence?
+No. A licence covers us hosting and running Eat This under your brand. The code changes hands only with a buyout.
+
+Can other businesses license it too?
+Yes, until someone buys it outright. After a buyout nobody new can license it, and licences sold before it keep their
+terms.
+
+Is there a discount for more than one platform group?
+There is when a product offers more than one group. Eat This offers one today, so there's nothing to discount. The
+pricing page shows the live total.
+
+Can I add my own foods?
+Yes, as custom work . Each food you add needs its own source
+record, like every food already in Eat This.
+
+What happens when my updates end?
+Your copy keeps running on the version it has. Renew to keep getting new foods and fixes.
+
+How do I pay?
+By bank transfer to our Wise account. Start on the pricing page :
+it opens a payment page with our account details and your reference. Once we've confirmed the transfer, your licence
+key and certificate come by email.
+
+---
+
+# White-label and licensing
+
+Source: https://eatthis-docs.aoneahsan.com/guide/white-label/overview/
+
+A business can have Eat This two ways.
+
+- A white-label licence. We host and deploy Eat This on your domain, with your name, logo and colours. You get
+six months of updates. You don't get the source code, and we may license Eat This to other businesses too.
+
+- A buyout. You get the source of every repository that builds Eat This, six months of updates, and we stop
+licensing it to anyone new. You then pay us 7% of the gross revenue Eat This earns, before sales tax or VAT, every
+quarter, for as long as it earns.
+
+The food catalogue doesn't change under your brand. Every value keeps its USDA FoodData Central or IFCT 2017 record,
+and every suggestion keeps the doctor line.
+
+Prices are on the white-label pricing page . It reads them live
+from our licensing service, so this guide doesn't repeat them.
+
+## In this section
+
+- What you get : what a licence covers, by platform group
+
+- Setup : from your domain and logo to a live copy
+
+- Updates and renewals
+
+- Verify a licence
+
+- Questions
+
+The agreement itself is on the licence terms page .
+
+---
+
+# Setup
+
+Source: https://eatthis-docs.aoneahsan.com/guide/white-label/setup/
+
+- You send your domain, your name, your logo and your colours. We ask by email after your order.
+
+- We build Eat This in your colours, with your name in the header and the app title.
+
+- We deploy it on our hosting and connect your domain.
+
+- We add your licence file at /.well-known/eatthis-white-label-license.json , with its certificate beside it.
+Anyone can then check your copy on the verify page .
+
+Your copy checks its licence once each time it starts. If the licence is revoked, or the copy runs on a domain the
+licence doesn't cover, it shows "This licence is not active" instead of the app. Nothing your users saved is deleted.
+If the licensing service can't be reached, the copy carries on and checks again next time.
+
+---
+
+# Updates and renewals
+
+Source: https://eatthis-docs.aoneahsan.com/guide/white-label/updates/
+
+An update is anything we ship for Eat This itself: new foods, corrected values when a source changes, fixes, and new
+app releases. Your copy gets them for six months from the day you buy.
+
+After that you can renew for 3, 6 or 12 months on the
+updates page , with your licence key and the email on the licence.
+A renewal counts from the later of today and the day your current updates end, so renewing early loses nothing.
+
+Without a renewal your copy keeps running on the version it has. A buyer can renew too.
+
+---
+
+# Verify a licence
+
+Source: https://eatthis-docs.aoneahsan.com/guide/white-label/verify/
+
+Open the verify page and paste either:
+
+- a licence key , which starts with EATTHIS- , or
+
+- a website address . We read the licence file that site serves and check the key inside it.
+
+Verification is run by our licensing service. A check shows the company, the domains, the type of licence and the
+date updates run to. It never shows an email or a price.
+
+Answer | What it means |
+Active | The licence is valid |
+Being set up | It's paid, and we're setting the copy up |
+Revoked | The licence was ended under its terms |
+No licence with this key | We didn't issue that key |
+Names a different domain | The site's licence file is for another domain |
+No licence file | The site doesn't serve one |
