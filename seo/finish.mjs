@@ -6,7 +6,7 @@
  *
  * It only adds. A tag, JSON-LD type or file the build already makes is left as it is, except that the app node
  * takes its description and missing fields from the facts file. Visible words are never added here: they belong
- * in the product's own pages. The same file in every Zaions site, version 1.1.4.
+ * in the product's own pages. The same file in every Zaions site, version 1.1.5.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -158,7 +158,12 @@ for (const page of pages) {
     const modified = changed.get(page.canonical) ?? facts.lastReviewed;
     add.push(script({ '@type': 'TechArticle', headline: page.heading, url: page.canonical, inLanguage: (html.match(/<html[^>]*\blang=["']?([\w-]+)/i) ?? [])[1] ?? 'en', image, datePublished: born.get(page.path) ?? site.publishedOn ?? modified, dateModified: modified, author, publisher }));
   }
-  if (add.length) html = html.replace(/<\/head>/i, `${add.join('')}</head>`);
+  /* Tags go in the head; JSON-LD goes before </body>, so a large FAQ never pushes the <h1> past 50 KB. A replacer
+     function keeps "$'" or "$&" in an answer as text (1.1.5). */
+  const tags = add.filter((a) => !a.startsWith('<script')).join('');
+  const data = add.filter((a) => a.startsWith('<script')).join('');
+  if (tags) html = html.replace(/<\/head>/i, () => `${tags}</head>`);
+  if (data) html = /<\/body>/i.test(html) ? html.replace(/<\/body>(?![\s\S]*<\/body>)/i, () => `${data}</body>`) : html.replace(/<\/head>/i, () => `${data}</head>`);
   {
     const taken = new Set([...html.matchAll(/\bid=["']?([^"'\s>]+)/g)].map((m) => m[1]));
     html = html.replace(/<h([23])\b(?![^>]*\sid=)([^>]*)>([\s\S]*?)<\/h\1>/gi, (all, level, rest, inner) => {

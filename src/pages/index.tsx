@@ -2,10 +2,10 @@ import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import {PRIMARY_PLATFORM} from '@site/src/data/platforms';
+import {ACCOUNT, APP, DEVELOPERS, FIRST, FIRST_LEAD, FIRST_NOTE, FIXES, GLOSSARY, IDEAS, IDEAS_LEAD, MOTHER, SETUP, SETUP_LEAD, SETUP_NOTE, WAYS, WAYS_LEAD, WHO} from '@site/src/data/homeGuide';
 
-const APP = 'https://eatthis.aoneahsan.com';
 /** The day this page's words last changed. Bump it with any change to the copy below. */
-const UPDATED = '2026-12-18';
+const UPDATED = '2026-12-21';
 
 /** "Start here": the order a new reader needs the guide in. */
 const START = [
@@ -77,8 +77,53 @@ export default function Home() {
         <h2 className="margin-top--xl">Start here</h2>
         <ol>{START.map(([to, title, line]) => <li key={to}><Link to={to}>{title}</Link>: {line}</li>)}</ol>
 
+        <h2 className="margin-top--xl">Set it up the first time</h2>
+        <p>{SETUP_LEAD}</p>
+        <ol>{SETUP.map((x) => <li key={x.title}><strong>{x.title}.</strong> {x.body}</li>)}</ol>
+        <p>{SETUP_NOTE} <Link to="/guide/reminders/">How reminders work</Link>.</p>
+
+        <h2 className="margin-top--xl">Your first answer, worked through</h2>
+        <p>{FIRST_LEAD}</p>
+        <ol>{FIRST.map((x) => <li key={x.title}><strong>{x.title}.</strong> {x.body}</li>)}</ol>
+        <p>{FIRST_NOTE} For the sum of how much you need, use the <a href="https://ztools.zaions.com/protein-intake-calculator" target="_blank" rel="noopener">protein intake calculator on ZTools</a>.</p>
+
+        <h2 className="margin-top--xl">Which way in to open</h2>
+        <p>{WAYS_LEAD}</p>
+        <dl className="home-faq">{WAYS.map((x) => <div key={x.term}><dt>{x.term}</dt><dd>{x.meaning}</dd></div>)}</dl>
+        <p><Link to="/guide/ways-in/">The four ways in, in full</Link>.</p>
+
+        <h2 className="margin-top--xl">Using Mother &amp; baby</h2>
+        {MOTHER.map((p) => <p key={p}>{p}</p>)}
+        <p><Link to="/guide/mother/">Mother &amp; baby</Link> · <Link to="/guide/mother/food-safety/">What to avoid or limit</Link> · <Link to="/guide/mother/feelings/">Feelings and conditions</Link></p>
+
         <h2 className="margin-top--xl">Popular guides</h2>
         <ul className="home-guides">{GUIDES.map(([to, title, line]) => <li key={to}><Link to={to}>{title}</Link><br />{line}</li>)}</ul>
+
+        <h2 className="margin-top--xl">The ideas behind every answer</h2>
+        <p>{IDEAS_LEAD}</p>
+        {IDEAS.map((x) => (
+          <div key={x.title}>
+            <h3>{x.title}</h3>
+            <p>{x.body} <Link to={x.to}>{x.more}</Link>.</p>
+          </div>
+        ))}
+
+        <h2 className="margin-top--xl">Accounts, devices and plans in practice</h2>
+        {ACCOUNT.map((p) => <p key={p}>{p}</p>)}
+        <p><Link to="/guide/account/">Your account</Link> · <Link to="/guide/plans-and-privacy/">Plans and privacy</Link> · <a href={`${APP}/delete-account`} target="_blank" rel="noopener">Delete your account</a></p>
+
+        <h2 className="margin-top--xl">Glossary</h2>
+        <dl className="home-faq">{GLOSSARY.map((x) => <div key={x.term}><dt>{x.term}</dt><dd>{x.meaning}</dd></div>)}</dl>
+
+        <h2 className="margin-top--xl">When something looks wrong</h2>
+        <p>Start from what you see. The middle column is the usual reason; the last one is where the guide explains it.</p>
+        <table>
+          <thead><tr><th scope="col">What you see</th><th scope="col">Why it usually happens</th><th scope="col">Read</th></tr></thead>
+          <tbody>{FIXES.map((x) => <tr key={x.see}><td>{x.see}</td><td>{x.why}</td><td>{x.to ? <Link to={x.to}>{x.read}</Link> : null}</td></tr>)}</tbody>
+        </table>
+
+        <h2 className="margin-top--xl">If you write code</h2>
+        <p>{DEVELOPERS} <Link to="/guide/developers/">Eat This for developers</Link>.</p>
 
         <h2 className="margin-top--xl">Plans and where to get it</h2>
         <p>
@@ -90,7 +135,10 @@ export default function Home() {
         <h2 className="margin-top--xl">Questions about this guide</h2>
         <dl className="home-faq">{FAQ.map(([q, a]) => <div key={q}><dt>{q}</dt><dd>{a}</dd></div>)}</dl>
 
-        <p className="margin-top--xl"><small>Page last updated <time dateTime={UPDATED}>18 December 2026</time>. Built by <a href="https://aoneahsan.com/" target="_blank" rel="noopener">Ahsan Mahmood</a> at <a href="https://zaions.com/" target="_blank" rel="noopener">Zaions</a>.</small></p>
+        <h2 className="margin-top--xl">Who writes this guide</h2>
+        <p>{WHO} <Link to="/about-developer/">About the developer</Link>.</p>
+
+        <p className="margin-top--xl"><small>Page last updated <time dateTime={UPDATED}>21 December 2026</time>. Built by <a href="https://aoneahsan.com/" target="_blank" rel="noopener">Ahsan Mahmood</a> at <a href="https://zaions.com/" target="_blank" rel="noopener">Zaions</a>.</small></p>
       </main>
     </Layout>
   );

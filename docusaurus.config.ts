@@ -129,9 +129,9 @@ const config: Config = {
       links: [
         { title: 'Get Eat This', items: [...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })), { label: 'All apps', to: '/apps' }] },
         { title: 'Guide', items: [{ label: 'Start here', to: '/guide/start' }, { label: 'How we rank', to: '/guide/ranking' }, { label: 'Sources', to: '/guide/sources' }, { label: 'Developers', to: '/guide/developers' }, { label: 'White-label', to: '/guide/white-label/overview' }, { label: "What's changed", to: '/feed' }] },
-        { title: 'App', items: [{ label: 'Eat This web app', href: 'https://eatthis.aoneahsan.com/' }, { label: 'Pricing', href: 'https://eatthis.aoneahsan.com/pricing' }, { label: 'Get Eat This', href: 'https://eatthis.aoneahsan.com/apps' }, { label: 'More from Zaions', to: '/ecosystem/' }, { label: 'The Eat This project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.eatthis' }, { label: 'Privacy', href: 'https://eatthis.aoneahsan.com/privacy' }, { label: 'Terms', href: 'https://eatthis.aoneahsan.com/terms' }, { label: 'White-label pricing', href: 'https://eatthis.aoneahsan.com/white-label/pricing' }] },
+        { title: 'App', items: [{ label: 'Eat This web app', href: 'https://eatthis.aoneahsan.com/' }, { label: 'Pricing', href: 'https://eatthis.aoneahsan.com/pricing' }, { label: 'Get Eat This', href: 'https://eatthis.aoneahsan.com/apps' }, { label: 'More from Zaions', to: '/ecosystem/' }, { label: 'About the developer', to: '/about-developer/' }, { label: 'The Eat This project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.eatthis' }, { label: 'Privacy', href: 'https://eatthis.aoneahsan.com/privacy' }, { label: 'Terms', href: 'https://eatthis.aoneahsan.com/terms' }, { label: 'White-label pricing', href: 'https://eatthis.aoneahsan.com/white-label/pricing' }] },
       ],
-      copyright: `© ${new Date().getFullYear()} Eat This. A suggestion, not a diagnosis.`,
+      copyright: `Eat This — developed with love by the Zaions team · © ${new Date().getFullYear()} Eat This. A suggestion, not a diagnosis.`,
     },
     prism: { theme: prismThemes.github, darkTheme: prismThemes.dracula },
   } satisfies Preset.ThemeConfig,

@@ -33,4 +33,4 @@
 
 ## Who builds this
 
-Eat This and this guide are made by Ahsan Mahmood (aoneahsan), founder and developer of Zaions. More of his products: [aoneahsan.com](https://aoneahsan.com) · [zaions.com](https://zaions.com).
+Eat This and this guide are made by Ahsan Mahmood (aoneahsan), founder and developer of Zaions. [About the developer](https://eatthis-docs.aoneahsan.com/about-developer/): why he built it and the dated history of the app and this guide. More of his products: [aoneahsan.com](https://aoneahsan.com) · [zaions.com](https://zaions.com).
