@@ -1,6 +1,6 @@
 ---
 title: White-label questions
-description: Answers about code, exclusivity, sources, iOS and what happens when a white-label licence's updates end.
+description: "Answers about a white-label Eat This: who gets the code, whether others can license it, discounts, adding your own foods, iOS, and when the updates end."
 ---
 
 # White-label questions

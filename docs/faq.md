@@ -1,6 +1,7 @@
 ---
-title: Questions
-description: Short answers to the questions people ask most.
+title: Questions about Eat This, answered
+sidebar_label: Questions
+description: "Short answers to what people ask first: is one amla worth four oranges, how many eggs make 30 g of protein, supplements, accounts and medical advice."
 ---
 
 # Questions

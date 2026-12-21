@@ -1,6 +1,6 @@
 ---
 title: Stages and daily needs
-description: The daily needs for pregnancy and breastfeeding (ages 19–30, National Academies), the trimester weeks, and what each stage notes.
+description: "Daily needs for pregnancy and breastfeeding from the National Academies (ages 19–30), the weeks in each trimester, and what each stage of Mother & baby notes."
 ---
 
 # Stages and daily needs

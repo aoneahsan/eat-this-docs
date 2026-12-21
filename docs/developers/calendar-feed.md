@@ -1,6 +1,6 @@
 ---
 title: Reminder times in your calendar
-description: "A private calendar address that shows each Eat This reminder time as a daily event in Google Calendar or Apple Calendar, at your region's time, and reaches nothing else in your account."
+description: A private calendar address that shows each Eat This reminder time as a daily event in Google Calendar or Apple Calendar, and reaches nothing else.
 ---
 
 # Reminder times in your calendar

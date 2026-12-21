@@ -8,7 +8,7 @@ import styles from './apps.module.css';
 /** `/apps` — "Get {Product}": every released surface, from `src/data/platforms.ts`. */
 export default function Apps(): ReactNode {
   return (
-    <Layout title={APPS_PAGE.title} description={APPS_PAGE.description}>
+    <Layout title={APPS_PAGE.metaTitle} description={APPS_PAGE.description}>
       <main className="container margin-vert--xl">
         <Heading as="h1">{APPS_PAGE.title}</Heading>
         <p className={styles.lead}>{APPS_PAGE.lead}</p>

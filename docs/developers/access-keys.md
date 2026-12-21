@@ -1,6 +1,7 @@
 ---
-title: Access keys
-description: "Make an et_pat_ key for your own script, tick what it may do and when it runs out, show it again within 10 minutes of signing in, replace it with a day's overlap, or remove it."
+title: Access keys for the Eat This API
+sidebar_label: Access keys
+description: Make an et_pat_ key for your own script, tick what it may do and when it ends, see it again within 10 minutes of signing in, then replace or remove it.
 ---
 
 # Access keys

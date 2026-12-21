@@ -1,6 +1,6 @@
 ---
 title: How we rank foods
-description: Per serving, a 5% floor, and the three rows that open every list.
+description: "Foods ranked per ordinary serving, not per 100 g; a 5% floor of a day's need before a food counts; and the three rows: best, best cheap, worth paying more for."
 ---
 
 # How we rank foods

@@ -1,6 +1,6 @@
 ---
 title: Plans and privacy
-description: What's free, what Plus adds, and what Eat This keeps about you.
+description: Everything to read is free. Plus at $9.99 a month adds 50 AI questions a day and a daily plan; Family is $8.99 a person. And what Eat This keeps about you.
 ---
 
 # Plans and privacy

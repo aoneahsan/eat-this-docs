@@ -1,6 +1,7 @@
 ---
-title: Ask and Speak
-description: Ask a food question in your own words, typed or spoken. Answers use only foods from Eat This.
+title: "Ask and Speak: food questions in your words"
+sidebar_label: Ask and Speak
+description: Ask a food question in your own words, typed or spoken. Answers name up to five foods from the Eat This list, shaped by your diet, with no doses or diagnoses.
 ---
 
 # Ask and Speak

@@ -1,6 +1,7 @@
 ---
-title: Mother & baby
-description: Foods for trying for a baby, each week and trimester of pregnancy, and breastfeeding, with warning signs checked first.
+title: "Mother & baby: foods by stage and week"
+sidebar_label: "Mother & baby"
+description: Foods for trying for a baby, each trimester and week of pregnancy from 1 to 42, and breastfeeding, with warning signs checked first and every line sourced.
 ---
 
 # Mother & baby

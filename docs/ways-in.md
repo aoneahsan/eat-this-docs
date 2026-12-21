@@ -1,6 +1,6 @@
 ---
 title: The four ways in
-description: Now, I need…, I'm feeling… and Search, and what each one shows you.
+description: "The four ways into Eat This: Now for this hour, I need… for ten nutrients, I'm feeling… for ten everyday feelings, and Search for any food by any name."
 ---
 
 # The four ways in

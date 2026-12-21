@@ -1,6 +1,7 @@
 ---
-title: Daily plan
-description: Five plain foods for today, one for each meal, with what the day adds up to.
+title: "Daily plan: five foods for today"
+sidebar_label: Daily plan
+description: "On Plus and Family, five plain foods for today, one for each meal, picked within your diet and budget, with the day's protein, fibre and iron added up."
 ---
 
 # Daily plan

@@ -1,6 +1,6 @@
 ---
 title: Evidence and safety
-description: How "I'm feeling…" pages grade evidence and check warning signs first.
+description: "How the I'm feeling… pages work: NHS warning signs first in three levels, foods only when it is safe to show them, and the grades strong, some and traditional."
 ---
 
 # Evidence and safety

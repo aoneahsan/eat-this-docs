@@ -1,6 +1,6 @@
 ---
 title: How we checked this
-description: The NHS, National Academies, NCCIH and research sources behind Mother & baby, the calls we made, and the date each was checked.
+description: "The NHS, National Academies, NCCIH and research sources behind Mother & baby, checked on 11 November 2026, and the calls we made where the sources differ."
 ---
 
 # How we checked this

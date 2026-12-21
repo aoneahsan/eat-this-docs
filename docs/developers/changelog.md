@@ -1,6 +1,6 @@
 ---
 title: Developer changelog
-description: "What changed for scripts, assistants, webhooks and calendar feeds that use Eat This, newest first."
+description: What changed for scripts, assistants, webhooks and calendar feeds that use Eat This, newest first, starting with the open platform of 21 November 2026.
 ---
 
 # Developer changelog

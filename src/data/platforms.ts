@@ -25,7 +25,8 @@ export const PLATFORMS: readonly Platform[] = [
 
 export const APPS_PAGE = {
   title: 'Get Eat This',
-  description: 'Every place Eat This is released: the web app and this guide.',
+  metaTitle: 'Get Eat This: the web app and the guide',
+  description: 'Every place Eat This is released: the web app, which runs in a browser on any phone or computer, and this guide, which explains how each answer is worked out.',
   lead: 'Eat This runs in your browser on any phone or computer. Keep the guide a tab away.',
 } as const;
 

@@ -1,6 +1,6 @@
 ---
 title: What a white-label licence covers
-description: The platform group Eat This is licensed in today, what we run for you, and what stays out of a licence.
+description: "What a white-label Eat This licence covers: the platform group on sale today, the hosting, domain and branding we run for you, and what stays out of a licence."
 ---
 
 # What a licence covers

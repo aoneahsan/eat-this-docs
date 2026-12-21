@@ -1,6 +1,6 @@
 ---
 title: Verify an Eat This licence
-description: Check a white-label Eat This licence by its key or by the website it runs on, and what each answer means.
+description: Check a white-label Eat This licence by its key or by the website it runs on. What a check shows, what it never shows, and what each answer means for that copy.
 ---
 
 # Verify a licence

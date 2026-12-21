@@ -1,5 +1,6 @@
 ---
-title: Reminders
+title: "Reminders: one food at the times you pick"
+sidebar_label: Reminders
 description: 'One food and one reason at the times you choose: how a reminder picks its food, quiet hours, plan limits, and why it can arrive a few minutes late.'
 ---
 

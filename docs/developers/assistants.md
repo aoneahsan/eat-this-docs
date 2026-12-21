@@ -1,6 +1,7 @@
 ---
-title: Connect Claude, ChatGPT, Claude Code or Cursor
-description: "Add Eat This's MCP server to Claude, ChatGPT, Claude Code or Cursor, choose what the assistant may do, confirm any removal it asks for at /developers/confirm, and disconnect it at once."
+title: Connect an AI assistant to Eat This
+sidebar_label: Connect Claude, ChatGPT, Claude Code or Cursor
+description: Add the Eat This MCP server to Claude, ChatGPT, Claude Code or Cursor, choose what the assistant may do, confirm any removal it asks for, or disconnect it.
 ---
 
 # Connect Claude, ChatGPT, Claude Code or Cursor

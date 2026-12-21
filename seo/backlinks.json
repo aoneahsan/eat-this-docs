@@ -1,0 +1,34 @@
+{
+  "project": "eatthis",
+  "note": "Pages outside eatthis-docs.aoneahsan.com that link to it. `live` means the link was read in the page’s HTML on `checked`. Nothing here is bought or exchanged.",
+  "links": [
+    {
+      "source": "https://aoneahsan.com",
+      "target": "https://eatthis-docs.aoneahsan.com",
+      "rel": "follow",
+      "status": "live",
+      "checked": "2026-12-21"
+    },
+    {
+      "source": "https://aoneahsan.com/projects/com.aoneahsan.eatthis",
+      "target": "https://eatthis-docs.aoneahsan.com",
+      "rel": "follow",
+      "status": "live",
+      "checked": "2026-12-21"
+    },
+    {
+      "source": "https://aoneahsan.com/ecosystem/eatthis",
+      "target": "https://eatthis-docs.aoneahsan.com",
+      "rel": "follow",
+      "status": "live",
+      "checked": "2026-12-21"
+    },
+    {
+      "source": "https://zaions.com/ecosystem/eatthis",
+      "target": "https://eatthis-docs.aoneahsan.com",
+      "rel": "follow",
+      "status": "live",
+      "checked": "2026-12-21"
+    }
+  ]
+}

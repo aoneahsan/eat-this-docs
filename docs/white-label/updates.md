@@ -1,6 +1,6 @@
 ---
 title: Updates and renewals for a white-label copy
-description: What counts as an update, the six months included, and how a renewal extends them.
+description: What counts as an update to a white-label Eat This, the six months that come with a licence, and how a renewal of 3, 6 or 12 months extends them from the end.
 ---
 
 # Updates and renewals

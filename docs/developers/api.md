@@ -1,6 +1,6 @@
 ---
 title: The Eat This API
-description: "The Eat This REST API: base URL, the Authorization header, the data envelope, errors, cursor pagination, rate limits, and a curl example for favourites, reminder times, food settings, plan, Family and the food catalogue."
+description: "The Eat This REST API: base URL, Authorization header, data envelope, errors, cursor pages and rate limits, with a curl example for favourites and foods."
 ---
 
 # The Eat This API

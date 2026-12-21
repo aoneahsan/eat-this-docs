@@ -1,6 +1,6 @@
 ---
 title: Setting up a white-label copy
-description: The steps from sending your domain and logo to a live, licensed copy of Eat This.
+description: The four steps from sending your domain, name, logo and colours to a live, licensed copy of Eat This, and how that copy checks its licence each time it starts.
 ---
 
 # Setup

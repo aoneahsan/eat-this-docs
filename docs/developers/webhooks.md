@@ -1,6 +1,7 @@
 ---
-title: Webhooks
-description: "Have Eat This tell your server when a food is saved, a reminder time moves or a plan starts: every event, its payload, Standard Webhooks signature checks in Node and Python, retries, and turning an address off."
+title: "Webhooks: events sent to your server"
+sidebar_label: Webhooks
+description: "Have Eat This tell your server when a food is saved, a reminder time moves or a plan starts: each event, its payload, signature checks, retries, turning off."
 ---
 
 # Webhooks

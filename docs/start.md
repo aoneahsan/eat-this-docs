@@ -1,6 +1,7 @@
 ---
-title: Start here
-description: What Eat This does in one minute, and the three things to set first.
+title: "Start here: what Eat This does"
+sidebar_label: Start here
+description: "What Eat This does in one minute: set your diet, the foods to leave out and your price once, then pick Now, I need…, I'm feeling… or Search. No account needed."
 ---
 
 # Start here

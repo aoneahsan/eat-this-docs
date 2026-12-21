@@ -1,6 +1,7 @@
 ---
-title: Your account
-description: Sign in with Google to keep favourites, settings and reminder times on every device.
+title: Your Eat This account and Google sign-in
+sidebar_label: Your account
+description: Read everything without an account. Sign in with Google to keep favourites, settings and reminder times on every device, and to get 10 AI questions a day.
 ---
 
 # Your account

@@ -1,0 +1,195 @@
+{
+  "id": "eatthis",
+  "name": "Eat This",
+  "alternateNames": [
+    "Eat This, and here’s why"
+  ],
+  "kind": "product",
+  "tagline": "What does your body need right now?",
+  "definition": "Eat This names a plain, whole food for a nutrient, a feeling or the time of day, with the amount one serving gives, a cheap pick and one worth paying more for.",
+  "description": "Eat This names the whole food for a nutrient, a feeling or the hour: how much one serving gives, a cheap pick, and when it is a question for your doctor.",
+  "primaryKeyword": "best natural food for a nutrient",
+  "secondaryKeywords": [
+    "food sources of protein per serving",
+    "foods high in vitamin B12",
+    "what to eat when bloated",
+    "pregnancy foods by week",
+    "cheap foods high in iron"
+  ],
+  "audience": "People who want to know which ordinary, whole food gives them a nutrient or helps with how they feel, with the number per serving and its source.",
+  "category": "HealthApplication",
+  "platforms": [
+    "Web browser",
+    "Android (testing, not on a public store yet)"
+  ],
+  "pages": {
+    "pricing": "/pricing",
+    "download": "/apps",
+    "about": "/about",
+    "features": "/how-it-works",
+    "ecosystem": "/ecosystem",
+    "changelog": "/feed",
+    "compare": "/compare-apps",
+    "faq": "/#faq",
+    "privacy": "/privacy",
+    "terms": "/terms"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "Every food, list and comparison; 3 AI questions a day as a guest, 10 once signed in; 3 reminder times"
+    },
+    {
+      "name": "Plus",
+      "price": 9.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "50 AI questions a day, a daily plan built around your diet and budget, 8 reminder times"
+    },
+    {
+      "name": "Family",
+      "price": 8.99,
+      "currency": "USD",
+      "unit": "person per month, from 3 people",
+      "includes": "Plus for everyone at home, 60 AI questions a day each"
+    }
+  ],
+  "releaseDate": "2026-11-10",
+  "version": "1.3.1",
+  "themeColor": "#a65c0f",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/pwa-512.png",
+    "og": "/share/eat-this-share-1200x630.png",
+    "screenshots": [
+      "/walkthrough/food-1440.webp",
+      "/walkthrough/need-1440.webp",
+      "/walkthrough/diet-1440.webp",
+      "/walkthrough/reminders-1440.webp"
+    ]
+  },
+  "alternatives": [
+    {
+      "name": "MyFitnessPal",
+      "comparePath": "/compare-apps/myfitnesspal",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Cronometer",
+      "comparePath": "/compare-apps/cronometer",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "MyNetDiary",
+      "comparePath": "/compare-apps/mynetdiary",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "YAZIO",
+      "comparePath": "/compare-apps/yazio",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Lifesum",
+      "comparePath": "/compare-apps/lifesum",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Lose It!",
+      "comparePath": "/compare-apps/lose-it",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Fooducate",
+      "comparePath": "/compare-apps/fooducate",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Yuka",
+      "comparePath": "/compare-apps/yuka",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "MyFoodData",
+      "comparePath": "/compare-apps/myfooddata",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "NutritionValue.org",
+      "comparePath": "/compare-apps/nutritionvalue",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "USDA FoodData Central",
+      "comparePath": "/compare-apps/usda-fooddata-central",
+      "factsCheckedOn": "2026-12-20"
+    }
+  ],
+  "facts": [
+    {
+      "label": "Price",
+      "value": "Free; Plus $9.99 a month; Family $8.99 per person a month from 3 people",
+      "source": "/pricing",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Nutrients covered",
+      "value": "10",
+      "source": "/need",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Sources",
+      "value": "USDA FoodData Central (SR Legacy 2018), IFCT 2017, FDA daily values",
+      "source": "/sources",
+      "checkedOn": "2026-12-21"
+    }
+  ],
+  "related": [],
+  "retired": [],
+  "privatePaths": [
+    "/account",
+    "/admin",
+    "/checkout-return",
+    "/plan",
+    "/r",
+    "/settings/security",
+    "/settings/other-apps",
+    "/auth/two-step",
+    "/oauth/consent",
+    "/developers/confirm"
+  ],
+  "locales": [
+    "en"
+  ],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://eatthis.aoneahsan.com",
+      "indexNowKey": "55b4a8fd1deb4af93d8dc0614d3ea0ad",
+      "touchIcon": "/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://eatthis-docs.aoneahsan.com",
+      "indexNowKey": "55b4a8fd1deb4af93d8dc0614d3ea0ad",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

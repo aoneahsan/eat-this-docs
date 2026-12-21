@@ -1,6 +1,6 @@
 ---
 title: Two-step sign-in
-description: "Turn on two-step sign-in for Eat This with an authenticator app, keep ten recovery codes, remember your own browser for 7 days, get back in after losing your phone, and what support can and cannot do."
+description: Turn on two-step sign-in for Eat This with an authenticator app, keep ten recovery codes, trust your browser for 7 days, and get back in if you lose your phone.
 ---
 
 # Two-step sign-in

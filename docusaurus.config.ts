@@ -68,6 +68,8 @@ const config: Config = {
     // projects-finalization-record/ecosystem/owner-profile.json (the same list aoneahsan.com carries), the guide as a
     // WebSite, and the product it describes with its real plans (eat-this/src/lib/plans.ts, the app's /pricing).
     { tagName: 'script', attributes: { type: 'application/ld+json' }, innerHTML: JSON.stringify(PUBLISHER_GRAPH) },
+    // The guide's RSS feed (feedPlugin below), named in every page's head so readers and crawlers find it.
+    { tagName: 'link', attributes: { rel: 'alternate', type: 'application/rss+xml', title: 'Eat This guide', href: '/feed.xml' } },
   ],
   plugins: [feedPlugin],
   presets: [
@@ -83,7 +85,15 @@ const config: Config = {
         },
         blog: false,
         theme: { customCss: './src/css/custom.css' },
-        sitemap: { lastmod: 'date', changefreq: null, priority: null },
+        sitemap: {
+          lastmod: 'date', changefreq: null, priority: null,
+          // /feed/ is a plugin route with no file of its own: it changes when the newest guide page does.
+          createSitemapItems: async ({ defaultCreateSitemapItems, ...rest }) => {
+            const items = await defaultCreateSitemapItems(rest);
+            const newest = guideItems()[0]?.date.slice(0, 10);
+            return items.map((item) => (item.lastmod || !newest ? item : { ...item, lastmod: newest }));
+          },
+        },
       } satisfies Preset.Options,
     ],
   ],
@@ -100,7 +110,7 @@ const config: Config = {
     colorMode: { respectPrefersColorScheme: true },
     navbar: {
       title: 'Eat This',
-      logo: { alt: 'Eat This', src: 'img/logo.svg' },
+      logo: { alt: 'Eat This', src: 'img/logo.svg', width: 32, height: 32 },
       items: [
         { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: 'Guide' },
         {

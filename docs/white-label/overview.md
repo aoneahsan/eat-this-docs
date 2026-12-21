@@ -1,6 +1,6 @@
 ---
 title: White-label and licensing
-description: How a business runs Eat This under its own name, or buys the code outright, and where the prices live.
+description: A business can run Eat This under its own name with a white-label licence, or buy the code outright with a buyout. What each includes and where prices live.
 ---
 
 # White-label and licensing

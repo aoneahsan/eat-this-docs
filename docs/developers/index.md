@@ -1,6 +1,6 @@
 ---
 title: Eat This for developers
-description: "Use your Eat This favourites, reminder times and food settings from a script, Claude or ChatGPT, your own server or your calendar, on every plan, and what an outside app can never reach."
+description: Use your Eat This favourites, reminder times and food settings from a script, Claude or ChatGPT, your server or your calendar, on every plan Eat This has.
 ---
 
 # Eat This for developers

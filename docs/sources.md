@@ -1,6 +1,6 @@
 ---
 title: Where the numbers come from
-description: USDA FoodData Central, IFCT 2017 and the FDA daily values, with what's still missing.
+description: "Where each number comes from: 124 foods from USDA FoodData Central, four from IFCT 2017, daily values from the FDA, and the foods still waiting for a source."
 ---
 
 # Where the numbers come from

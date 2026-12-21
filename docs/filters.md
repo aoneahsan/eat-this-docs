@@ -1,6 +1,7 @@
 ---
-title: Filters
-description: Diet, budget, allergens, preparation and sort, on every list.
+title: "Filters: diet, budget, allergens and sort"
+sidebar_label: Filters
+description: "One filter bar on every list: diet, budget, preparation, foods to leave out and sort order, kept in the page address, and what happens when a list runs thin."
 ---
 
 # Filters

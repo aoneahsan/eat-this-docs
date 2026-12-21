@@ -12,7 +12,7 @@ export default function Ecosystem() {
     mainEntity: {'@type': 'ItemList', itemListElement: ECOSYSTEM.map((p, i) => ({'@type': 'ListItem', position: i + 1, url: p.liveUrl, name: p.name}))},
   };
   return (
-    <Layout title={`More from Zaions: ${ECOSYSTEM.length} other products`} description="Every other product the Zaions team makes, from a pregnancy tracker to a Linux cleaner, with one line each and links to its site and guide.">
+    <Layout title={`More from Zaions: ${ECOSYSTEM.length} other products`} description="Every other product the Zaions team makes, from a pregnancy tracker to a Linux cleaner, with one line about each and links to its site and guide.">
       <Head><script type="application/ld+json">{JSON.stringify(list)}</script></Head>
       <main className="container margin-vert--xl">
         <p><Link to="/">Eat This guide</Link> / More from Zaions</p>
