@@ -100,3 +100,10 @@ curl -s -o /dev/null -w '%{http_code}\n' "$D/img/eat-this-share-1200x630.png"   
 ```
 
 Expected: slashed form 200, slashless 301, canonical slashed, `ldjson` 1, `ogimg` 1.
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 48 addresses, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
