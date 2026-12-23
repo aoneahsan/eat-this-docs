@@ -7,6 +7,9 @@ import { join, relative, sep } from 'node:path';
 import type { LoadContext, Plugin } from '@docusaurus/types';
 import { OTHER_PLATFORMS } from './src/data/platforms';
 import { PUBLISHER_GRAPH } from './src/data/publisher';
+import noGlobalHighlighter from './plugins/no-global-highlighter';
+import reactApart from './plugins/react-apart';
+import {lightCode} from './plugins/light-code';
 
 const SITE = 'https://eatthis-docs.aoneahsan.com';
 interface FeedItem { title: string; description: string; url: string; date: string }
@@ -71,7 +74,10 @@ const config: Config = {
     // The guide's RSS feed (feedPlugin below), named in every page's head so readers and crawlers find it.
     { tagName: 'link', attributes: { rel: 'alternate', type: 'application/rss+xml', title: 'Eat This guide', href: '/feed.xml' } },
   ],
-  plugins: [feedPlugin],
+  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
+  plugins: [
+    reactApart,
+    noGlobalHighlighter,feedPlugin],
   presets: [
     [
       'classic',
@@ -133,7 +139,7 @@ const config: Config = {
       ],
       copyright: `Eat This — developed with love by the Zaions team · © ${new Date().getFullYear()} Eat This. A suggestion, not a diagnosis.`,
     },
-    prism: { theme: prismThemes.github, darkTheme: prismThemes.dracula },
+    prism: { theme: lightCode, darkTheme: prismThemes.dracula },
   } satisfies Preset.ThemeConfig,
 };
 

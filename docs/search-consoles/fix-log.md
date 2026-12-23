@@ -3,6 +3,12 @@
 Newest entry first. One section per issue. Not a page: `docusaurus.config.ts` excludes `search-consoles/**`.
 `live-verified` is ours; `indexed` belongs to Google.
 
+## Lighter first load · 2026-12-23
+
+Status: pending deploy.
+
+SEO-33 and SEO-34, the speed checks. The home page's start-up script goes from 498,774 to 386,826 bytes: React sits in its own file, the code highlighter loads with the first code block, and links on screen are fetched one at a time. Long pages lay out their lower blocks as they come near, and a section link lays out the whole page first so it lands on its heading. Text links are underlined and the light code colours reach 4.5:1.
+
 ## 2026-12-19 — "More from Zaions" in the owner's order
 
 The vendored roster follows the owner's order of 2026-12-19 (`projects-finalization-record` commit `18807c9`). The band before the footer shows every product with a `mainOrder`, lowest number first, without this host's own product. `/ecosystem` shows every product, main ones first, then the rest by id. aoneahsan.com (button "Visit aoneahsan.com") and SlackVault joined the list, each with a line written for this site.
