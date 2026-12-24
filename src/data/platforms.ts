@@ -1,9 +1,9 @@
 /**
  * Every place Eat This is released — the ONLY place a store or surface URL lives in this docs site
  * (standard aoneahsan-cccs-platform-links). Each surface passed its release proof on `verified`:
- * the web app and this site answered 200. The Android app is not on Google Play yet, so it is not listed.
+ * the web app, this site and the Google Play listing answered 200.
  */
-export type PlatformId = 'web' | 'docs';
+export type PlatformId = 'web' | 'android' | 'docs';
 
 export interface Platform {
   id: PlatformId;
@@ -20,14 +20,15 @@ export interface Platform {
 
 export const PLATFORMS: readonly Platform[] = [
   {id: 'web', name: 'Eat This web app', href: 'https://eatthis.aoneahsan.com', title: 'In your browser', text: 'Pick a nutrient, a feeling or the time of day and get the plain food that does it, with the number for one serving.', cta: 'Open Eat This', primary: true, verified: '2026-11-20'},
+  {id: 'android', name: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.aoneahsan.eatthis', title: 'On your Android phone', text: 'The same foods and numbers, with reminders at the times you choose. They come from your phone, so they work offline.', cta: 'Get it on Google Play', verified: '2026-12-24'},
   {id: 'docs', name: 'Guide', href: 'https://eatthis-docs.aoneahsan.com', title: 'This guide', text: 'How Eat This ranks foods, where the numbers come from, and when a question is one for your doctor.', cta: 'Read the guide', verified: '2026-11-20'},
 ];
 
 export const APPS_PAGE = {
   title: 'Get Eat This',
-  metaTitle: 'Get Eat This: the web app and the guide',
-  description: 'Every place Eat This is released: the web app, which runs in a browser on any phone or computer, and this guide, which explains how each answer is worked out.',
-  lead: 'Eat This runs in your browser on any phone or computer. Keep the guide a tab away.',
+  metaTitle: 'Get Eat This: web app, Android app and guide',
+  description: 'Every place Eat This is released: the web app for any browser, the Android app on Google Play, and this guide, which explains how each answer is worked out.',
+  lead: 'Eat This runs in your browser on any phone or computer, and as an Android app. Keep the guide a tab away.',
 } as const;
 
 /** This site is the docs surface. */

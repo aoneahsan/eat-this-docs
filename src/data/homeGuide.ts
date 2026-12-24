@@ -21,7 +21,7 @@ export const SETUP: readonly Step[] = [
   { title: 'Decide about signing in', body: 'You don’t have to. Without an account your settings stay in this browser. Sign in with Google when you want them, your favourites and your reminder times on another device too, or when 3 AI questions a day isn’t enough (signed in, it’s 10).' },
 ];
 
-export const SETUP_NOTE = 'Reminders are the one exception. They arrive only from the Android app, which is still in testing and not on Google Play. In a browser you can set the times, and they wait there.';
+export const SETUP_NOTE = 'Reminders are the one exception. They arrive only from the Android app, which is on Google Play. In a browser you can set the times, and they wait there.';
 
 export const FIRST_LEAD = 'Say you eat vegetarian, someone has told you to get more protein, and you want to know what that means at the market. This is what Eat This shows, with its real numbers.';
 
