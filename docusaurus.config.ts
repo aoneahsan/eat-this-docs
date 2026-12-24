@@ -50,6 +50,14 @@ function feedPlugin({ generatedFilesDir }: LoadContext): Plugin {
 }
 
 
+// Page counting. The ID comes from a git-ignored `.env` (see `.env.example`); without one nothing is counted.
+try {
+  process.loadEnvFile('.env');
+} catch {
+  // no .env: the site builds without page counting
+}
+const gaMeasurementId = process.env.GA_MEASUREMENT_ID?.trim() ?? '';
+
 const config: Config = {
   title: 'Eat This docs',
   tagline: 'How Eat This picks foods, where every number comes from, and how to use it.',
@@ -74,10 +82,12 @@ const config: Config = {
     // The guide's RSS feed (feedPlugin below), named in every page's head so readers and crawlers find it.
     { tagName: 'link', attributes: { rel: 'alternate', type: 'application/rss+xml', title: 'Eat This guide', href: '/feed.xml' } },
   ],
-  clientModules: ['./src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
+  clientModules: ['./src/clientModules/pageCount.ts', './src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
   plugins: [
     reactApart,
     noGlobalHighlighter,feedPlugin],
+  customFields: { pageCount: { id: gaMeasurementId, sendsFirstView: true } },
+
   presets: [
     [
       'classic',
