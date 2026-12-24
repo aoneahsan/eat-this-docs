@@ -1,0 +1,18 @@
+{
+  "id": "empora",
+  "en": {
+    "title": "Empora: what works without a licence",
+    "description": "Empora is a WordPress plugin for WooCommerce shops. A box of shop modules for WooCommerce. Switch on the ones you need and leave the rest off.",
+    "intro": "Empora is a WordPress plugin for WooCommerce shops. It holds many modules, and nothing runs until the shop's owner switches it on.",
+    "sections": [
+      {
+        "heading": "Free modules",
+        "body": "Wishlists, filters and product comparison are three of them. They don't stop working for want of a licence."
+      },
+      {
+        "heading": "With a licence",
+        "body": "You manage licences on a web dashboard, and connect your stores there if you want to."
+      }
+    ]
+  }
+}

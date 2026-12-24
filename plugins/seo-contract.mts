@@ -173,6 +173,8 @@ export function homeAndShowcaseProblems(pages: ReadonlyMap<string, string>): str
     if (!new RegExp(`<a[^>]+href="${href.replace(/[./]/g, '\\$&')}"[^>]*>`).test(main)) problems.push(`index.html: no body link to ${href}`);
   }
   if (!pages.has('ecosystem/index.html')) problems.push('ecosystem/index.html is missing');
+  const products = [...pages.keys()].filter((file) => /^ecosystem\/[^/]+\/index\.html$/.test(file));
+  if (products.length !== 24) problems.push(`${products.length} product pages under ecosystem/, not 24`);
   for (const [file, html] of pages) {
     if (PAGE_EXCEPTIONS.has(file) || isRedirectPage(html)) continue;
     problems.push(...hiddenWordProblems(html).map((p) => `${file}: ${p}`));
@@ -180,7 +182,7 @@ export function homeAndShowcaseProblems(pages: ReadonlyMap<string, string>): str
     const block = /<section id="more-from-zaions"[\s\S]*?<\/section>/.exec(html)?.[0] ?? '';
     const links = [...block.matchAll(/<a href="(https:\/\/[^"]+)"([^>]*)>/g)];
     const hosts = new Set(links.map(([, href = '']) => new URL(href).host));
-    if (hosts.size < 15 || hosts.size > 20) problems.push(`${file}: "More from Zaions" links ${hosts.size} product hosts, not 15 to 20`);
+    if (hosts.size !== 20) problems.push(`${file}: "More from Zaions" links ${hosts.size} product hosts, not 20`);
     if ([...hosts].some((h) => !OWN_HOST.test(h)) || links.some(([, , attrs = '']) => /nofollow|ugc|sponsored/.test(attrs))) problems.push(`${file}: a "More from Zaions" link is not ours or not followed`);
     if (hosts.has('eatthis.aoneahsan.com')) problems.push(`${file}: "More from Zaions" lists Eat This itself`);
     if (!/href="\/ecosystem\/"/.test(html)) problems.push(`${file}: no link to /ecosystem/`);

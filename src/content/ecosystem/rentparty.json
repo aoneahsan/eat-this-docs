@@ -1,0 +1,22 @@
+{
+  "id": "rentparty",
+  "en": {
+    "title": "Rent Party: pause it, finish it days later",
+    "description": "Most property games end when somebody has to leave. A Rent Party game can be paused, and the deeds are where you left them when play resumes.",
+    "intro": "Most property games end when somebody has to leave. A Rent Party game can be paused, and the deeds are where you left them when play resumes.",
+    "sections": [
+      {
+        "heading": "Who can play",
+        "body": "People in the room pass one phone around. Friends somewhere else join an online room with its code. On your own, you can play against CPU characters."
+      },
+      {
+        "heading": "What the app works out",
+        "body": "Auctions, rent, building and mortgages. There's no paper money to count and no banker to choose."
+      },
+      {
+        "heading": "Before you start",
+        "body": "A browser is enough. You don't need an account to start a game."
+      }
+    ]
+  }
+}

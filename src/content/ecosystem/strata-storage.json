@@ -1,0 +1,22 @@
+{
+  "id": "strata-storage",
+  "en": {
+    "title": "Strata Storage: which storage it covers",
+    "description": "An app keeps things in several places, and each has its own rules. For developers: one way to save data, whether the app runs in a browser or on a phone.",
+    "intro": "An app keeps things in several places, and each has its own rules. For the developer, Strata Storage puts one API over all of them.",
+    "sections": [
+      {
+        "heading": "On the web",
+        "body": "localStorage, IndexedDB and cookies."
+      },
+      {
+        "heading": "On a phone",
+        "body": "Native storage on iOS and Android. Values that need protection go to the iOS Keychain or Android's encrypted preferences."
+      },
+      {
+        "heading": "What it adds to your app",
+        "body": "No dependencies."
+      }
+    ]
+  }
+}

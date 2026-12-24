@@ -1,0 +1,26 @@
+{
+  "id": "linux-cleanup",
+  "en": {
+    "title": "linux-cleanup: scan, then a dry run",
+    "description": "linux-cleanup has an order to it, and the first two steps can't remove anything. Clears caches on Linux, and tells you afterwards exactly what it took.",
+    "intro": "linux-cleanup has an order to it, and the first two steps can't remove anything.",
+    "sections": [
+      {
+        "heading": "1. Scan",
+        "body": "See the cache paths it could remove, and its limits."
+      },
+      {
+        "heading": "2. Dry run",
+        "body": "The same job without the removal."
+      },
+      {
+        "heading": "3. The real run",
+        "body": "The desktop app writes a receipt afterwards."
+      },
+      {
+        "heading": "Getting it",
+        "body": "An AppImage or a .deb for x86_64, or npx for the command line. Your file paths stay on your machine."
+      }
+    ]
+  }
+}

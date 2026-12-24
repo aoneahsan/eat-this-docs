@@ -11,7 +11,7 @@ export default function FooterWrapper(props: Props) {
   const {pathname} = useLocation();
   return (
     <>
-      {pathname.startsWith('/ecosystem') ? null : <MoreFromZaions />}
+      {/^\/ecosystem\/?$/.test(pathname) ? null : <MoreFromZaions />}
       <Footer {...props} />
     </>
   );

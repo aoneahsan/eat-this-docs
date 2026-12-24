@@ -1,0 +1,18 @@
+{
+  "id": "waylock",
+  "en": {
+    "title": "Waylock: what's ready and what's planned",
+    "description": "Waylock isn't something you can install today. Puts a day's stops in order on Android. It's in internal testing, so for now you can read the guides.",
+    "intro": "Waylock isn't something you can install today. It's an Android route planner in internal testing, and its guides are already open.",
+    "sections": [
+      {
+        "heading": "What it does",
+        "body": "Give it the day's stops. It works out an order and hands the route to Google Maps."
+      },
+      {
+        "heading": "What's planned",
+        "body": "Keeping one stop fixed while the others move, and a choice after a wrong turn: go back to your route or take a new one."
+      }
+    ]
+  }
+}

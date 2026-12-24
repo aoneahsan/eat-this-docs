@@ -8,6 +8,7 @@ import type { LoadContext, Plugin } from '@docusaurus/types';
 import { OTHER_PLATFORMS } from './src/data/platforms';
 import { PUBLISHER_GRAPH } from './src/data/publisher';
 import noGlobalHighlighter from './plugins/no-global-highlighter';
+import productPages from './plugins/product-pages';
 import reactApart from './plugins/react-apart';
 import {lightCode} from './plugins/light-code';
 
@@ -85,7 +86,7 @@ const config: Config = {
   clientModules: ['./src/clientModules/pageCount.ts', './src/clientModules/quietPrefetch.ts', './src/clientModules/wholePageForLinks.ts'],
   plugins: [
     reactApart,
-    noGlobalHighlighter,feedPlugin],
+    noGlobalHighlighter, feedPlugin, productPages],
   customFields: { pageCount: { id: gaMeasurementId, sendsFirstView: true } },
 
   presets: [
@@ -107,7 +108,12 @@ const config: Config = {
           createSitemapItems: async ({ defaultCreateSitemapItems, ...rest }) => {
             const items = await defaultCreateSitemapItems(rest);
             const newest = guideItems()[0]?.date.slice(0, 10);
-            return items.map((item) => (item.lastmod || !newest ? item : { ...item, lastmod: newest }));
+            // A product's page changes with its own words file; one not committed yet changed today.
+            const productDate = (url: string): string | undefined => {
+              const id = /\/ecosystem\/([^/]+)\/$/.exec(url)?.[1];
+              return id && (execSync(`git log -1 --format=%cs -- "src/content/ecosystem/${id}.json"`).toString().trim() || new Date().toISOString().slice(0, 10));
+            };
+            return items.map((item) => { const lastmod = item.lastmod ?? productDate(item.url) ?? newest; return lastmod ? { ...item, lastmod } : item; });
           },
         },
       } satisfies Preset.Options,

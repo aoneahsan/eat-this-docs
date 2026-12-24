@@ -1,0 +1,22 @@
+{
+  "id": "windowsweep",
+  "en": {
+    "title": "windowsweep: what it refuses to touch",
+    "description": "The worry with any cleaner is what it might take. Package, build, browser and app caches, and what Windows leaves in temp and update folders.",
+    "intro": "The worry with any cleaner is what it might take. windowsweep keeps a list of things it won't: documents, credentials and browser profiles.",
+    "sections": [
+      {
+        "heading": "What it does clear",
+        "body": "Package, build, browser and app caches, and what Windows leaves in temp and update folders."
+      },
+      {
+        "heading": "Large and old files",
+        "body": "It lists them and stops there. You pick, row by row."
+      },
+      {
+        "heading": "Trying it",
+        "body": "Start with the dry run, which removes nothing. Run it through npx, or install the Windows desktop app."
+      }
+    ]
+  }
+}
