@@ -318,175 +318,680 @@ You're reading it
 Source: https://eatthis-docs.aoneahsan.com/ecosystem/
 
 Eat This guide / More from Zaions
-Zaions is the small team behind Eat This. Here is everything else we make: what each one does, a link to it, and its guide where it has one.
+Zaions is the small team behind Eat This. Here is everything else we make: what each one does, where it stops, and where to find it.
 
 - Web app
 
 ## Rent Party
 
-Deeds stay where they were when a paused Rent Party game resumes, and the app runs the bank.
-Visit Rent Party ↗ Rent Party guide ↗
+A property-trading game you can stop halfway and finish another day.
 
+Visit Rent Party ↗ Details
 - Web app
 
 ## LifeWell
 
-Generations deep: LifeWell's family tree grows, with photos and notes filed beside each person and day.
-Visit LifeWell ↗ LifeWell guide ↗
+For remembering people: what they told you, what they like, and who their grandparents were.
 
+Visit LifeWell ↗ Details
 - Developer service
 
 ## Native Update
 
-Three SDKs: Capacitor bundles, Flutter images and config, and React Native JavaScript, all updated over the air.
-Visit Native Update ↗ Native Update guide ↗
+Lets a developer send a fix to an app that's already on people's phones.
 
-- Portfolio
+Visit Native Update ↗ Details
+- Developer
 
 ## Ahsan Mahmood
 
-Eight years and counting: production software shipped since January 2018 by the developer of Eat This.
-Visit aoneahsan.com ↗ Ahsan Mahmood guide ↗
+The developer who built Eat This and wrote this guide, and how to work with him.
 
+Visit aoneahsan.com ↗ Details
 - Web app
 
 ## LabFlow
 
-Draft to released: LabFlow's validation workflow, with billing, inventory and quality control built in.
-Visit LabFlow ↗ LabFlow guide ↗
+For diagnostic labs: every result is approved by a second person before anybody receives it.
 
+Visit LabFlow ↗ Details
 - Browser extension
 
 ## Video Controls Plus
 
-0.1× to 16× speed, audio boost to 400% and 40+ shortcuts for any HTML5 video.
-Visit Video Controls Plus ↗ Video Controls Plus guide ↗
+Adds the speed, loop, sound and note controls that web players leave out.
 
+Visit Video Controls Plus ↗ Details
 - Web app
 
 ## ZTools
 
-A random picker that runs in your browser is one of ZTools' formatters, converters and generators.
-Visit ZTools ↗ ZTools guide ↗
+The site our calculator links go to, and several hundred other tools besides.
 
+Visit ZTools ↗ Details
 - Desktop and command line
 
 ## windowsweep
 
-Two ways in, npx or a Windows desktop app, aimed at the package, build and browser caches a disk fills up with.
-Visit windowsweep ↗
+Finds the caches filling a Windows disk, and shows you each path before anything goes.
 
+Visit windowsweep ↗ Details
 - Web app
 
 ## AchatAI
 
-Zero phone numbers needed: AchatAI finds people by username, invite link or QR code.
-Visit AchatAI ↗ AchatAI guide ↗
+Messaging where a username does the job of a phone number.
 
+Visit AchatAI ↗ Details
 - Web app
 
 ## ClearHire
 
-50+ career tools, a salary calculator among them, sit beside ClearHire's resume builder.
-Visit ClearHire ↗ ClearHire guide ↗
+Build a resume, and let a past employer confirm when you worked there.
 
+Visit ClearHire ↗ Details
 - Android app
 
 ## NetCage
 
-Days and times on a profile decide when NetCage's per-app network rules apply.
-Visit NetCage ↗ NetCage guide ↗
+Cuts one Android app off from the internet, all day or on a schedule.
 
+Visit NetCage ↗ Details
 - Web app
 
 ## HabitForge
 
-Every check-in thickens HabitForge's rope; a skipped day leaves a visible fray.
-Visit HabitForge ↗ HabitForge guide ↗
+Tracks a habit without sending you back to zero for one missed day.
 
+Visit HabitForge ↗ Details
 - WordPress plugin
 
 ## Empora
 
-Zero modules are on until a WooCommerce merchant picks them; Empora's web dashboard holds the licences.
-Visit Empora ↗ Empora guide ↗
+A box of shop modules for WooCommerce. Switch on the ones you need and leave the rest off.
 
+Visit Empora ↗ Details
 - Web app
 
 ## Trizlink
 
-One slug you pick stays put while its destination changes, so a printed Trizlink keeps working.
-Visit Trizlink ↗ Trizlink guide ↗
+Short links whose destination you can change after they're printed.
 
+Visit Trizlink ↗ Details
 - Android app
 
 ## CallVault
 
-Playback, search, notes and export: the four things CallVault's on-phone library does with a recording.
-Visit CallVault ↗ CallVault guide ↗
+An Android call recorder for your own calls. No recording goes to a cloud until you turn that on.
 
+Visit CallVault ↗ Details
 - Web app
 
 ## PregnancyPal
 
-One page: the doctor-visit report PregnancyPal builds from logged blood pressure, kicks and visits.
-Visit PregnancyPal ↗ PregnancyPal guide ↗
+Blood pressure, kicks, visits and your questions for the doctor, in one place.
 
+Visit PregnancyPal ↗ Details
 - Web app
 
 ## Tilawah
 
-One-on-one live recitation, booked in your own timezone, alongside recorded Tajweed lessons.
-Visit Tilawah ↗
+Learn to recite from recorded lessons, or book a teacher who listens to you live.
 
+Visit Tilawah ↗ Details
 - Desktop and command line
 
 ## macleanup
 
-28 numbered sections; some move files to the Trash and some delete for good, and each says which.
-Visit macleanup ↗ macleanup guide ↗
+Mac cleanup in 28 parts, each with a note saying what it removes and whether you can get it back.
 
+Visit macleanup ↗ Details
 - Desktop and command line
 
 ## linux-cleanup
 
-MIT-licensed; its scan and dry run never delete, and a receipt follows every real run.
-Visit linux-cleanup ↗ linux-cleanup guide ↗
+Clears caches on Linux, and tells you afterwards exactly what it took.
 
+Visit linux-cleanup ↗ Details
 - Android app
 
 ## Waylock
 
-One chosen stop held in place while the rest are reordered around it: a control Waylock plans.
-Visit Waylock ↗ Waylock guide ↗
+Puts a day's stops in order on Android. It's in internal testing, so for now you can read the guides.
 
+Visit Waylock ↗ Details
 - Developer package
 
 ## Capacitor Auth Manager
 
-Version 4.x enables one provider, Google, and needs no Firebase dependency.
-Visit Capacitor Auth Manager ↗ Capacitor Auth Manager guide ↗
+Google sign-in for Capacitor apps, without adding Firebase.
 
-- Web app
+Visit Capacitor Auth Manager ↗ Details
+- Browser extension
 
 ## SlackVault
 
-Zero dollars, one plan, no seat count: a team's Slack history kept in a Firebase project it owns.
-Visit SlackVault ↗ SlackVault guide ↗
+Your team's Slack messages, copied every 15 minutes into storage the team controls, at no cost.
 
+Visit SlackVault ↗ Details
 - Android app
 
 ## SMS App
 
-A CSV file, your contacts or typed numbers become one SMS job that waits until you release it.
-Visit SMS App ↗ SMS App guide ↗
+Write one text, pick who gets it, and your own phone works through the list. Pakistani mobile numbers only.
 
+Visit SMS App ↗ Details
 - Developer package
 
 ## Strata Storage
 
-Zero dependencies, with the iOS Keychain and Android encrypted preferences for secure values.
-Visit Strata Storage ↗ Strata Storage guide ↗
+For developers: one way to save data, whether the app runs in a browser or on a phone.
+
+Visit Strata Storage ↗ Details
+
+---
+
+# AchatAI: how people reach you
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/achat/
+
+AchatAI is a messaging app for the web and Android where your phone number isn't your address.
+
+## Being found
+
+Give out a username, send an invite link, or show a QR code.
+
+## Talking without an account
+
+Anonymous rooms allow it.
+
+## When you're offline
+
+Messages wait for you.
+
+## One app for all of it
+
+Personal chats, groups and communities.
+
+---
+
+# Ahsan Mahmood: how he works with clients
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
+
+He wrote Eat This and this guide. He also builds software for clients anywhere in the world, from Lahore in Pakistan.
+
+## How a job starts
+
+With a call. He scopes the work on it, then quotes. Small, well-defined features start at $800.
+
+## What the client gets
+
+The repository with its full history, and a README a second developer can start from.
+
+## After the handover
+
+Thirty days of bug fixes are included at no charge.
+
+---
+
+# CallVault: where your recordings live
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/callvault/
+
+The first question about a call recorder is where the recording goes. With CallVault it stays on your phone, and a private cloud backup exists only if you switch it on.
+
+## What it can record
+
+Your own calls, through whichever audio source the phone makes available. Phones differ.
+
+## Finding one later
+
+The library has search, playback, notes and export.
+
+## Checking the download
+
+A checksum file comes with every release.
+
+---
+
+# Capacitor Auth Manager: what version 4 does
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/
+
+This is a package for developers who build with Capacitor. It handles one job, signing a person in.
+
+## Platforms
+
+The same call works on the web, Android and iOS.
+
+## Providers
+
+Version 4.x has Google switched on, and no other.
+
+## Dependencies
+
+You don't have to add Firebase.
+
+---
+
+# ClearHire: what others see, and when
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/clearhire/
+
+A work history is personal, so start with who can see it. On ClearHire that's nobody, until you publish a profile or a resume link.
+
+## What an employer can confirm
+
+Three things: the company, the job title and the dates. The reply is shown next to the job it's about.
+
+## Making the resume
+
+The builder uses structured profiles and exports PDF and DOCX.
+
+## What's free
+
+The career tools, more than 50 of them, from bullet writing to a salary calculator.
+
+---
+
+# Empora: what works without a licence
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/empora/
+
+Empora is a WordPress plugin for WooCommerce shops. It holds many modules, and nothing runs until the shop's owner switches it on.
+
+## Free modules
+
+Wishlists, filters and product comparison are three of them. They don't stop working for want of a licence.
+
+## With a licence
+
+You manage licences on a web dashboard, and connect your stores there if you want to.
+
+---
+
+# HabitForge: how the rope works
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/habitforge/
+
+Many habit apps count a streak, and one bad day wipes it. HabitForge draws a rope instead.
+
+## A day you check in
+
+The rope gets thicker.
+
+## A day you miss
+
+It frays at that spot, and the rest holds.
+
+## Other people
+
+Friends and challenges are there if you like company. The leaderboard is optional, and you can leave it any time.
+
+## Devices
+
+The web and Android share one account.
+
+---
+
+# LabFlow: the rules a lab result passes
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/labflow/
+
+A number from a lab is only as good as the checks behind it. LabFlow is software for diagnostic labs, and it builds those checks into the way a result moves.
+
+## Before release
+
+A second person has to approve. A critical result also needs a recorded escalation, or it can't go out.
+
+## After release
+
+Nothing is overwritten. A correction becomes a new version and the earlier one stays.
+
+## Sharing a report
+
+A share opens one frozen report. It expires, and it can be revoked.
+
+## Also in there
+
+Patients, orders, billing, inventory and quality control.
+
+---
+
+# LifeWell: which parts you turn on
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/lifewell/
+
+LifeWell is a record of people and moments. It starts small, and the health, mind and life-stage parts stay out of the way until you ask for them.
+
+## How it's organised
+
+By person. Each one has a page, and a family tree joins the pages across generations.
+
+## Where a photo goes
+
+With the person or the day it belongs to, next to the notes.
+
+## Getting your things out
+
+You can export what you keep. It runs on the web and on Android.
+
+---
+
+# linux-cleanup: scan, then a dry run
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/linux-cleanup/
+
+linux-cleanup has an order to it, and the first two steps can't remove anything.
+
+## 1. Scan
+
+See the cache paths it could remove, and its limits.
+
+## 2. Dry run
+
+The same job without the removal.
+
+## 3. The real run
+
+The desktop app writes a receipt afterwards.
+
+## Getting it
+
+An AppImage or a .deb for x86_64, or npx for the command line. Your file paths stay on your machine.
+
+---
+
+# macleanup: Trash, or gone for good
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/macleanup/
+
+Some of macleanup's 28 sections move files to the Trash and some delete them for good. That's worth knowing first.
+
+## Finding out
+
+Each section tells you what it removes. Read it, then do a dry run, which deletes nothing.
+
+## Being asked
+
+By default, a section that deletes asks before it does.
+
+## Licence
+
+The command line is MIT-licensed and has no limits.
+
+---
+
+# Native Update: who gets a release, and when
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/native-update/
+
+This one is for people who make apps. Native Update delivers a new version of an app's web code to phones that already have the app.
+
+## Controls on a release
+
+You can start with a percentage of people, and roll back a release that turns out bad.
+
+## What it works with
+
+Capacitor, React Native, Flutter and Android. For Flutter it updates images and config; for React Native, the JavaScript bundle.
+
+## Hosting and price
+
+Use the hosted service, or your own server that follows the documented HTTP contract. The Free plan has every feature.
+
+---
+
+# NetCage: what it can and can't see
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/netcage/
+
+An app that controls your connection could see a lot. NetCage reads the address and the port of a connection. It never reads the contents.
+
+## What it does
+
+You pick an Android app and it can't connect. Everything else on the phone carries on.
+
+## Setting a rule
+
+Choose Wi-Fi, mobile data or both. Put several apps in a profile and give the profile its days and hours.
+
+## What it isn't
+
+It's not an ad blocker, and it doesn't inspect traffic.
+
+---
+
+# PregnancyPal: what's in the record
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/pregnancypal/
+
+Our Mother & baby pages suggest foods. For the record itself, there's PregnancyPal, week by week.
+
+## What you log
+
+Blood pressure, symptoms, kicks and visits, with medication and feeds beside them.
+
+## What your partner sees
+
+Only what you choose.
+
+## For the appointment
+
+Keep your questions in it. The Plus and Family plans add a one-page visit report and a PDF record.
+
+## What it isn't
+
+It isn't a doctor. It suggests, and yours advises.
+
+---
+
+# Rent Party: pause it, finish it days later
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/rentparty/
+
+Most property games end when somebody has to leave. A Rent Party game can be paused, and the deeds are where you left them when play resumes.
+
+## Who can play
+
+People in the room pass one phone around. Friends somewhere else join an online room with its code. On your own, you can play against CPU characters.
+
+## What the app works out
+
+Auctions, rent, building and mortgages. There's no paper money to count and no banker to choose.
+
+## Before you start
+
+A browser is enough. You don't need an account to start a game.
+
+---
+
+# SlackVault: what it copies, and how often
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/slackvault/
+
+SlackVault keeps a team's Slack history in the team's own Firebase project. It can copy only what the Slack plan still returns: messages, threads and reactions.
+
+## How often
+
+Every 15 minutes while the browser is open. What it missed comes with the next run.
+
+## Permissions
+
+Read-only, all of them.
+
+## Getting it out
+
+JSON, CSV, HTML or Markdown, for one channel or everything. An official Slack export can be imported.
+
+## Price
+
+$0. There's one plan.
+
+---
+
+# SMS App: what happens before anything sends
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/smsapp/
+
+SMS App sends from your own Android phone, to ordinary Pakistani mobile numbers. So it's careful about when it starts.
+
+## Building a job
+
+Type numbers, choose contacts or load a CSV file. The job then waits for you to release it.
+
+## While it sends
+
+The phone leaves gaps between messages. Pause it, resume it or cancel it.
+
+## Dashboard
+
+There's one on the web.
+
+---
+
+# Strata Storage: which storage it covers
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/strata-storage/
+
+An app keeps things in several places, and each has its own rules. For the developer, Strata Storage puts one API over all of them.
+
+## On the web
+
+localStorage, IndexedDB and cookies.
+
+## On a phone
+
+Native storage on iOS and Android. Values that need protection go to the iOS Keychain or Android's encrypted preferences.
+
+## What it adds to your app
+
+No dependencies.
+
+---
+
+# Tilawah: recorded lessons or a live teacher
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/tilawah/
+
+Tilawah teaches Quran recitation in two ways, and you can use either.
+
+## Recorded
+
+Tajweed and Tafseer courses, at your own speed. It remembers how far you got.
+
+## Live
+
+One teacher, one learner. The times you see are in your own timezone.
+
+## Children
+
+A parent manages a younger learner's profile.
+
+---
+
+# Trizlink: what you can change later
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/trizlink/
+
+A short link gets printed, posted and forwarded, and then you need it to go somewhere else. On Trizlink the destination is editable and the address isn't affected.
+
+## What you choose
+
+The ending of the link, and the page it opens.
+
+## What comes with it
+
+A QR code, and a click count that Trizlink calls best-effort.
+
+## What isn't on yet
+
+You can draft social posts, but publishing them isn't switched on.
+
+## Cost
+
+Free, on the web and Android.
+
+---
+
+# Video Controls Plus: what you can change
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/video-controls-plus/
+
+A web player usually gives you play, pause and a volume bar. This extension adds the controls that are missing, and more than 40 of them have a keyboard shortcut.
+
+## Speed and position
+
+From 0.1× to 16×, one frame at a time, or the same passage again and again.
+
+## Sound and picture
+
+Quiet audio goes up to 400 per cent. There are filters and colour correction for the picture.
+
+## Notes
+
+Each note remembers the moment you wrote it at. You can take screenshots too.
+
+## Where it runs
+
+It's made for Chrome, Firefox and Edge.
+
+---
+
+# Waylock: what's ready and what's planned
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/waylock/
+
+Waylock isn't something you can install today. It's an Android route planner in internal testing, and its guides are already open.
+
+## What it does
+
+Give it the day's stops. It works out an order and hands the route to Google Maps.
+
+## What's planned
+
+Keeping one stop fixed while the others move, and a choice after a wrong turn: go back to your route or take a new one.
+
+---
+
+# windowsweep: what it refuses to touch
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/windowsweep/
+
+The worry with any cleaner is what it might take. windowsweep keeps a list of things it won't: documents, credentials and browser profiles.
+
+## What it does clear
+
+Package, build, browser and app caches, and what Windows leaves in temp and update folders.
+
+## Large and old files
+
+It lists them and stops there. You pick, row by row.
+
+## Trying it
+
+Start with the dry run, which removes nothing. Run it through npx, or install the Windows desktop app.
+
+---
+
+# ZTools: which tools send your file away
+
+Source: https://eatthis-docs.aoneahsan.com/ecosystem/ztools/
+
+Eat This has no calculators of its own; its calculator page links to ZTools. If you follow one of those links, this is what to know about the site.
+
+## Your file or text
+
+Some tools send it to a server and some work inside your browser. The tool's own page tells you which kind it is.
+
+## What you'll find
+
+Over 500 tools: formatters, converters, encoders, generators.
+
+## Other ways to get it
+
+Google Play and the Chrome Web Store.
 
 ---
 
