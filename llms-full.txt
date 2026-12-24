@@ -31,7 +31,7 @@ Five choices, most of them one tap, and every one can be changed later under Set
 - Leave out what you can’t eat. Dairy, eggs, gluten, tree nuts, peanuts, soy, sesame, fish or shellfish. A food with any of them drops off every list, every search result and every Now pick.
 - Say how much price matters. Keep it cheap, or best regardless. Any single list can be narrowed again from its own filter bar: any price, cheap only, or up to moderate.
 - Decide about signing in. You don’t have to. Without an account your settings stay in this browser. Sign in with Google when you want them, your favourites and your reminder times on another device too, or when 3 AI questions a day isn’t enough (signed in, it’s 10).
-Reminders are the one exception. They arrive only from the Android app, which is still in testing and not on Google Play. In a browser you can set the times, and they wait there. How reminders work .
+Reminders are the one exception. They arrive only from the Android app, which is on Google Play. In a browser you can set the times, and they wait there. How reminders work .
 
 ## Your first answer, worked through
 
@@ -293,13 +293,18 @@ A number that looks wrong, a guide page that doesn’t match the app, or a quest
 
 Source: https://eatthis-docs.aoneahsan.com/apps/
 
-Eat This runs in your browser on any phone or computer. Keep the guide a tab away.
+Eat This runs in your browser on any phone or computer, and as an Android app. Keep the guide a tab away.
 Eat This web app
 
 ## In your browser
 
 Pick a nutrient, a feeling or the time of day and get the plain food that does it, with the number for one serving.
-Open Eat This Guide
+Open Eat This Google Play
+
+## On your Android phone
+
+The same foods and numbers, with reminders at the times you choose. They come from your phone, so they work offline.
+Get it on Google Play Guide
 
 ## This guide
 
