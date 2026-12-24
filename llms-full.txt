@@ -59,7 +59,7 @@ Open I’m feeling…. The warning signs come before any food, and each food tha
 You know the food
 Search, in English or the market name: daal, methi, anday, makhana. Small typos still find it.
 
-The four ways in, in full .
+The four ways in, in full
 
 ## Using Mother & baby
 
@@ -99,35 +99,35 @@ Most questions about an answer come back to one of these. Each has a guide page 
 
 ### Serving first
 
-Lists go by one ordinary serving, never by 100 g, because nobody eats 100 g of chia seeds in a sitting. The serving weight comes from the same dataset as the nutrients, so the two match. How we rank .
+Lists go by one ordinary serving, never by 100 g, because nobody eats 100 g of chia seeds in a sitting. The serving weight comes from the same dataset as the nutrients, so the two match. How we rank
 
 ### The 5% floor
 
-A food counts as a source only when one serving gives at least 5% of a day’s need. For omega-3 that’s 0.1 g of plant ALA, or 0.05 g of fish EPA and DHA. It’s why a food with a good name can still be missing. How we rank .
+A food counts as a source only when one serving gives at least 5% of a day’s need. For omega-3 that’s 0.1 g of plant ALA, or 0.05 g of fish EPA and DHA. It’s why a food with a good name can still be missing. How we rank
 
 ### Three picks and the price bands
 
-Best, Best cheap and Worth paying more for, the last never repeating the other two. Price is a band (cheap, moderate or premium) for Pakistan, checked on 9 November 2026, because a rupee price from one market is wrong in the next. How we rank .
+Best, Best cheap and Worth paying more for, the last never repeating the other two. Price is a band (cheap, moderate or premium) for Pakistan, checked on 9 November 2026, because a rupee price from one market is wrong in the next. How we rank
 
 ### Daily values
 
-Shares of a day are measured against the FDA daily values: protein 50 g, vitamin B12 2.4 µg, vitamin C 90 mg, iron 18 mg, calcium 1,300 mg, magnesium 420 mg, fibre 28 g, zinc 11 mg, vitamin D 20 µg. They’re a general yardstick, not your own need. Where the numbers come from .
+Shares of a day are measured against the FDA daily values: protein 50 g, vitamin B12 2.4 µg, vitamin C 90 mg, iron 18 mg, calcium 1,300 mg, magnesium 420 mg, fibre 28 g, zinc 11 mg, vitamin D 20 µg. They’re a general yardstick, not your own need. Where the numbers come from
 
 ### Evidence grades
 
-On I’m feeling… pages every food is graded. Strong: a guideline, position stand or WHO statement backs it. Some: at least one trial or review, often of a supplement or extract, and the page says which. Traditional: common use, no good trial, listed last. Evidence and safety .
+On I’m feeling… pages every food is graded. Strong: a guideline, position stand or WHO statement backs it. Some: at least one trial or review, often of a supplement or extract, and the page says which. Traditional: common use, no good trial, listed last. Evidence and safety
 
 ### Three levels of warning sign
 
-Signs come from NHS condition pages. An emergency sign tells you to call your local emergency number and shows no food. A see-a-doctor-today sign shows no food either. A book-a-doctor sign puts that advice first, with the foods below it. Evidence and safety .
+Signs come from NHS condition pages. An emergency sign tells you to call your local emergency number and shows no food. A see-a-doctor-today sign shows no food either. A book-a-doctor sign puts that advice first, with the foods below it. Evidence and safety
 
 ### Not measured is not zero
 
-When a dataset never measured a value, the page prints “not measured”. IFCT 2017 has no vitamin B12 figures, so paneer and rohu show that instead of a misleading 0. Where the numbers come from .
+When a dataset never measured a value, the page prints “not measured”. IFCT 2017 has no vitamin B12 figures, so paneer and rohu show that instead of a misleading 0. Where the numbers come from
 
 ### Your Mother & baby stage stays put
 
-Choosing trying for a baby, a pregnancy week or breastfeeding only changes what you see. The choice is kept on that one device and never sent, so Eat This holds no health data about you. Mother & baby .
+Choosing trying for a baby, a pregnancy week or breastfeeding only changes what you see. The choice is kept on that one device and never sent, so Eat This holds no health data about you. Mother & baby
 
 ## Accounts, devices and plans in practice
 
@@ -2713,7 +2713,7 @@ Each page in the app checks warning signs before anything else. They come in thr
 
 Level | What to do |
 Emergency | Call your local emergency number now. No foods are shown. |
-Urgent | Contact your midwife or doctor today. No foods are shown. |
+Urgent | Call your midwife or doctor now. No foods are shown. |
 Doctor | Book a visit. The foods are shown below the advice. |
 
 Food grades are explained in Evidence and safety .
@@ -2724,15 +2724,15 @@ These are checked on every feeling and condition that covers pregnancy, alongsid
 
 - Emergency, call your local emergency number now. Severe tummy pain or heavy bleeding.
 
-- Urgent, contact your midwife or doctor today. Your baby is moving less, has stopped moving, or the pattern has changed.
+- Urgent, call your midwife or doctor now. Your baby is moving less, has stopped moving, or the pattern has changed.
 
-- Urgent, contact your midwife or doctor today. Sudden swelling of your face, hands or feet, a severe headache, or blurred vision or flashing lights.
+- Urgent, call your midwife or doctor now. Sudden swelling of your face, hands or feet, a severe headache, or blurred vision or flashing lights.
 
-- Urgent, contact your midwife or doctor today. Sudden shortness of breath, or breathlessness with chest pain.
+- Urgent, call your midwife or doctor now. Sudden shortness of breath, or breathlessness with chest pain.
 
-- Urgent, contact your midwife or doctor today. Bleeding from the vagina, or fluid leaking.
+- Urgent, call your midwife or doctor now. Bleeding from the vagina, or fluid leaking.
 
-- Urgent, contact your midwife or doctor today. A high temperature, or itchy skin.
+- Urgent, call your midwife or doctor now. A high temperature, or itchy skin.
 
 Sources: NHS, pregnancy symptoms you need to get help for · NHS, stomach pain in pregnancy · NHS, your baby's movements
 
@@ -2748,9 +2748,9 @@ For: Pregnancy (all trimesters).
 
 Warning signs
 
-- Urgent, contact your midwife or doctor today. You can't keep food or fluids down for 24 hours, or your pee is very dark or you haven't peed for 8 hours.
+- Urgent, call your midwife or doctor now. You can't keep food or fluids down for 24 hours, or your pee is very dark or you haven't peed for 8 hours.
 
-- Urgent, contact your midwife or doctor today. You're vomiting blood, have tummy pain or a high temperature, feel very weak or faint when you stand, or have lost weight.
+- Urgent, call your midwife or doctor now. You're vomiting blood, have tummy pain or a high temperature, feel very weak or faint when you stand, or have lost weight.
 
 - Plus the pregnancy signs above.
 
@@ -2780,7 +2780,7 @@ For: Pregnancy (all trimesters).
 
 Warning signs
 
-- Urgent, contact your midwife or doctor today. Heartburn that doesn't go away with antacids, severe pain just below your ribs, or feeling very unwell.
+- Urgent, call your midwife or doctor now. Heartburn that doesn't go away with antacids, severe pain just below your ribs, or feeling very unwell.
 
 - Doctor, book a visit. Trouble swallowing, a hoarse voice, a cough that keeps coming back, swollen glands on both sides of your neck, pain or swelling in your stomach, or weight loss.
 
@@ -2956,7 +2956,7 @@ Warning signs
 
 - Emergency, call your local emergency number now. Back pain with loss of feeling in one or both legs, your bottom or your genitals.
 
-- Urgent, contact your midwife or doctor today. Back pain in the second or third trimester (it can be early labour), with a fever, bleeding or pain when you pee, or pain in your side under your ribs.
+- Urgent, call your midwife or doctor now. Back pain in the second or third trimester (it can be early labour), or back pain with a fever, bleeding or pain when you pee, or pain in your side under your ribs.
 
 - Plus the pregnancy signs above.
 
@@ -2994,7 +2994,7 @@ For: Pregnancy (all trimesters).
 
 Warning signs
 
-- Urgent, contact your midwife or doctor today. Sudden swelling of your face, hands or feet, a severe headache, vision problems, severe pain just below your ribs, heartburn that antacids don't ease, feeling very unwell, or feeling sick and vomiting.
+- Urgent, call your midwife or doctor now. Sudden swelling of your face, hands or feet, a severe headache, vision problems, severe pain just below your ribs, heartburn that antacids don't ease, feeling very unwell, or feeling sick and vomiting.
 
 - Plus the pregnancy signs above.
 
@@ -3016,11 +3016,11 @@ Warning signs
 
 - Emergency, call your local emergency number now. Vomiting blood or vomit like coffee grounds, green vomit, a sudden severe tummy ache or headache, a stiff neck with pain in bright light, confusion, or severe trouble breathing.
 
-- Urgent, contact your midwife or doctor today. Blood in your poo or bleeding from your bottom, or you can't keep fluids down.
+- Urgent, call your midwife or doctor now. Blood in your poo or bleeding from your bottom, or you can't keep fluids down.
 
-- Urgent, contact your midwife or doctor today. Vomiting or diarrhoea for more than 48 hours (pregnancy only).
+- Urgent, call your midwife or doctor now. Vomiting or diarrhoea for more than 48 hours (pregnancy only).
 
-- Urgent, contact your midwife or doctor today. Diarrhoea for more than 7 days, or vomiting for more than 2 days (breastfeeding only).
+- Urgent, call your midwife or doctor now. Diarrhoea for more than 7 days, or vomiting for more than 2 days (breastfeeding only).
 
 - Plus the pregnancy signs above and the breastfeeding sign above.
 
@@ -3046,7 +3046,7 @@ For: Pregnancy (all trimesters).
 
 Warning signs
 
-- Urgent, contact your midwife or doctor today. A severe headache, blurred vision or flashing lights, pain just below your ribs, vomiting, or sudden swelling.
+- Urgent, call your midwife or doctor now. A severe headache, blurred vision or flashing lights, pain just below your ribs, vomiting, or sudden swelling.
 
 - Plus the pregnancy signs above.
 
@@ -3229,7 +3229,7 @@ the National Academies RDA and AI for ages 19–30.
 
 ## The calls we made
 
-- Feeling sick or being sick: its warning signs are shown as urgent, contact your midwife or doctor today. That's a step up from the NHS, which lists them as non-urgent.
+- Feeling sick or being sick: its warning signs are shown as urgent, call your midwife or doctor now. That's a step up from the NHS, which lists them as non-urgent.
 
 - A high temperature and itchy skin in pregnancy are shown as urgent.
 

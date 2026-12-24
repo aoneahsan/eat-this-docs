@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkeat_this_docs||=[]).push([[8175],{7704(s){s.exports={id:"achat"}}}]);
