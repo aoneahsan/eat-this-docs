@@ -2,16 +2,17 @@ import type {ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
-import {APPS_PAGE, CURRENT_SURFACE, PLATFORMS} from '@site/src/data/platforms';
+import {CURRENT_SURFACE, PLATFORMS} from '@site/src/data/platforms';
+import site from '@words/site.json';
 import styles from './apps.module.css';
 
 /** `/apps` — "Get {Product}": every released surface, from `src/data/platforms.ts`. */
 export default function Apps(): ReactNode {
   return (
-    <Layout title={APPS_PAGE.metaTitle} description={APPS_PAGE.description}>
+    <Layout title={site.apps.metaTitle} description={site.apps.description}>
       <main className="container margin-vert--xl">
-        <Heading as="h1">{APPS_PAGE.title}</Heading>
-        <p className={styles.lead}>{APPS_PAGE.lead}</p>
+        <Heading as="h1">{site.apps.title}</Heading>
+        <p className={styles.lead}>{site.apps.lead}</p>
         <div className={styles.grid}>
           {PLATFORMS.map((platform) => {
             const current = platform.id === CURRENT_SURFACE;
@@ -21,7 +22,7 @@ export default function Apps(): ReactNode {
                 <Heading as="h2" className={styles.title}>{platform.title}</Heading>
                 <p>{platform.text}</p>
                 {current
-                  ? <span className={styles.here}>You're reading it</span>
+                  ? <span className={styles.here}>{site.apps.here}</span>
                   : <Link className={platform.primary ? 'button button--primary' : 'button button--secondary'} href={platform.href}>{platform.cta}</Link>}
               </article>
             );

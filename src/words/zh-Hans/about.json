@@ -1,0 +1,90 @@
+{
+  "title": "关于 Eat This 的开发者",
+  "description": "Ahsan Mahmood 在 Zaions 制作了 Eat This 和这份指南：为什么做、2026年11月9日以来的历程，以及两者是怎么做成的。",
+  "crumb": "关于开发者",
+  "heading": "由 Ahsan Mahmood 制作",
+  "lead": "Ahsan Mahmood，网名 aoneahsan，制作了 Eat This 和你正在读的指南，因为关于食物的朴素事实早已公开，却被广告、短视频和保健品推销挡着，很难找到。",
+  "portfolio": "访问 Ahsan 的作品集",
+  "zaions": "Zaions，背后的团队",
+  "visionTitle": "最初的想法",
+  "vision": [
+    "好的饮食知识早就有了。Ahsan 一再看到的是，社交媒体和广告层层堆在上面，大家够不着它。所以想做一个安静的地方，让人直接拿到。",
+    "你选自己需要的：多一点蛋白质、B12、肚子胀时吃的、下午四点的零食。Eat This 说出最朴素、最天然、管用的食物，用一句话讲明原因，再给出关键的数字。",
+    "接下来想看多深都行，这份指南就是为此而写。每份清单都给出最佳来源、最佳平价的，还有值得多花钱的，并按你真实的吃法筛选；这些页面说明每一项是怎么得出的。它只推荐，从不诊断。"
+  ],
+  "journeyTitle": "Eat This 和指南一路走来",
+  "journeyLead": "每个日期都来自项目自己的历史：应用、这份指南和项目资料的提交记录，以及决策记录。",
+  "journey": [
+    {
+      "date": "2026-11-09",
+      "text": "Ahsan 提出要做 Eat This，当天就开工，定下最初的几项决定，并建立天然食物目录，每个数值都带来源。"
+    },
+    {
+      "date": "2026-11-10",
+      "text": "应用在 eatthis.aoneahsan.com 上线，这份指南同时发布：四个入口、排名、筛选条件、来源、证据和安全、提醒、方案和隐私，另外 11 款饮食应用也各有一页。"
+    },
+    {
+      "date": "2026-11-11",
+      "text": "“妈妈和宝宝”加入应用和指南：阶段和每日需求、食品安全、感觉和状况，以及每条信息怎样核对。"
+    },
+    {
+      "date": "2026-11-12",
+      "text": "新增关于账户、提问和说话、每日计划的指南页面，以及指南自己的更新订阅。"
+    },
+    {
+      "date": "2026-11-13",
+      "text": "白标和许可部分。"
+    },
+    {
+      "date": "2026-11-17",
+      "text": "Plus 和家庭版在网页上开放付款。"
+    },
+    {
+      "date": "2026-11-19",
+      "text": "删除账户改为在应用的一个页面上自助完成，账户指南也随之更新。"
+    },
+    {
+      "date": "2026-11-21",
+      "text": "开发者部分：访问密钥、API、助手、Webhook、日历订阅和两步登录。"
+    },
+    {
+      "date": "2026-12-18",
+      "text": "重写了这个首页，先讲新读者需要的，并把他们的问题直接回答出来。"
+    }
+  ],
+  "builtTitle": "它是怎么做成的",
+  "built": [
+    "指南是发布在 GitHub Pages 上的 Docusaurus 网站，在任何脚本运行之前，每个页面就已经是普通的 HTML。它讲解的应用用 React 和 TypeScript 编写，账户和同步的设置存放在 Supabase。",
+    "指南讲解的规则就是应用自己的规则：没有来源记录就没有数字，只收天然食物，先核对警示症状再列食物，每条推荐都带着同一句话：这是建议，不是诊断。应用改了其中一条，指南页面也跟着改。"
+  ],
+  "moreTitle": "Ahsan 和 Zaions 的更多作品",
+  "moreLead": "Zaions 是 Ahsan 带领的小团队，Eat This 是它的产品之一。",
+  "more": [
+    {
+      "label": "Zaions 的其他全部产品，每个一句话",
+      "href": "/ecosystem/"
+    },
+    {
+      "label": "Ahsan 在 aoneahsan.com 上的项目",
+      "href": "https://aoneahsan.com/projects"
+    },
+    {
+      "label": "Eat This 项目页面",
+      "href": "https://aoneahsan.com/projects/com.aoneahsan.eatthis"
+    },
+    {
+      "label": "Zaions",
+      "href": "https://zaions.com"
+    },
+    {
+      "label": "GitHub 上的 Ahsan",
+      "href": "https://github.com/aoneahsan"
+    },
+    {
+      "label": "LinkedIn 上的 Ahsan",
+      "href": "https://www.linkedin.com/in/aoneahsan"
+    }
+  ],
+  "touchTitle": "联系方式",
+  "touch": "有个数字看起来不对、某个指南页面和应用不一致，或者对账户有疑问：写信到 <mail>aoneahsan@gmail.com</mail>。常见的问题，<faq>常见问题页面</faq>里已经有答案；所有答案都在 <app>Eat This 网页应用</app>里。"
+}

@@ -1,0 +1,144 @@
+{
+  "title": "Eat This 指南",
+  "tagline": "Eat This 怎样挑选食物，每个数字从哪里来，以及怎么使用。",
+  "guideName": "Eat This 指南",
+  "shareAlt": "Eat This，告诉你为什么：三张蛋白质食物卡片，最佳、最佳平价和值得多花钱，每张都标出一份含多少克。",
+  "nav": {
+    "guide": "指南",
+    "get": "获取 Eat This",
+    "all": "全部应用",
+    "language": "语言"
+  },
+  "sidebar": {
+    "mother": "妈妈和宝宝",
+    "developers": "开发者",
+    "whiteLabel": "白标和许可",
+    "compare": "其他应用对比",
+    "open": "打开 Eat This",
+    "plans": "方案和价格"
+  },
+  "footer": {
+    "start": "从这里开始",
+    "rank": "我们怎么排名",
+    "sources": "来源",
+    "developers": "开发者",
+    "whiteLabel": "白标",
+    "changed": "更新内容",
+    "app": "应用",
+    "webApp": "Eat This 网页应用",
+    "pricing": "价格",
+    "get": "获取 Eat This",
+    "more": "Zaions 的更多产品",
+    "about": "关于开发者",
+    "project": "Eat This 项目页面",
+    "privacy": "隐私",
+    "terms": "条款",
+    "whiteLabelPricing": "白标价格",
+    "copyright": "Eat This，由 Zaions 团队用心制作 · © {{year}} Eat This。这是建议，不是诊断。"
+  },
+  "feed": {
+    "title": "更新内容",
+    "description": "Eat This 指南的每个页面，最新改动在前，附上最近改动日期和一句话摘要，也可以用 RSS 订阅。",
+    "lead": "指南的每个页面，最新改动在前。也可以关注 <feed>RSS 订阅</feed>。",
+    "rss": "Eat This 怎么运作：入口、排名、来源、妈妈和宝宝、账户和方案。"
+  },
+  "apps": {
+    "title": "获取 Eat This",
+    "metaTitle": "获取 Eat This：网页、Android 应用和指南",
+    "description": "Eat This 发布的每个地方：任何浏览器都能用的网页应用、Google Play 上的 Android 应用，以及讲解每个答案怎么得出的这份指南。",
+    "lead": "Eat This 可以在任何手机或电脑的浏览器里使用，也有 Android 应用。指南随时可以开在旁边的标签页里。",
+    "here": "你正在读这个",
+    "places": {
+      "web": {
+        "name": "Eat This 网页应用",
+        "title": "在你的浏览器里",
+        "text": "选一种营养素、一种感觉或当下的时段，看看该吃哪种天然食物，以及一份的数字。",
+        "cta": "打开 Eat This"
+      },
+      "android": {
+        "name": "Google Play",
+        "title": "在你的 Android 手机上",
+        "text": "同样的食物和数字，再加上你自选时间的提醒。提醒由手机发出，没有网络也能用。",
+        "cta": "去 Google Play 获取"
+      },
+      "docs": {
+        "name": "指南",
+        "title": "这份指南",
+        "text": "Eat This 怎样给食物排名，数字从哪里来，以及什么问题该去问医生。",
+        "cta": "阅读指南"
+      }
+    }
+  },
+  "eco": {
+    "title": "Zaions 的更多产品",
+    "bandLead": "Zaions 是 Eat This 背后的小团队。这里是我们做的其他一些东西。",
+    "previous": "上一组产品",
+    "next": "下一组产品",
+    "of": "{{shown}} / {{total}}",
+    "play": "播放",
+    "pause": "暂停",
+    "all": "查看 Zaions 的全部产品",
+    "visit": "访问 {{name}}",
+    "details": "详情",
+    "detailsOf": "详情：{{name}}",
+    "metaTitle": "Zaions 的更多产品：另外 {{n}} 个",
+    "metaDescription": "Zaions 团队做的其他所有产品，从孕期记录到 Linux 清理：每个一句话、一个介绍页面，以及网站和指南的链接。",
+    "lead": "Zaions 是 Eat This 背后的小团队。这里是我们做的其他所有东西：各自能做什么、做到哪里为止、在哪里能找到。",
+    "showAs": "显示方式",
+    "views": {
+      "grid": "卡片",
+      "list": "列表",
+      "table": "表格"
+    },
+    "head": [
+      "产品",
+      "用处",
+      "类型",
+      "链接"
+    ],
+    "guideOf": "{{name}} 指南",
+    "back": "Zaions 的全部产品",
+    "nextOf": "下一个：{{name}}",
+    "kinds": {
+      "developer": "开发者",
+      "portfolio": "作品集",
+      "web-app": "网页应用",
+      "mobile-app": "Android 应用",
+      "package": "开发者软件包",
+      "desktop-app-cli": "桌面和命令行",
+      "browser-extension": "浏览器扩展",
+      "saas-package": "开发者服务",
+      "wordpress-plugin-saas": "WordPress 插件"
+    },
+    "desktop": "桌面版下载"
+  },
+  "rival": {
+    "status": {
+      "yes": "有",
+      "no": "没有",
+      "partial": "部分",
+      "not-stated": "我们核对的页面没有说明"
+    },
+    "notThere": "它们的页面没有写",
+    "free": "免费",
+    "aMonth": "每月 {{price}}",
+    "aYear": "每年 {{price}}",
+    "read": "查看日期 {{day}}",
+    "intro": "<b>{{name}}：</b>{{what}}<day>{{day}}</day>在 {{name}} 自己的页面上查看。价格会变，所以来源列在页面底部。",
+    "differTitle": "有什么不同",
+    "whatItDoes": "能做什么",
+    "costsTitle": "价格",
+    "ourPrice": "Eat This：所有食物、清单和对比都免费，不需要账户。Plus 和家庭版增加更多 AI 回答和每日计划；目前的价格在<pricing>价格页面</pricing>上。",
+    "besideTitle": "和 {{name}} 一起使用 Eat This",
+    "besideLead": "没有东西要导出或导入。Eat This 不记日记，也不需要账户，所以 {{name}} 可以照常使用。",
+    "steps": [
+      "打开 <app>Eat This</app>，说一次你怎么吃：饮食、不吃的食物和预算。见<filters>筛选条件</filters>。",
+      "从你需要的开始：“现在”看这个时段，“我需要…”找营养素，“我感觉…”适合像今天这样的日子。见<ways>四个入口</ways>。",
+      "看三行推荐：最佳、最佳平价和值得多花钱。见<ranking>我们怎么排名</ranking>。",
+      "点任何数字上的来源标签，打开背后的公开记录。见<sources>数字从哪里来</sources>。"
+    ],
+    "checkTitle": "自己核对",
+    "checkLead": "这里关于 {{name}} 的每条信息都来自这些页面，查看日期：{{day}}：",
+    "same": "同样的对比，包含每一行：<app>Eat This 与 {{name}}</app>。"
+  }
+}

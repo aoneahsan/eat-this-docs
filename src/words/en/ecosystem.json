@@ -1,0 +1,506 @@
+{
+  "achat": {
+    "line": "Messaging where a username does the job of a phone number.",
+    "title": "AchatAI: how people reach you",
+    "description": "AchatAI is a messaging app for the web and Android where your phone number isn't your address. Messaging where a username does the job of a phone number.",
+    "intro": "AchatAI is a messaging app for the web and Android where your phone number isn't your address.",
+    "sections": [
+      {
+        "heading": "Being found",
+        "body": "Give out a username, send an invite link, or show a QR code."
+      },
+      {
+        "heading": "Talking without an account",
+        "body": "Anonymous rooms allow it."
+      },
+      {
+        "heading": "When you're offline",
+        "body": "Messages wait for you."
+      },
+      {
+        "heading": "One app for all of it",
+        "body": "Personal chats, groups and communities."
+      }
+    ]
+  },
+  "aoneahsan-portfolio": {
+    "line": "The developer who built Eat This and wrote this guide, and how to work with him.",
+    "title": "Ahsan Mahmood: how he works with clients",
+    "description": "He wrote Eat This and this guide. He also builds software for clients anywhere in the world, from Lahore in Pakistan. He scopes the work on it, then quotes.",
+    "intro": "He wrote Eat This and this guide. He also builds software for clients anywhere in the world, from Lahore in Pakistan.",
+    "sections": [
+      {
+        "heading": "How a job starts",
+        "body": "With a call. He scopes the work on it, then quotes. Small, well-defined features start at $800."
+      },
+      {
+        "heading": "What the client gets",
+        "body": "The repository with its full history, and a README a second developer can start from."
+      },
+      {
+        "heading": "After the handover",
+        "body": "Thirty days of bug fixes are included at no charge."
+      }
+    ]
+  },
+  "callvault": {
+    "line": "An Android call recorder for your own calls. No recording goes to a cloud until you turn that on.",
+    "title": "CallVault: where your recordings live",
+    "description": "The first question about a call recorder is where the recording goes. Your own calls, through whichever audio source the phone makes available.",
+    "intro": "The first question about a call recorder is where the recording goes. With CallVault it stays on your phone, and a private cloud backup exists only if you switch it on.",
+    "sections": [
+      {
+        "heading": "What it can record",
+        "body": "Your own calls, through whichever audio source the phone makes available. Phones differ."
+      },
+      {
+        "heading": "Finding one later",
+        "body": "The library has search, playback, notes and export."
+      },
+      {
+        "heading": "Checking the download",
+        "body": "A checksum file comes with every release."
+      }
+    ]
+  },
+  "capacitor-auth-manager": {
+    "line": "Google sign-in for Capacitor apps, without adding Firebase.",
+    "title": "Capacitor Auth Manager: what version 4 does",
+    "description": "This is a package for developers who build with Capacitor. It handles one job, signing a person in. Google sign-in for Capacitor apps, without adding Firebase.",
+    "intro": "This is a package for developers who build with Capacitor. It handles one job, signing a person in.",
+    "sections": [
+      {
+        "heading": "Platforms",
+        "body": "The same call works on the web, Android and iOS."
+      },
+      {
+        "heading": "Providers",
+        "body": "Version 4.x has Google switched on, and no other."
+      },
+      {
+        "heading": "Dependencies",
+        "body": "You don't have to add Firebase."
+      }
+    ]
+  },
+  "clearhire": {
+    "line": "Build a resume, and let a past employer confirm when you worked there.",
+    "title": "ClearHire: what others see, and when",
+    "description": "A work history is personal, so start with who can see it. The career tools, more than 50 of them, from bullet writing to a salary calculator.",
+    "intro": "A work history is personal, so start with who can see it. On ClearHire that's nobody, until you publish a profile or a resume link.",
+    "sections": [
+      {
+        "heading": "What an employer can confirm",
+        "body": "Three things: the company, the job title and the dates. The reply is shown next to the job it's about."
+      },
+      {
+        "heading": "Making the resume",
+        "body": "The builder uses structured profiles and exports PDF and DOCX."
+      },
+      {
+        "heading": "What's free",
+        "body": "The career tools, more than 50 of them, from bullet writing to a salary calculator."
+      }
+    ]
+  },
+  "empora": {
+    "line": "A box of shop modules for WooCommerce. Switch on the ones you need and leave the rest off.",
+    "title": "Empora: what works without a licence",
+    "description": "Empora is a WordPress plugin for WooCommerce shops. A box of shop modules for WooCommerce. Switch on the ones you need and leave the rest off.",
+    "intro": "Empora is a WordPress plugin for WooCommerce shops. It holds many modules, and nothing runs until the shop's owner switches it on.",
+    "sections": [
+      {
+        "heading": "Free modules",
+        "body": "Wishlists, filters and product comparison are three of them. They don't stop working for want of a licence."
+      },
+      {
+        "heading": "With a licence",
+        "body": "You manage licences on a web dashboard, and connect your stores there if you want to."
+      }
+    ]
+  },
+  "habitforge": {
+    "line": "Tracks a habit without sending you back to zero for one missed day.",
+    "title": "HabitForge: how the rope works",
+    "description": "Many habit apps count a streak, and one bad day wipes it. HabitForge draws a rope instead. Tracks a habit without sending you back to zero for one missed day.",
+    "intro": "Many habit apps count a streak, and one bad day wipes it. HabitForge draws a rope instead.",
+    "sections": [
+      {
+        "heading": "A day you check in",
+        "body": "The rope gets thicker."
+      },
+      {
+        "heading": "A day you miss",
+        "body": "It frays at that spot, and the rest holds."
+      },
+      {
+        "heading": "Other people",
+        "body": "Friends and challenges are there if you like company. The leaderboard is optional, and you can leave it any time."
+      },
+      {
+        "heading": "Devices",
+        "body": "The web and Android share one account."
+      }
+    ]
+  },
+  "labflow": {
+    "line": "For diagnostic labs: every result is approved by a second person before anybody receives it.",
+    "title": "LabFlow: the rules a lab result passes",
+    "description": "A number from a lab is only as good as the checks behind it. LabFlow is software for diagnostic labs, and it builds those checks into the way a result moves.",
+    "intro": "A number from a lab is only as good as the checks behind it. LabFlow is software for diagnostic labs, and it builds those checks into the way a result moves.",
+    "sections": [
+      {
+        "heading": "Before release",
+        "body": "A second person has to approve. A critical result also needs a recorded escalation, or it can't go out."
+      },
+      {
+        "heading": "After release",
+        "body": "Nothing is overwritten. A correction becomes a new version and the earlier one stays."
+      },
+      {
+        "heading": "Sharing a report",
+        "body": "A share opens one frozen report. It expires, and it can be revoked."
+      },
+      {
+        "heading": "Also in there",
+        "body": "Patients, orders, billing, inventory and quality control."
+      }
+    ]
+  },
+  "lifewell": {
+    "line": "For remembering people: what they told you, what they like, and who their grandparents were.",
+    "title": "LifeWell: which parts you turn on",
+    "description": "LifeWell is a record of people and moments. It starts small, and the health, mind and life-stage parts stay out of the way until you ask for them.",
+    "intro": "LifeWell is a record of people and moments. It starts small, and the health, mind and life-stage parts stay out of the way until you ask for them.",
+    "sections": [
+      {
+        "heading": "How it's organised",
+        "body": "By person. Each one has a page, and a family tree joins the pages across generations."
+      },
+      {
+        "heading": "Where a photo goes",
+        "body": "With the person or the day it belongs to, next to the notes."
+      },
+      {
+        "heading": "Getting your things out",
+        "body": "You can export what you keep. It runs on the web and on Android."
+      }
+    ]
+  },
+  "linux-cleanup": {
+    "line": "Clears caches on Linux, and tells you afterwards exactly what it took.",
+    "title": "linux-cleanup: scan, then a dry run",
+    "description": "linux-cleanup has an order to it, and the first two steps can't remove anything. Clears caches on Linux, and tells you afterwards exactly what it took.",
+    "intro": "linux-cleanup has an order to it, and the first two steps can't remove anything.",
+    "sections": [
+      {
+        "heading": "1. Scan",
+        "body": "See the cache paths it could remove, and its limits."
+      },
+      {
+        "heading": "2. Dry run",
+        "body": "The same job without the removal."
+      },
+      {
+        "heading": "3. The real run",
+        "body": "The desktop app writes a receipt afterwards."
+      },
+      {
+        "heading": "Getting it",
+        "body": "An AppImage or a .deb for x86_64, or npx for the command line. Your file paths stay on your machine."
+      }
+    ]
+  },
+  "macleanup": {
+    "line": "Mac cleanup in 28 parts, each with a note saying what it removes and whether you can get it back.",
+    "title": "macleanup: Trash, or gone for good",
+    "description": "Some of macleanup's 28 sections move files to the Trash and some delete them for good. By default, a section that deletes asks before it does.",
+    "intro": "Some of macleanup's 28 sections move files to the Trash and some delete them for good. That's worth knowing first.",
+    "sections": [
+      {
+        "heading": "Finding out",
+        "body": "Each section tells you what it removes. Read it, then do a dry run, which deletes nothing."
+      },
+      {
+        "heading": "Being asked",
+        "body": "By default, a section that deletes asks before it does."
+      },
+      {
+        "heading": "Licence",
+        "body": "The command line is MIT-licensed and has no limits."
+      }
+    ]
+  },
+  "native-update": {
+    "line": "Lets a developer send a fix to an app that's already on people's phones.",
+    "title": "Native Update: who gets a release, and when",
+    "description": "Lets a developer send a fix to an app that's already on people's phones. You can start with a percentage of people, and roll back a release that turns out bad.",
+    "intro": "This one is for people who make apps. Native Update delivers a new version of an app's web code to phones that already have the app.",
+    "sections": [
+      {
+        "heading": "Controls on a release",
+        "body": "You can start with a percentage of people, and roll back a release that turns out bad."
+      },
+      {
+        "heading": "What it works with",
+        "body": "Capacitor, React Native, Flutter and Android. For Flutter it updates images and config; for React Native, the JavaScript bundle."
+      },
+      {
+        "heading": "Hosting and price",
+        "body": "Use the hosted service, or your own server that follows the documented HTTP contract. The Free plan has every feature."
+      }
+    ]
+  },
+  "netcage": {
+    "line": "Cuts one Android app off from the internet, all day or on a schedule.",
+    "title": "NetCage: what it can and can't see",
+    "description": "Cuts one Android app off from the internet, all day or on a schedule. Put several apps in a profile and give the profile its days and hours.",
+    "intro": "An app that controls your connection could see a lot. NetCage reads the address and the port of a connection. It never reads the contents.",
+    "sections": [
+      {
+        "heading": "What it does",
+        "body": "You pick an Android app and it can't connect. Everything else on the phone carries on."
+      },
+      {
+        "heading": "Setting a rule",
+        "body": "Choose Wi-Fi, mobile data or both. Put several apps in a profile and give the profile its days and hours."
+      },
+      {
+        "heading": "What it isn't",
+        "body": "It's not an ad blocker, and it doesn't inspect traffic."
+      }
+    ]
+  },
+  "pregnancypal": {
+    "line": "Blood pressure, kicks, visits and your questions for the doctor, in one place.",
+    "title": "PregnancyPal: what's in the record",
+    "description": "Blood pressure, kicks, visits and your questions for the doctor, in one place. The Plus and Family plans add a one-page visit report and a PDF record.",
+    "intro": "Our Mother & baby pages suggest foods. For the record itself, there's PregnancyPal, week by week.",
+    "sections": [
+      {
+        "heading": "What you log",
+        "body": "Blood pressure, symptoms, kicks and visits, with medication and feeds beside them."
+      },
+      {
+        "heading": "What your partner sees",
+        "body": "Only what you choose."
+      },
+      {
+        "heading": "For the appointment",
+        "body": "Keep your questions in it. The Plus and Family plans add a one-page visit report and a PDF record."
+      },
+      {
+        "heading": "What it isn't",
+        "body": "It isn't a doctor. It suggests, and yours advises."
+      }
+    ]
+  },
+  "rentparty": {
+    "line": "A property-trading game you can stop halfway and finish another day.",
+    "title": "Rent Party: pause it, finish it days later",
+    "description": "Most property games end when somebody has to leave. A Rent Party game can be paused, and the deeds are where you left them when play resumes.",
+    "intro": "Most property games end when somebody has to leave. A Rent Party game can be paused, and the deeds are where you left them when play resumes.",
+    "sections": [
+      {
+        "heading": "Who can play",
+        "body": "People in the room pass one phone around. Friends somewhere else join an online room with its code. On your own, you can play against CPU characters."
+      },
+      {
+        "heading": "What the app works out",
+        "body": "Auctions, rent, building and mortgages. There's no paper money to count and no banker to choose."
+      },
+      {
+        "heading": "Before you start",
+        "body": "A browser is enough. You don't need an account to start a game."
+      }
+    ]
+  },
+  "slackvault": {
+    "line": "Your team's Slack messages, copied every 15 minutes into storage the team controls, at no cost.",
+    "title": "SlackVault: what it copies, and how often",
+    "description": "SlackVault keeps a team's Slack history in the team's own Firebase project. It can copy only what the Slack plan still returns: messages, threads and reactions.",
+    "intro": "SlackVault keeps a team's Slack history in the team's own Firebase project. It can copy only what the Slack plan still returns: messages, threads and reactions.",
+    "sections": [
+      {
+        "heading": "How often",
+        "body": "Every 15 minutes while the browser is open. What it missed comes with the next run."
+      },
+      {
+        "heading": "Permissions",
+        "body": "Read-only, all of them."
+      },
+      {
+        "heading": "Getting it out",
+        "body": "JSON, CSV, HTML or Markdown, for one channel or everything. An official Slack export can be imported."
+      },
+      {
+        "heading": "Price",
+        "body": "$0. There's one plan."
+      }
+    ]
+  },
+  "smsapp": {
+    "line": "Write one text, pick who gets it, and your own phone works through the list. Pakistani mobile numbers only.",
+    "title": "SMS App: what happens before anything sends",
+    "description": "So it's careful about when it starts. Write one text, pick who gets it, and your own phone works through the list. Pakistani mobile numbers only.",
+    "intro": "SMS App sends from your own Android phone, to ordinary Pakistani mobile numbers. So it's careful about when it starts.",
+    "sections": [
+      {
+        "heading": "Building a job",
+        "body": "Type numbers, choose contacts or load a CSV file. The job then waits for you to release it."
+      },
+      {
+        "heading": "While it sends",
+        "body": "The phone leaves gaps between messages. Pause it, resume it or cancel it."
+      },
+      {
+        "heading": "Dashboard",
+        "body": "There's one on the web."
+      }
+    ]
+  },
+  "strata-storage": {
+    "line": "For developers: one way to save data, whether the app runs in a browser or on a phone.",
+    "title": "Strata Storage: which storage it covers",
+    "description": "An app keeps things in several places, and each has its own rules. For developers: one way to save data, whether the app runs in a browser or on a phone.",
+    "intro": "An app keeps things in several places, and each has its own rules. For the developer, Strata Storage puts one API over all of them.",
+    "sections": [
+      {
+        "heading": "On the web",
+        "body": "localStorage, IndexedDB and cookies."
+      },
+      {
+        "heading": "On a phone",
+        "body": "Native storage on iOS and Android. Values that need protection go to the iOS Keychain or Android's encrypted preferences."
+      },
+      {
+        "heading": "What it adds to your app",
+        "body": "No dependencies."
+      }
+    ]
+  },
+  "tilawah": {
+    "line": "Learn to recite from recorded lessons, or book a teacher who listens to you live.",
+    "title": "Tilawah: recorded lessons or a live teacher",
+    "description": "Tilawah teaches Quran recitation in two ways, and you can use either. Learn to recite from recorded lessons, or book a teacher who listens to you live.",
+    "intro": "Tilawah teaches Quran recitation in two ways, and you can use either.",
+    "sections": [
+      {
+        "heading": "Recorded",
+        "body": "Tajweed and Tafseer courses, at your own speed. It remembers how far you got."
+      },
+      {
+        "heading": "Live",
+        "body": "One teacher, one learner. The times you see are in your own timezone."
+      },
+      {
+        "heading": "Children",
+        "body": "A parent manages a younger learner's profile."
+      }
+    ]
+  },
+  "trizlink": {
+    "line": "Short links whose destination you can change after they're printed.",
+    "title": "Trizlink: what you can change later",
+    "description": "A short link gets printed, posted and forwarded, and then you need it to go somewhere else. Short links whose destination you can change after they're printed.",
+    "intro": "A short link gets printed, posted and forwarded, and then you need it to go somewhere else. On Trizlink the destination is editable and the address isn't affected.",
+    "sections": [
+      {
+        "heading": "What you choose",
+        "body": "The ending of the link, and the page it opens."
+      },
+      {
+        "heading": "What comes with it",
+        "body": "A QR code, and a click count that Trizlink calls best-effort."
+      },
+      {
+        "heading": "What isn't on yet",
+        "body": "You can draft social posts, but publishing them isn't switched on."
+      },
+      {
+        "heading": "Cost",
+        "body": "Free, on the web and Android."
+      }
+    ]
+  },
+  "video-controls-plus": {
+    "line": "Adds the speed, loop, sound and note controls that web players leave out.",
+    "title": "Video Controls Plus: what you can change",
+    "description": "Adds the speed, loop, sound and note controls that web players leave out. From 0.1× to 16×, one frame at a time, or the same passage again and again.",
+    "intro": "A web player usually gives you play, pause and a volume bar. This extension adds the controls that are missing, and more than 40 of them have a keyboard shortcut.",
+    "sections": [
+      {
+        "heading": "Speed and position",
+        "body": "From 0.1× to 16×, one frame at a time, or the same passage again and again."
+      },
+      {
+        "heading": "Sound and picture",
+        "body": "Quiet audio goes up to 400 per cent. There are filters and colour correction for the picture."
+      },
+      {
+        "heading": "Notes",
+        "body": "Each note remembers the moment you wrote it at. You can take screenshots too."
+      },
+      {
+        "heading": "Where it runs",
+        "body": "It's made for Chrome, Firefox and Edge."
+      }
+    ]
+  },
+  "waylock": {
+    "line": "Puts a day's stops in order on Android. It's in internal testing, so for now you can read the guides.",
+    "title": "Waylock: what's ready and what's planned",
+    "description": "Waylock isn't something you can install today. Puts a day's stops in order on Android. It's in internal testing, so for now you can read the guides.",
+    "intro": "Waylock isn't something you can install today. It's an Android route planner in internal testing, and its guides are already open.",
+    "sections": [
+      {
+        "heading": "What it does",
+        "body": "Give it the day's stops. It works out an order and hands the route to Google Maps."
+      },
+      {
+        "heading": "What's planned",
+        "body": "Keeping one stop fixed while the others move, and a choice after a wrong turn: go back to your route or take a new one."
+      }
+    ]
+  },
+  "windowsweep": {
+    "line": "Finds the caches filling a Windows disk, and shows you each path before anything goes.",
+    "title": "windowsweep: what it refuses to touch",
+    "description": "The worry with any cleaner is what it might take. Package, build, browser and app caches, and what Windows leaves in temp and update folders.",
+    "intro": "The worry with any cleaner is what it might take. windowsweep keeps a list of things it won't: documents, credentials and browser profiles.",
+    "sections": [
+      {
+        "heading": "What it does clear",
+        "body": "Package, build, browser and app caches, and what Windows leaves in temp and update folders."
+      },
+      {
+        "heading": "Large and old files",
+        "body": "It lists them and stops there. You pick, row by row."
+      },
+      {
+        "heading": "Trying it",
+        "body": "Start with the dry run, which removes nothing. Run it through npx, or install the Windows desktop app."
+      }
+    ]
+  },
+  "ztools": {
+    "line": "The site our calculator links go to, and several hundred other tools besides.",
+    "title": "ZTools: which tools send your file away",
+    "description": "Eat This has no calculators of its own; its calculator page links to ZTools. If you follow one of those links, this is what to know about the site.",
+    "intro": "Eat This has no calculators of its own; its calculator page links to ZTools. If you follow one of those links, this is what to know about the site.",
+    "sections": [
+      {
+        "heading": "Your file or text",
+        "body": "Some tools send it to a server and some work inside your browser. The tool's own page tells you which kind it is."
+      },
+      {
+        "heading": "What you'll find",
+        "body": "Over 500 tools: formatters, converters, encoders, generators."
+      },
+      {
+        "heading": "Other ways to get it",
+        "body": "Google Play and the Chrome Web Store."
+      }
+    ]
+  }
+}

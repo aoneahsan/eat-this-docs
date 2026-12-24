@@ -11,8 +11,7 @@
       "accent": "#861d77",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty"
-      },
-      "line": "A property-trading game you can stop halfway and finish another day."
+      }
     },
     {
       "id": "lifewell",
@@ -24,8 +23,7 @@
       "accent": "#14B8A6",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell"
-      },
-      "line": "For remembering people: what they told you, what they like, and who their grandparents were."
+      }
     },
     {
       "id": "native-update",
@@ -39,8 +37,7 @@
         "npm": "https://www.npmjs.com/package/native-update",
         "pubDev": "https://pub.dev/packages/native_update",
         "npmReactNative": "https://www.npmjs.com/package/native-update-react-native"
-      },
-      "line": "Lets a developer send a fix to an app that's already on people's phones."
+      }
     },
     {
       "id": "aoneahsan-portfolio",
@@ -54,8 +51,7 @@
       "accent": "#F19700",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.app"
-      },
-      "line": "The developer who built Eat This and wrote this guide, and how to work with him."
+      }
     },
     {
       "id": "labflow",
@@ -67,8 +63,7 @@
       "accent": "#6e2bf6",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.labflow"
-      },
-      "line": "For diagnostic labs: every result is approved by a second person before anybody receives it."
+      }
     },
     {
       "id": "video-controls-plus",
@@ -80,8 +75,7 @@
       "accent": "#1E40AF",
       "platforms": {
         "chromeWebStore": "https://chromewebstore.google.com/detail/ihafdbecgnhendhckoknblmcminoikdb"
-      },
-      "line": "Adds the speed, loop, sound and note controls that web players leave out."
+      }
     },
     {
       "id": "ztools",
@@ -94,8 +88,7 @@
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.zaions.ztools",
         "chromeWebStore": "https://chromewebstore.google.com/detail/ztools-text-utility-tools/olkionpeobbpgmlfigafppbkniomelle"
-      },
-      "line": "The site our calculator links go to, and several hundred other tools besides."
+      }
     },
     {
       "id": "windowsweep",
@@ -105,8 +98,7 @@
       "docsUrl": "https://windowsweep-docs.aoneahsan.com",
       "mainOrder": 8,
       "accent": "#38bdf8",
-      "platforms": {},
-      "line": "Finds the caches filling a Windows disk, and shows you each path before anything goes."
+      "platforms": {}
     },
     {
       "id": "achat",
@@ -118,8 +110,7 @@
       "accent": "#4f58e5",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.achat"
-      },
-      "line": "Messaging where a username does the job of a phone number."
+      }
     },
     {
       "id": "clearhire",
@@ -131,8 +122,7 @@
       "accent": "#0EA5E9",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire"
-      },
-      "line": "Build a resume, and let a past employer confirm when you worked there."
+      }
     },
     {
       "id": "netcage",
@@ -142,8 +132,7 @@
       "docsUrl": "https://netcage-docs.aoneahsan.com",
       "mainOrder": 11,
       "accent": "#204E4C",
-      "platforms": {},
-      "line": "Cuts one Android app off from the internet, all day or on a schedule."
+      "platforms": {}
     },
     {
       "id": "habitforge",
@@ -155,8 +144,7 @@
       "accent": "#ef4f35",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge"
-      },
-      "line": "Tracks a habit without sending you back to zero for one missed day."
+      }
     },
     {
       "id": "empora",
@@ -166,8 +154,7 @@
       "docsUrl": "https://empora-docs.aoneahsan.com",
       "mainOrder": 13,
       "accent": "#4f46e5",
-      "platforms": {},
-      "line": "A box of shop modules for WooCommerce. Switch on the ones you need and leave the rest off."
+      "platforms": {}
     },
     {
       "id": "trizlink",
@@ -179,8 +166,7 @@
       "accent": "#3B82F6",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.trizlink.app"
-      },
-      "line": "Short links whose destination you can change after they're printed."
+      }
     },
     {
       "id": "callvault",
@@ -190,8 +176,7 @@
       "docsUrl": "https://callvault-docs.aoneahsan.com",
       "mainOrder": 15,
       "accent": "#1F899C",
-      "platforms": {},
-      "line": "An Android call recorder for your own calls. No recording goes to a cloud until you turn that on."
+      "platforms": {}
     },
     {
       "id": "pregnancypal",
@@ -203,8 +188,7 @@
       "accent": "#EC4899",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.pregnancypal"
-      },
-      "line": "Blood pressure, kicks, visits and your questions for the doctor, in one place."
+      }
     },
     {
       "id": "tilawah",
@@ -214,8 +198,7 @@
       "docsUrl": null,
       "mainOrder": 17,
       "accent": "#0f766e",
-      "platforms": {},
-      "line": "Learn to recite from recorded lessons, or book a teacher who listens to you live."
+      "platforms": {}
     },
     {
       "id": "macleanup",
@@ -228,8 +211,7 @@
       "platforms": {
         "npm": "https://www.npmjs.com/package/macleanup",
         "github": "https://github.com/aoneahsan/macleanup"
-      },
-      "line": "Mac cleanup in 28 parts, each with a note saying what it removes and whether you can get it back."
+      }
     },
     {
       "id": "linux-cleanup",
@@ -245,8 +227,7 @@
         "npm": "https://www.npmjs.com/package/linux-cleanup",
         "docs": "https://linux-cleanup-docs.aoneahsan.com/",
         "github": "https://github.com/aoneahsan/linux-cleanup"
-      },
-      "line": "Clears caches on Linux, and tells you afterwards exactly what it took."
+      }
     },
     {
       "id": "waylock",
@@ -256,8 +237,7 @@
       "docsUrl": "https://waylock-docs.aoneahsan.com",
       "mainOrder": 20,
       "accent": "#FF8A4A",
-      "platforms": {},
-      "line": "Puts a day's stops in order on Android. It's in internal testing, so for now you can read the guides."
+      "platforms": {}
     },
     {
       "id": "capacitor-auth-manager",
@@ -268,8 +248,7 @@
       "accent": "#4F46E5",
       "platforms": {
         "npm": "https://www.npmjs.com/package/capacitor-auth-manager"
-      },
-      "line": "Google sign-in for Capacitor apps, without adding Firebase."
+      }
     },
     {
       "id": "slackvault",
@@ -279,8 +258,7 @@
       "docsUrl": "https://slackvault-docs.aoneahsan.com",
       "kind": "browser-extension",
       "accent": "#32582A",
-      "platforms": {},
-      "line": "Your team's Slack messages, copied every 15 minutes into storage the team controls, at no cost."
+      "platforms": {}
     },
     {
       "id": "smsapp",
@@ -291,8 +269,7 @@
       "accent": "#6e56cf",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.smsapp"
-      },
-      "line": "Write one text, pick who gets it, and your own phone works through the list. Pakistani mobile numbers only."
+      }
     },
     {
       "id": "strata-storage",
@@ -303,8 +280,7 @@
       "accent": "#8b5cf6",
       "platforms": {
         "npm": "https://www.npmjs.com/package/strata-storage"
-      },
-      "line": "For developers: one way to save data, whether the app runs in a browser or on a phone."
+      }
     }
   ]
 }

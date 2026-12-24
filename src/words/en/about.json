@@ -1,0 +1,90 @@
+{
+  "title": "About the developer of Eat This",
+  "description": "Ahsan Mahmood built Eat This and this guide at Zaions: why he made it, the dated history of the app and the guide since 9 November 2026, and how both are built.",
+  "crumb": "About the developer",
+  "heading": "Built by Ahsan Mahmood",
+  "lead": "Ahsan Mahmood, known online as aoneahsan, built Eat This and the guide you’re reading, because the plain facts about food were already public and still hard to reach past the ads, the reels and the supplement pitches.",
+  "portfolio": "Visit Ahsan’s portfolio",
+  "zaions": "Zaions, the team behind it",
+  "visionTitle": "The idea he started from",
+  "vision": [
+    "Good food knowledge already exists. What Ahsan kept running into was that people couldn’t get to it through the social media and the advertising piled on top. He wanted one quiet place to get it.",
+    "You pick what you need: more protein, B12, something for a bloated stomach, a snack at 4 pm. Eat This names the plainest, most natural foods that do the job, says why in one line, and gives the number that matters.",
+    "From there you go as deep as you like, and that’s where this guide comes in. Every list shows the best source, the best cheap one and the one worth paying more for, filtered to the way you actually eat, and these pages explain how each of those is worked out. It suggests and never diagnoses."
+  ],
+  "journeyTitle": "How Eat This and its guide got here",
+  "journeyLead": "Each date comes from the project’s own history: the commits of the app, this guide and the project kit, and its decision log.",
+  "journey": [
+    {
+      "date": "2026-11-09",
+      "text": "Ahsan asks for Eat This, and it starts the same day with its first decisions and a catalogue of whole foods, each value with its source."
+    },
+    {
+      "date": "2026-11-10",
+      "text": "The app goes live at eatthis.aoneahsan.com, and this guide is published beside it: the four ways in, ranking, filters, sources, evidence and safety, reminders, plans and privacy, and a page for each of 11 other food apps."
+    },
+    {
+      "date": "2026-11-11",
+      "text": "Mother & baby joins the app and the guide: stages and daily needs, food safety, feelings and conditions, and how each fact was checked."
+    },
+    {
+      "date": "2026-11-12",
+      "text": "Guide pages for your account, Ask and Speak and the daily plan, and the guide’s own feed of changed pages."
+    },
+    {
+      "date": "2026-11-13",
+      "text": "The white-label and licensing section."
+    },
+    {
+      "date": "2026-11-17",
+      "text": "Plus and Family open for payment on the web."
+    },
+    {
+      "date": "2026-11-19",
+      "text": "Deleting an account moves to one self-serve page in the app, and the account guide follows."
+    },
+    {
+      "date": "2026-11-21",
+      "text": "The developers section: access keys, the API, assistants, webhooks, the calendar feed and two-step sign-in."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "This home page is rewritten to start with what a new reader needs, with its questions answered in plain view."
+    }
+  ],
+  "builtTitle": "How it’s put together",
+  "built": [
+    "The guide is a Docusaurus site published on GitHub Pages, and every page is plain HTML before any script runs. The app it describes is React and TypeScript, with Supabase holding accounts and synced settings.",
+    "The rules the guide explains are the app’s own: no number without its source record, whole foods only, warning signs before any food, and the same line on every suggestion, a suggestion, not a diagnosis. When the app changes one of them, the guide page changes with it."
+  ],
+  "moreTitle": "More from Ahsan and Zaions",
+  "moreLead": "Zaions is the small team Ahsan runs, and Eat This is one of its products.",
+  "more": [
+    {
+      "label": "Every other Zaions product, one line each",
+      "href": "/ecosystem/"
+    },
+    {
+      "label": "Ahsan’s projects on aoneahsan.com",
+      "href": "https://aoneahsan.com/projects"
+    },
+    {
+      "label": "The Eat This project page",
+      "href": "https://aoneahsan.com/projects/com.aoneahsan.eatthis"
+    },
+    {
+      "label": "Zaions",
+      "href": "https://zaions.com"
+    },
+    {
+      "label": "Ahsan on GitHub",
+      "href": "https://github.com/aoneahsan"
+    },
+    {
+      "label": "Ahsan on LinkedIn",
+      "href": "https://www.linkedin.com/in/aoneahsan"
+    }
+  ],
+  "touchTitle": "Getting in touch",
+  "touch": "A number that looks wrong, a guide page that doesn’t match the app, or a question about your account: write to <mail>aoneahsan@gmail.com</mail>. The <faq>questions page</faq> answers the common ones first, and the <app>Eat This web app</app> is where every answer lives."
+}

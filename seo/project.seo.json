@@ -20,7 +20,7 @@
   "category": "HealthApplication",
   "platforms": [
     "Web browser",
-    "Android (testing, not on a public store yet)"
+    "Android"
   ],
   "pages": {
     "pricing": "/pricing",
@@ -58,7 +58,7 @@
     }
   ],
   "releaseDate": "2026-11-10",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "themeColor": "#a65c0f",
   "author": {
     "name": "Ahsan Mahmood",
@@ -175,7 +175,16 @@
     "/developers/confirm"
   ],
   "locales": [
-    "en"
+    "en",
+    "zh-Hans",
+    "hi",
+    "es",
+    "ar",
+    "fr",
+    "pt-BR",
+    "ru",
+    "ja",
+    "ur"
   ],
   "socials": [],
   "sites": {

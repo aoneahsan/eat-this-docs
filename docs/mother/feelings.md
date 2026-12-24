@@ -10,7 +10,7 @@ Each page in the app checks warning signs before anything else. They come in thr
 | Level | What to do |
 |---|---|
 | **Emergency** | Call your local emergency number now. No foods are shown. |
-| **Urgent** | Contact your midwife or doctor today. No foods are shown. |
+| **Urgent** | Call your midwife or doctor now. No foods are shown. |
 | **Doctor** | Book a visit. The foods are shown below the advice. |
 
 Food grades are explained in [Evidence and safety](../evidence-and-safety.md).
@@ -20,11 +20,11 @@ Food grades are explained in [Evidence and safety](../evidence-and-safety.md).
 These are checked on every feeling and condition that covers pregnancy, alongside its own signs.
 
 - **Emergency, call your local emergency number now.** Severe tummy pain or heavy bleeding.
-- **Urgent, contact your midwife or doctor today.** Your baby is moving less, has stopped moving, or the pattern has changed.
-- **Urgent, contact your midwife or doctor today.** Sudden swelling of your face, hands or feet, a severe headache, or blurred vision or flashing lights.
-- **Urgent, contact your midwife or doctor today.** Sudden shortness of breath, or breathlessness with chest pain.
-- **Urgent, contact your midwife or doctor today.** Bleeding from the vagina, or fluid leaking.
-- **Urgent, contact your midwife or doctor today.** A high temperature, or itchy skin.
+- **Urgent, call your midwife or doctor now.** Your baby is moving less, has stopped moving, or the pattern has changed.
+- **Urgent, call your midwife or doctor now.** Sudden swelling of your face, hands or feet, a severe headache, or blurred vision or flashing lights.
+- **Urgent, call your midwife or doctor now.** Sudden shortness of breath, or breathlessness with chest pain.
+- **Urgent, call your midwife or doctor now.** Bleeding from the vagina, or fluid leaking.
+- **Urgent, call your midwife or doctor now.** A high temperature, or itchy skin.
 
 Sources: <a href="https://www.nhs.uk/pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for/" target="_blank" rel="noopener noreferrer nofollow">NHS, pregnancy symptoms you need to get help for</a> · <a href="https://www.nhs.uk/pregnancy/common-symptoms/stomach-pain/" target="_blank" rel="noopener noreferrer nofollow">NHS, stomach pain in pregnancy</a> · <a href="https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/" target="_blank" rel="noopener noreferrer nofollow">NHS, your baby's movements</a>
 
@@ -40,8 +40,8 @@ Source: <a href="https://www.nhs.uk/nhs-services/mental-health-services/where-to
 
 **Warning signs**
 
-- **Urgent, contact your midwife or doctor today.** You can't keep food or fluids down for 24 hours, or your pee is very dark or you haven't peed for 8 hours.
-- **Urgent, contact your midwife or doctor today.** You're vomiting blood, have tummy pain or a high temperature, feel very weak or faint when you stand, or have lost weight.
+- **Urgent, call your midwife or doctor now.** You can't keep food or fluids down for 24 hours, or your pee is very dark or you haven't peed for 8 hours.
+- **Urgent, call your midwife or doctor now.** You're vomiting blood, have tummy pain or a high temperature, feel very weak or faint when you stand, or have lost weight.
 - Plus the pregnancy signs above.
 
 **Tips**
@@ -65,7 +65,7 @@ Source: <a href="https://www.nhs.uk/pregnancy/common-symptoms/vomiting-and-morni
 
 **Warning signs**
 
-- **Urgent, contact your midwife or doctor today.** Heartburn that doesn't go away with antacids, severe pain just below your ribs, or feeling very unwell.
+- **Urgent, call your midwife or doctor now.** Heartburn that doesn't go away with antacids, severe pain just below your ribs, or feeling very unwell.
 - **Doctor, book a visit.** Trouble swallowing, a hoarse voice, a cough that keeps coming back, swollen glands on both sides of your neck, pain or swelling in your stomach, or weight loss.
 - Plus the pregnancy signs above.
 
@@ -205,7 +205,7 @@ Sources: <a href="https://www.cochrane.org/CD010655/PREG_interventions-leg-cramp
 **Warning signs**
 
 - **Emergency, call your local emergency number now.** Back pain with loss of feeling in one or both legs, your bottom or your genitals.
-- **Urgent, contact your midwife or doctor today.** Back pain in the second or third trimester (it can be early labour), with a fever, bleeding or pain when you pee, or pain in your side under your ribs.
+- **Urgent, call your midwife or doctor now.** Back pain in the second or third trimester (it can be early labour), or back pain with a fever, bleeding or pain when you pee, or pain in your side under your ribs.
 - Plus the pregnancy signs above.
 
 **Tips**
@@ -240,7 +240,7 @@ Source: <a href="https://www.nhs.uk/pregnancy/common-symptoms/pelvic-pain/" targ
 
 **Warning signs**
 
-- **Urgent, contact your midwife or doctor today.** Sudden swelling of your face, hands or feet, a severe headache, vision problems, severe pain just below your ribs, heartburn that antacids don't ease, feeling very unwell, or feeling sick and vomiting.
+- **Urgent, call your midwife or doctor now.** Sudden swelling of your face, hands or feet, a severe headache, vision problems, severe pain just below your ribs, heartburn that antacids don't ease, feeling very unwell, or feeling sick and vomiting.
 - Plus the pregnancy signs above.
 
 **Tips**
@@ -259,9 +259,9 @@ Source: <a href="https://www.nhs.uk/pregnancy/common-symptoms/swollen-ankles-fee
 **Warning signs**
 
 - **Emergency, call your local emergency number now.** Vomiting blood or vomit like coffee grounds, green vomit, a sudden severe tummy ache or headache, a stiff neck with pain in bright light, confusion, or severe trouble breathing.
-- **Urgent, contact your midwife or doctor today.** Blood in your poo or bleeding from your bottom, or you can't keep fluids down.
-- **Urgent, contact your midwife or doctor today.** Vomiting or diarrhoea for more than 48 hours (pregnancy only).
-- **Urgent, contact your midwife or doctor today.** Diarrhoea for more than 7 days, or vomiting for more than 2 days (breastfeeding only).
+- **Urgent, call your midwife or doctor now.** Blood in your poo or bleeding from your bottom, or you can't keep fluids down.
+- **Urgent, call your midwife or doctor now.** Vomiting or diarrhoea for more than 48 hours (pregnancy only).
+- **Urgent, call your midwife or doctor now.** Diarrhoea for more than 7 days, or vomiting for more than 2 days (breastfeeding only).
 - Plus the pregnancy signs above and the breastfeeding sign above.
 
 **Tips**
@@ -282,7 +282,7 @@ Sources: <a href="https://www.nhs.uk/conditions/diarrhoea-and-vomiting/" target=
 
 **Warning signs**
 
-- **Urgent, contact your midwife or doctor today.** A severe headache, blurred vision or flashing lights, pain just below your ribs, vomiting, or sudden swelling.
+- **Urgent, call your midwife or doctor now.** A severe headache, blurred vision or flashing lights, pain just below your ribs, vomiting, or sudden swelling.
 - Plus the pregnancy signs above.
 
 **Tips**

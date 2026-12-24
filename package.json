@@ -5,7 +5,7 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start --port 5928",
-    "build": "yarn sync:hub && NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node seo/finish.mjs build docs && yarn seo:contract",
+    "build": "yarn sync:hub && yarn words && NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node seo/finish.mjs build docs && yarn seo:contract",
     "seo:contract": "node plugins/seo-contract.mts",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
@@ -14,7 +14,8 @@
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc",
-    "sync:hub": "node -e \"require('fs').copyFileSync('../eat-this/docs/comparison-hub/competitors.json','src/data/competitors.json')\""
+    "sync:hub": "node -e \"const fs=require('fs'),app='../eat-this/';const hub=fs.readFileSync(app+'docs/comparison-hub/competitors.json','utf8');fs.writeFileSync('src/data/competitors.json',hub);const used=new Set();JSON.parse(hub,(k,v)=>(typeof v==='string'&&used.add(v),v));for(const l of fs.readdirSync('src/words').filter((d)=>d!=='en'&&fs.existsSync('src/words/'+d+'/site.json'))){const said=JSON.parse(fs.readFileSync(app+'src/locales/'+l+'/data.json','utf8'));fs.writeFileSync('src/words/'+l+'/hub.json',JSON.stringify(Object.fromEntries(Object.entries(said).filter(([en])=>used.has(en))),null,2)+'\\n')}\"",
+    "words": "node plugins/words-contract.mts"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",

@@ -1,0 +1,419 @@
+{
+  "metaTitle": "Como o Eat This chega a cada resposta sobre comida",
+  "metaDescription": "Como o Eat This classifica os alimentos por porção, de onde vem cada número, quanta certeza há em cada sugestão e como definir dieta, lembretes e plano.",
+  "title": "Eat This, e aqui está o porquê.",
+  "subtitle": "O guia por trás de cada resposta: como um alimento entra em uma lista, de onde vem o número e quando o aplicativo manda você procurar um médico.",
+  "intro1": "O Eat This diz um alimento simples e natural para um nutriente, uma sensação ou a hora do dia, com a quantidade que uma porção dá, uma opção barata e uma pela qual vale pagar mais. Este guia mostra a conta por trás disso. Explica por que as listas são ordenadas por porção e não por 100 g, por que um alimento precisa dar pelo menos 5% da necessidade de um dia para contar, e por que uma lista vegana de vitamina B12 diz que não há boa fonte vegetal em vez de oferecer uma fraca. Mostra de quais registros vêm os números, para você conferir qualquer um deles, e como as páginas “Estou me sentindo…” avaliam a evidência e procuram sinais de alerta antes de listar qualquer alimento.",
+  "intro2": "Ele é para quem usa o aplicativo, para mães e pais que leem as páginas de Mãe e bebê semana a semana, e para desenvolvedores que querem seus próprios favoritos e horários de lembrete em um script ou assistente. Se você só quer uma resposta, <app>vá para o Eat This na web</app>; se quer saber se pode confiar nela, comece abaixo.",
+  "startButton": "Comece aqui",
+  "openApp": "Abrir o aplicativo",
+  "facts": [
+    "<b>128 alimentos naturais</b>, cada valor com link para o USDA FoodData Central ou o IFCT 2017.",
+    "<b>10 nutrientes</b>, cada um abrindo com o melhor alimento, o melhor barato e o que vale pagar mais.",
+    "<b>10 sensações</b>, cada uma conferindo os sinais de alerta antes de listar qualquer alimento."
+  ],
+  "startTitle": "Comece aqui",
+  "start": [
+    {
+      "to": "/guide/start/",
+      "title": "Leia Comece aqui",
+      "line": "o que o Eat This faz, em um minuto, e as três coisas a definir primeiro."
+    },
+    {
+      "to": "/guide/filters/",
+      "title": "Defina sua dieta e seus filtros",
+      "line": "dieta, orçamento, alérgenos e preparo, que todas as listas passam a seguir."
+    },
+    {
+      "to": "/guide/ways-in/",
+      "title": "Escolha uma entrada",
+      "line": "Agora, Preciso de…, Estou me sentindo… ou Buscar, e o que cada uma mostra."
+    },
+    {
+      "to": "/guide/ranking/",
+      "title": "Veja como uma lista é ordenada",
+      "line": "por porção, com o piso de 5% e as três linhas do topo."
+    }
+  ],
+  "setupTitle": "Configure na primeira vez",
+  "setupLead": "Cinco escolhas, a maioria com um toque, e todas podem ser mudadas depois em Configurações. As três do meio estão na tela de boas-vindas, na primeira vez que você abre o aplicativo. Veja o que cada uma muda.",
+  "setup": [
+    {
+      "title": "Abra o aplicativo",
+      "body": "Vá para eatthis.aoneahsan.com em qualquer navegador. No celular, use a opção Adicionar à tela inicial ou Instalar do navegador para abrir como um aplicativo. Não há nada para baixar nem conta para criar."
+    },
+    {
+      "title": "Escolha sua dieta",
+      "body": "De tudo, vegetariana (plantas e laticínios), vegetariana com ovo (mais ovos), vegana (só plantas) ou vegetariana com peixe (sem carne). Ela muda mais do que qualquer outra escolha, então marque a que você segue na maioria dos dias, não a que você pretende seguir."
+    },
+    {
+      "title": "Deixe de fora o que você não pode comer",
+      "body": "Laticínios, ovos, glúten, castanhas e nozes, amendoim, soja, gergelim, peixe ou frutos do mar. Um alimento com qualquer um deles sai de todas as listas, de todos os resultados de busca e de todas as opções do Agora."
+    },
+    {
+      "title": "Diga quanto o preço importa",
+      "body": "Manter barato, ou o melhor a qualquer preço. Qualquer lista pode ser restringida de novo pela própria barra de filtros: qualquer preço, só barato ou até o médio."
+    },
+    {
+      "title": "Decida se quer entrar",
+      "body": "Não é obrigatório. Sem conta, suas configurações ficam neste navegador. Entre com o Google quando quiser essas configurações, seus favoritos e seus horários de lembrete em outro aparelho também, ou quando 3 perguntas à IA por dia não bastarem (com login, são 10)."
+    }
+  ],
+  "setupNote": "Os lembretes são a única exceção. Eles só chegam pelo aplicativo para Android, que está no Google Play. No navegador você pode definir os horários, e eles ficam lá esperando. <reminders>Como funcionam os lembretes</reminders>.",
+  "firstTitle": "Sua primeira resposta, passo a passo",
+  "firstLead": "Digamos que você coma vegetariano, alguém tenha dito para você comer mais proteína, e você queira saber o que isso significa na feira. É isto que o Eat This mostra, com os números reais.",
+  "first": [
+    {
+      "title": "Abra Preciso de… e escolha Proteína",
+      "body": "Com a dieta em vegetariana, a página abre com três opções e depois os 10 primeiros. Nessa dieta, 44 alimentos passam do piso de 5% para proteína."
+    },
+    {
+      "title": "Leia as três linhas",
+      "body": "O melhor: soja cozida, 31 g de proteína em uma xícara. O melhor barato: lentilha vermelha cozida (masoor daal), 17,9 g por xícara. Vale pagar mais: edamame, 18,5 g por xícara. A linha abaixo do edamame diz que o dinheiro a mais compra 0,6 g a mais que a lentilha, e dizer isso com clareza é a razão de existir dessa linha."
+    },
+    {
+      "title": "Abra o alimento",
+      "body": "Toque em lentilha vermelha. A página começa pelo que uma xícara mais dá em relação à necessidade de um dia, que na lentilha é a fibra: 15,6 g, 56% de um dia. Depois vem a tabela completa da mesma xícara, com 17,9 g de proteína (cerca de 36% dos 50 g de um dia) e 6,6 mg de ferro, e a etiqueta de fonte, USDA FDC 172421, abre o próprio registro."
+    },
+    {
+      "title": "Compare com o que você já come",
+      "body": "Coloque o grão-de-bico ao lado em Comparar: 14,5 g por xícara, cozido. Mude para por 100 g se quiser a densidade em vez do que cabe em um prato."
+    },
+    {
+      "title": "Transforme em quantidade",
+      "body": "30 g de proteína só de lentilha são cerca de 1,7 xícara, cozida; o controle de porções na página inicial do aplicativo faz essa conta para ovos, lentilha, paneer e iogurte. Quanta proteína você precisa é outra conta, e a calculadora de proteína do ZTools a faz."
+    }
+  ],
+  "firstNote": "Nada disso é uma meta para você em particular. É uma sugestão, não um diagnóstico: fale com seu médico, principalmente se você estiver grávida, tomar remédios ou tratar alguma doença. Para calcular quanto você precisa, use a <calc>calculadora de proteína do ZTools</calc>.",
+  "waysTitle": "Qual entrada abrir",
+  "waysLead": "As quatro entradas levam às mesmas páginas de alimentos. Qual abrir depende do que você já sabe ao chegar.",
+  "ways": [
+    {
+      "term": "Você sabe a hora, não o alimento",
+      "meaning": "Abra Agora. Ele lê o seu relógio, escolhe a parte do dia em que você está (são sete, do começo da manhã ao fim da noite) e mostra de três a cinco alimentos para o nutriente que essa parte destaca: proteína no café da manhã, vitamina C no meio da manhã, ferro no almoço."
+    },
+    {
+      "term": "Você sabe o nutriente",
+      "meaning": "Abra Preciso de… e escolha um dos dez. O ômega-3 tem duas abas, ALA vegetal e EPA mais DHA de peixe, porque não são a mesma coisa."
+    },
+    {
+      "term": "Você sabe como se sente",
+      "meaning": "Abra Estou me sentindo…. Os sinais de alerta vêm antes de qualquer alimento, e cada alimento que aparece depois traz a força da evidência e um link para o estudo."
+    },
+    {
+      "term": "Você sabe o alimento",
+      "meaning": "Buscar, em inglês ou pelo nome da feira: daal, methi, anday, makhana. Pequenos erros de digitação ainda encontram."
+    }
+  ],
+  "waysMore": "As quatro entradas, em detalhe",
+  "motherTitle": "Como usar Mãe e bebê",
+  "mother": [
+    "Mãe e bebê tem três fases: tentando engravidar, gravidez (por trimestre e por cada uma das 42 semanas) e amamentação. Escolha uma fase, e as necessidades do dia, os alimentos e os limites acompanham. Escolha uma semana e você tem a página daquela semana.",
+    "Dentro dela há dezesseis sensações e condições, do enjoo e da azia às cãibras nas pernas, ao ferro baixo e às últimas semanas, a partir da 36. Cada uma começa pelos sinais de alerta, e um sinal que combina quer dizer com quem falar, não uma lista de alimentos.",
+    "Alguns alimentos mudam de situação na gravidez. O fígado está na lista do que evitar, o peixe gorduroso se limita a duas porções cozidas por semana, e leite, iogurte e paneer podem quando são pasteurizados, cada um com a página do NHS de onde vem. O ácido fólico e a vitamina D também aparecem, mas o Eat This nunca diz uma quantidade: isso é com seu médico, sua parteira ou seu farmacêutico."
+  ],
+  "motherLinks": [
+    "Mãe e bebê",
+    "O que evitar ou limitar",
+    "Sensações e condições"
+  ],
+  "guidesTitle": "Guias mais lidos",
+  "guides": [
+    {
+      "to": "/guide/sources/",
+      "title": "De onde vêm os números",
+      "line": "USDA FoodData Central, IFCT 2017 e os valores diários da FDA, com o que ainda falta."
+    },
+    {
+      "to": "/guide/evidence-and-safety/",
+      "title": "Evidência e segurança",
+      "line": "Como as páginas “Estou me sentindo…” avaliam a evidência e conferem primeiro os sinais de alerta."
+    },
+    {
+      "to": "/guide/mother/",
+      "title": "Mãe e bebê",
+      "line": "Alimentos para quem tenta engravidar, para cada semana e trimestre da gravidez e para a amamentação, conferindo primeiro os sinais de alerta."
+    },
+    {
+      "to": "/guide/reminders/",
+      "title": "Lembretes",
+      "line": "Um alimento e um motivo nos horários que você escolher, horário de silêncio e por que um lembrete pode chegar alguns minutos depois."
+    },
+    {
+      "to": "/guide/daily-plan/",
+      "title": "Plano do dia",
+      "line": "Cinco alimentos simples para hoje, um para cada refeição, com o total do dia."
+    },
+    {
+      "to": "/guide/ask/",
+      "title": "Perguntar e Falar",
+      "line": "Faça uma pergunta sobre comida com suas palavras, digitada ou falada. As respostas usam só alimentos do Eat This."
+    },
+    {
+      "to": "/guide/account/",
+      "title": "Sua conta",
+      "line": "Entre com o Google para ter favoritos, configurações e horários de lembrete em todos os aparelhos."
+    },
+    {
+      "to": "/guide/plans-and-privacy/",
+      "title": "Planos e privacidade",
+      "line": "O que é grátis, o que o Plus acrescenta e o que o Eat This guarda sobre você."
+    },
+    {
+      "to": "/guide/compare/",
+      "title": "Outros aplicativos comparados",
+      "line": "Quanto custam e o que fazem 11 aplicativos de comida e nutrição, lidos nas próprias páginas deles, e como usar o Eat This ao lado."
+    },
+    {
+      "to": "/guide/developers/",
+      "title": "Eat This para desenvolvedores",
+      "line": "Seus favoritos, horários de lembrete e preferências de comida em um script, no Claude ou ChatGPT, no seu servidor ou na sua agenda."
+    },
+    {
+      "to": "/guide/faq/",
+      "title": "Perguntas",
+      "line": "Respostas curtas para as perguntas mais comuns."
+    }
+  ],
+  "ideasTitle": "As ideias por trás de cada resposta",
+  "ideasLead": "Quase toda dúvida sobre uma resposta volta a uma destas ideias. Cada uma tem a sua página no guia.",
+  "ideas": [
+    {
+      "title": "Primeiro, a porção",
+      "body": "As listas seguem uma porção comum, nunca 100 g, porque ninguém come 100 g de sementes de chia de uma vez. O peso da porção vem da mesma base de dados que os nutrientes, então os dois combinam.",
+      "to": "/guide/ranking/",
+      "more": "Como classificamos"
+    },
+    {
+      "title": "O piso de 5%",
+      "body": "Um alimento só conta como fonte quando uma porção dá pelo menos 5% da necessidade de um dia. Para o ômega-3, isso é 0,1 g de ALA vegetal ou 0,05 g de EPA e DHA de peixe. É por isso que um alimento com boa fama ainda pode faltar.",
+      "to": "/guide/ranking/",
+      "more": "Como classificamos"
+    },
+    {
+      "title": "Três opções e as faixas de preço",
+      "body": "O melhor, O melhor barato e Vale pagar mais, e a última nunca repete as outras duas. O preço é uma faixa (barato, médio ou caro) para o Paquistão, conferida em 9 de novembro de 2026, porque um preço em rupias de uma feira está errado na seguinte.",
+      "to": "/guide/ranking/",
+      "more": "Como classificamos"
+    },
+    {
+      "title": "Valores diários",
+      "body": "As partes de um dia são medidas pelos valores diários da FDA: proteína 50 g, vitamina B12 2,4 µg, vitamina C 90 mg, ferro 18 mg, cálcio 1.300 mg, magnésio 420 mg, fibra 28 g, zinco 11 mg, vitamina D 20 µg. São uma régua geral, não a sua necessidade.",
+      "to": "/guide/sources/",
+      "more": "De onde vêm os números"
+    },
+    {
+      "title": "Força da evidência",
+      "body": "Nas páginas Estou me sentindo…, cada alimento é avaliado. Forte: há uma diretriz, um posicionamento ou uma declaração da OMS por trás. Alguma: pelo menos um estudo ou revisão, muitas vezes de um suplemento ou extrato, e a página diz qual. Tradicional: uso comum, sem bom estudo, listado por último.",
+      "to": "/guide/evidence-and-safety/",
+      "more": "Evidência e segurança"
+    },
+    {
+      "title": "Três níveis de sinal de alerta",
+      "body": "Os sinais vêm das páginas de condições do NHS. Um sinal de emergência manda ligar para o número de emergência da sua região e não mostra alimentos. Um sinal para procurar um médico hoje também não mostra alimentos. Um sinal para marcar uma consulta coloca esse conselho em primeiro lugar, com os alimentos abaixo.",
+      "to": "/guide/evidence-and-safety/",
+      "more": "Evidência e segurança"
+    },
+    {
+      "title": "Não medido não é zero",
+      "body": "Quando uma base de dados nunca mediu um valor, a página mostra “não medido”. O IFCT 2017 não tem números de vitamina B12, então o paneer e o rohu mostram isso em vez de um 0 enganoso.",
+      "to": "/guide/sources/",
+      "more": "De onde vêm os números"
+    },
+    {
+      "title": "Sua fase de Mãe e bebê não sai do aparelho",
+      "body": "Escolher tentando engravidar, uma semana de gravidez ou amamentação só muda o que você vê. A escolha fica naquele aparelho e nunca é enviada, então o Eat This não guarda nenhum dado de saúde sobre você.",
+      "to": "/guide/mother/",
+      "more": "Mãe e bebê"
+    }
+  ],
+  "accountTitle": "Contas, aparelhos e planos na prática",
+  "account": [
+    "Ler nunca exige conta. O que a conta muda é onde ficam as suas coisas. Sem ela, sua dieta, seus filtros, seus favoritos e seus horários de lembrete ficam no navegador ou celular em que você os definiu. Entre com o Google e eles ficam na sua conta, então um novo aparelho começa de onde o último parou. Na primeira vez que você entra, o que aquele aparelho já tinha sobe para a conta.",
+    "As perguntas do Perguntar são contadas por dia: 3 sem login, 10 com login, 50 no Plus e 60 para cada pessoa do Família. A contagem recomeça toda manhã. O plano do dia, cinco alimentos para hoje, um por refeição, é só do Plus e do Família, com uma prévia no Grátis.",
+    "O Família é para uma casa de 3 pessoas ou mais. Quem paga convida os outros por e-mail em Conta → Família; cada um entra com o Google usando esse endereço e mantém a própria dieta, os próprios lembretes e favoritos. Quem paga vê quem entrou, nunca as configurações de ninguém.",
+    "A cada 3 amigos que criam conta pelo seu link de convite e confirmam o e-mail, você ganha um mês de Plus, até 6 meses por ano. Os planos são pagos com cartão na página de pagamento da Polar, na web; o aplicativo para Android não os vende.",
+    "Para sair, abra Excluir sua conta no aplicativo, digite excluir e confirme. Seu perfil, seus favoritos, seus lembretes, seu uso, as recompensas de convites e seu lugar no Família são apagados na hora. Se você não consegue mais entrar na conta do Google, escreva para aoneahsan@gmail.com com o endereço que ela usava, e tudo é excluído em até 30 dias."
+  ],
+  "accountLinks": [
+    "Sua conta",
+    "Planos e privacidade",
+    "Excluir sua conta"
+  ],
+  "glossaryTitle": "Glossário",
+  "glossary": [
+    {
+      "term": "Agora",
+      "meaning": "Alimentos para a parte do dia em que você está, pelo relógio do seu aparelho."
+    },
+    {
+      "term": "Preciso de… · Estou me sentindo…",
+      "meaning": "A entrada pelo nutriente e a entrada pela sensação."
+    },
+    {
+      "term": "Porção",
+      "meaning": "A quantidade que se come de uma vez: 1 ovo grande, um punhado de 1 oz, 1 xícara cozida."
+    },
+    {
+      "term": "O melhor · O melhor barato · Vale pagar mais",
+      "meaning": "As três linhas que abrem toda lista de nutriente."
+    },
+    {
+      "term": "Faixa de preço",
+      "meaning": "Barato, médio ou caro, para o Paquistão, com a data em que foi conferida."
+    },
+    {
+      "term": "Piso de 5%",
+      "meaning": "A parte de um dia que uma porção precisa dar para o alimento contar."
+    },
+    {
+      "term": "Valor diário",
+      "meaning": "A quantidade da FDA para um dia, usada para calcular cada parte."
+    },
+    {
+      "term": "Força da evidência",
+      "meaning": "Forte, alguma ou tradicional, ao lado de cada alimento em uma página de sensação."
+    },
+    {
+      "term": "Sinal de alerta",
+      "meaning": "Um sintoma que pede um médico, conferido antes de mostrar qualquer alimento."
+    },
+    {
+      "term": "Etiqueta de fonte",
+      "meaning": "A etiqueta de um número com o nome do registro, como USDA FDC 173424."
+    },
+    {
+      "term": "Não medido",
+      "meaning": "Um valor que a base de dados nunca mediu. Nunca aparece como zero."
+    },
+    {
+      "term": "Fase",
+      "meaning": "Tentando engravidar, um trimestre ou semana da gravidez, ou amamentação, guardada no seu aparelho."
+    },
+    {
+      "term": "Horário de silêncio",
+      "meaning": "Quando os lembretes não tocam: das 22:00 às 07:00, até você mudar."
+    },
+    {
+      "term": "Plano do dia",
+      "meaning": "Cinco alimentos para hoje, um por refeição, no Plus e no Família."
+    },
+    {
+      "term": "Plus · Família",
+      "meaning": "Os planos pagos. Tudo o que é para ler continua grátis sem eles."
+    },
+    {
+      "term": "Chave de acesso",
+      "meaning": "Uma chave que deixa o seu próprio script ou aplicativo usar seus favoritos e horários de lembrete."
+    }
+  ],
+  "fixesTitle": "Quando algo parece errado",
+  "fixesLead": "Comece pelo que você vê. A coluna do meio traz o motivo mais comum; a última, onde o guia explica.",
+  "fixesHead": [
+    "O que você vê",
+    "Por que costuma acontecer",
+    "Leia"
+  ],
+  "fixes": [
+    {
+      "to": "/guide/ranking/",
+      "read": "Como classificamos",
+      "see": "Um alimento que você come muito não está em uma lista",
+      "why": "Uma porção dá menos de 5% da necessidade de um dia, ou um dos seus filtros o esconde."
+    },
+    {
+      "to": "/guide/filters/",
+      "read": "Filtros",
+      "see": "A lista vegana de vitamina B12 está vazia",
+      "why": "Nenhum alimento vegetal natural da lista dá uma quantidade que importe, e a página diz isso de propósito."
+    },
+    {
+      "to": "/guide/ranking/",
+      "read": "Como classificamos",
+      "see": "Um tempero ou erva tem página, mas nunca entra na classificação",
+      "why": "Temperos, ervas, bebidas e mel não são classificados; as quantidades que as pessoas usam são pequenas demais para contar."
+    },
+    {
+      "to": "/guide/evidence-and-safety/",
+      "read": "Evidência e segurança",
+      "see": "Uma página Estou me sentindo… não mostra alimentos",
+      "why": "Um sinal de alerta que você marcou é de emergência ou para hoje, então a página manda você procurar um médico."
+    },
+    {
+      "to": "/guide/sources/",
+      "read": "De onde vêm os números",
+      "see": "Um valor diz “não medido”",
+      "why": "A base de dados nunca o mediu, e o Eat This não mostra um zero que não tem."
+    },
+    {
+      "to": "/guide/reminders/",
+      "read": "Lembretes",
+      "see": "Um lembrete não chegou",
+      "why": "Os lembretes só vêm do aplicativo para Android. Veja se as notificações estão permitidas e se o horário não cai no horário de silêncio. Alguns minutos de atraso é normal."
+    },
+    {
+      "to": "/guide/ask/",
+      "read": "Perguntar e Falar",
+      "see": "O Perguntar diz que suas perguntas acabaram",
+      "why": "As perguntas do dia já foram usadas. A contagem recomeça toda manhã, e entrar na conta aumenta de 3 para 10."
+    },
+    {
+      "to": "/guide/account/",
+      "read": "Sua conta",
+      "see": "Os favoritos sumiram em um novo celular",
+      "why": "Foram salvos no aparelho antigo sem conta. Entre lá primeiro, para que subam para a sua conta."
+    },
+    {
+      "to": "/guide/plans-and-privacy/",
+      "read": "Planos e privacidade",
+      "see": "Não há como pagar no aplicativo para Android",
+      "why": "Os planos são vendidos só na web, na página de pagamento da Polar."
+    },
+    {
+      "to": "/guide/mother/",
+      "read": "Mãe e bebê",
+      "see": "Sua semana de gravidez voltou ao começo",
+      "why": "A fase fica no aparelho em que você a escolheu e nunca é sincronizada, então outro aparelho ou um navegador limpo começa do zero."
+    },
+    {
+      "to": "",
+      "read": "",
+      "see": "Uma mensagem em tela cheia sobre a conexão",
+      "why": "O Eat This precisa de conexão e não guarda páginas para uso sem internet. A mensagem some sozinha quando a conexão volta."
+    }
+  ],
+  "codeTitle": "Se você programa",
+  "code": "Tudo o que você pode salvar no Eat This (favoritos, horários de lembrete e preferências de comida) também pode ser lido e mudado de fora dele, em todos os planos, inclusive no Grátis: com uma chave de acesso para o seu próprio script, um assistente como o Claude ou o ChatGPT, webhooks para o seu próprio servidor e uma agenda com seus horários de lembrete. Remover algo de fora fica desativado até você marcar, e mesmo assim espera você tocar em Remover no Eat This. <developers>Eat This para desenvolvedores</developers>.",
+  "plansTitle": "Planos e onde obter",
+  "plans": "Tudo o que é para ler é grátis e não exige conta. <pricing>Veja os planos e preços do Eat This</pricing> para saber o que o Plus e o Família acrescentam. O Eat This funciona no navegador de qualquer celular ou computador; <apps>Obter o Eat This</apps> lista todos os lugares onde ele está publicado.",
+  "faqTitle": "Perguntas sobre este guia",
+  "faq": [
+    {
+      "question": "Para quem é este guia?",
+      "answer": "Para quem usa o Eat This e quer saber por que uma resposta diz o que diz, e para desenvolvedores que leem seus próprios favoritos, horários de lembrete e preferências de comida em um script ou assistente."
+    },
+    {
+      "question": "Por que um alimento que como muito não aparece em uma lista?",
+      "answer": "Um alimento só conta se uma porção comum dá pelo menos 5% da necessidade de um dia. As listas são ordenadas por porção, não por 100 g, então um alimento que você come em pequenas quantidades pode ficar de fora."
+    },
+    {
+      "question": "Quanta certeza há em uma sugestão de uma página “Estou me sentindo…”?",
+      "answer": "Cada alimento é avaliado como forte, alguma ou tradicional, e os sinais de alerta são conferidos primeiro. Se um deles for o seu caso, a página manda você procurar um médico e não lista alimentos."
+    },
+    {
+      "question": "De onde vêm os números?",
+      "answer": "Do USDA FoodData Central (SR Legacy, abril de 2018) para 124 alimentos, das Indian Food Composition Tables 2017 para os alimentos do sul da Ásia que o USDA não tem, e dos valores diários da FDA. Um valor que ninguém mediu aparece como “não medido”, nunca como zero."
+    },
+    {
+      "question": "Quanto custa o Plus?",
+      "answer": "O Plus custa $9.99 por mês e o Família, $8.99 por pessoa por mês, a partir de 3 pessoas. Todos os alimentos, listas e comparações continuam grátis."
+    },
+    {
+      "question": "Isto é orientação médica?",
+      "answer": "Não. O Eat This sugere alimentos e nunca faz diagnóstico. Fale com seu médico, principalmente se você estiver grávida, tomar remédios ou tratar alguma doença."
+    }
+  ],
+  "whoTitle": "Quem escreve este guia",
+  "who": "A equipe da Zaions escreve este guia junto com o aplicativo e muda uma página quando o aplicativo muda. Ahsan Mahmood fez o Eat This; os motivos dele e a história com datas desde 9 de novembro de 2026 estão na página sobre ele. <about>Sobre o desenvolvedor</about>.",
+  "updated": "Última atualização da página: <day>{{day}}</day>. Feito por <ahsan>Ahsan Mahmood</ahsan>, na <zaions>Zaions</zaions>."
+}

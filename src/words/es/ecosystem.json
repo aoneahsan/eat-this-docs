@@ -1,0 +1,506 @@
+{
+  "achat": {
+    "line": "Mensajería en la que un nombre de usuario hace el trabajo de un número de teléfono.",
+    "title": "AchatAI: cómo te encuentra la gente",
+    "description": "AchatAI es una aplicación de mensajería para la web y Android en la que tu dirección no es tu número de teléfono: basta con un nombre de usuario.",
+    "intro": "AchatAI es una aplicación de mensajería para la web y Android en la que tu dirección no es tu número de teléfono.",
+    "sections": [
+      {
+        "heading": "Que te encuentren",
+        "body": "Da un nombre de usuario, envía un enlace de invitación o muestra un código QR."
+      },
+      {
+        "heading": "Hablar sin cuenta",
+        "body": "Las salas anónimas lo permiten."
+      },
+      {
+        "heading": "Cuando no tienes conexión",
+        "body": "Los mensajes te esperan."
+      },
+      {
+        "heading": "Una sola aplicación para todo",
+        "body": "Chats personales, grupos y comunidades."
+      }
+    ]
+  },
+  "aoneahsan-portfolio": {
+    "line": "El desarrollador que creó Eat This y escribió esta guía, y cómo trabajar con él.",
+    "title": "Ahsan Mahmood: cómo trabaja con sus clientes",
+    "description": "Creó Eat This y esta guía. También hace software para clientes de todo el mundo, desde Lahore, Pakistán. Define el trabajo en una llamada y da un presupuesto.",
+    "intro": "Creó Eat This y esta guía. También hace software para clientes de todo el mundo, desde Lahore, en Pakistán.",
+    "sections": [
+      {
+        "heading": "Cómo empieza un trabajo",
+        "body": "Con una llamada. En ella define el trabajo y después da un presupuesto. Las funciones pequeñas y bien definidas cuestan desde $800."
+      },
+      {
+        "heading": "Qué recibe el cliente",
+        "body": "El repositorio con todo su historial y un README con el que puede empezar otro desarrollador."
+      },
+      {
+        "heading": "Después de la entrega",
+        "body": "Incluye treinta días de corrección de errores sin costo."
+      }
+    ]
+  },
+  "callvault": {
+    "line": "Una grabadora de llamadas para Android, para tus propias llamadas. Ninguna grabación va a la nube hasta que tú lo actives.",
+    "title": "CallVault: dónde viven tus grabaciones",
+    "description": "Lo primero que se pregunta de una grabadora de llamadas es adónde va la grabación. Graba tus propias llamadas, con la fuente de audio que ofrezca el teléfono.",
+    "intro": "Lo primero que se pregunta de una grabadora de llamadas es adónde va la grabación. Con CallVault se queda en tu teléfono, y solo hay una copia privada en la nube si la activas.",
+    "sections": [
+      {
+        "heading": "Qué puede grabar",
+        "body": "Tus propias llamadas, con la fuente de audio que ofrezca el teléfono. No todos los teléfonos son iguales."
+      },
+      {
+        "heading": "Encontrar una más tarde",
+        "body": "La biblioteca tiene búsqueda, reproducción, notas y exportación."
+      },
+      {
+        "heading": "Comprobar la descarga",
+        "body": "Cada versión viene con un archivo de suma de verificación."
+      }
+    ]
+  },
+  "capacitor-auth-manager": {
+    "line": "Inicio de sesión con Google para aplicaciones de Capacitor, sin añadir Firebase.",
+    "title": "Capacitor Auth Manager: qué hace la versión 4",
+    "description": "Un paquete para desarrolladores que trabajan con Capacitor. Hace una sola cosa: iniciar la sesión de una persona con Google, sin añadir Firebase.",
+    "intro": "Este es un paquete para desarrolladores que trabajan con Capacitor. Se ocupa de una sola cosa: iniciar la sesión de una persona.",
+    "sections": [
+      {
+        "heading": "Plataformas",
+        "body": "La misma llamada funciona en la web, Android e iOS."
+      },
+      {
+        "heading": "Proveedores",
+        "body": "La versión 4.x tiene Google activado, y ningún otro."
+      },
+      {
+        "heading": "Dependencias",
+        "body": "No hace falta añadir Firebase."
+      }
+    ]
+  },
+  "clearhire": {
+    "line": "Haz un currículum y deja que una empresa anterior confirme cuándo trabajaste allí.",
+    "title": "ClearHire: qué ven los demás, y cuándo",
+    "description": "Un historial laboral es personal, así que conviene empezar por quién puede verlo. Más de 50 herramientas de empleo, gratis, y hasta una calculadora de salario.",
+    "intro": "Un historial laboral es personal, así que conviene empezar por quién puede verlo. En ClearHire no lo ve nadie hasta que publicas un perfil o un enlace a tu currículum.",
+    "sections": [
+      {
+        "heading": "Qué puede confirmar una empresa",
+        "body": "Tres cosas: la empresa, el puesto y las fechas. La respuesta aparece junto al trabajo al que se refiere."
+      },
+      {
+        "heading": "Hacer el currículum",
+        "body": "El creador usa perfiles estructurados y exporta PDF y DOCX."
+      },
+      {
+        "heading": "Qué es gratis",
+        "body": "Las herramientas de empleo, más de 50, desde redactar cada línea hasta una calculadora de salario."
+      }
+    ]
+  },
+  "empora": {
+    "line": "Una caja de módulos de tienda para WooCommerce. Activa los que necesites y deja los demás apagados.",
+    "title": "Empora: qué funciona sin licencia",
+    "description": "Empora es un plugin de WordPress para tiendas WooCommerce, con muchos módulos dentro. Activa los que necesites y deja los demás apagados.",
+    "intro": "Empora es un plugin de WordPress para tiendas WooCommerce. Tiene muchos módulos, y ninguno funciona hasta que la persona dueña de la tienda lo activa.",
+    "sections": [
+      {
+        "heading": "Módulos gratis",
+        "body": "Tres de ellos son las listas de deseos, los filtros y la comparación de productos. No dejan de funcionar por no tener licencia."
+      },
+      {
+        "heading": "Con una licencia",
+        "body": "Gestionas las licencias en un panel web y, si quieres, conectas allí tus tiendas."
+      }
+    ]
+  },
+  "habitforge": {
+    "line": "Sigue un hábito sin devolverte a cero por fallar un día.",
+    "title": "HabitForge: cómo funciona la cuerda",
+    "description": "Muchas aplicaciones de hábitos cuentan una racha, y un mal día la borra. HabitForge dibuja una cuerda, y fallar un día no te devuelve a cero.",
+    "intro": "Muchas aplicaciones de hábitos cuentan una racha, y un mal día la borra. HabitForge dibuja en su lugar una cuerda.",
+    "sections": [
+      {
+        "heading": "Un día que marcas",
+        "body": "La cuerda se hace más gruesa."
+      },
+      {
+        "heading": "Un día que fallas",
+        "body": "Se deshilacha en ese punto y el resto aguanta."
+      },
+      {
+        "heading": "Otras personas",
+        "body": "Hay amigos y retos, si te gusta la compañía. La clasificación es opcional, y puedes salir de ella cuando quieras."
+      },
+      {
+        "heading": "Dispositivos",
+        "body": "La web y Android comparten una sola cuenta."
+      }
+    ]
+  },
+  "labflow": {
+    "line": "Para laboratorios de diagnóstico: una segunda persona aprueba cada resultado antes de que nadie lo reciba.",
+    "title": "LabFlow: las reglas que pasa un resultado",
+    "description": "El número de un laboratorio vale lo que valen las comprobaciones que hay detrás. LabFlow las incorpora al camino que sigue cada resultado.",
+    "intro": "El número de un laboratorio vale lo que valen las comprobaciones que hay detrás. LabFlow es software para laboratorios de diagnóstico y las incorpora al camino que sigue un resultado.",
+    "sections": [
+      {
+        "heading": "Antes de publicarlo",
+        "body": "Tiene que aprobarlo una segunda persona. Un resultado crítico necesita además que quede registrado el aviso; si no, no puede salir."
+      },
+      {
+        "heading": "Después de publicarlo",
+        "body": "No se sobrescribe nada. Una corrección pasa a ser una versión nueva y la anterior se queda."
+      },
+      {
+        "heading": "Compartir un informe",
+        "body": "Al compartirlo se abre un informe fijo. Caduca y se puede revocar."
+      },
+      {
+        "heading": "También incluye",
+        "body": "Pacientes, órdenes, facturación, inventario y control de calidad."
+      }
+    ]
+  },
+  "lifewell": {
+    "line": "Para recordar a la gente: lo que te contó, lo que le gusta y quiénes eran sus abuelos.",
+    "title": "LifeWell: qué partes activas",
+    "description": "LifeWell es un registro de personas y momentos. Empieza pequeño, y las partes de salud, mente y etapas de la vida no aparecen hasta que las pides.",
+    "intro": "LifeWell es un registro de personas y momentos. Empieza pequeño, y las partes de salud, mente y etapas de la vida no aparecen hasta que las pides.",
+    "sections": [
+      {
+        "heading": "Cómo se organiza",
+        "body": "Por persona. Cada una tiene su página, y un árbol genealógico une las páginas de generación en generación."
+      },
+      {
+        "heading": "Dónde va una foto",
+        "body": "Con la persona o el día al que pertenece, junto a las notas."
+      },
+      {
+        "heading": "Llevarte tus cosas",
+        "body": "Puedes exportar lo que guardas. Funciona en la web y en Android."
+      }
+    ]
+  },
+  "linux-cleanup": {
+    "line": "Limpia cachés en Linux y después te dice exactamente qué se llevó.",
+    "title": "linux-cleanup: analizar y luego ensayar",
+    "description": "linux-cleanup tiene un orden, y los dos primeros pasos no pueden borrar nada. Limpia cachés en Linux y después te dice exactamente qué se llevó.",
+    "intro": "linux-cleanup tiene un orden, y los dos primeros pasos no pueden borrar nada.",
+    "sections": [
+      {
+        "heading": "1. Análisis",
+        "body": "Mira las rutas de caché que podría borrar, y sus límites."
+      },
+      {
+        "heading": "2. Ensayo",
+        "body": "El mismo trabajo, sin borrar."
+      },
+      {
+        "heading": "3. La limpieza real",
+        "body": "La aplicación de escritorio escribe un recibo al terminar."
+      },
+      {
+        "heading": "Cómo conseguirlo",
+        "body": "Un AppImage o un .deb para x86_64, o npx para la línea de comandos. Las rutas de tus archivos no salen de tu equipo."
+      }
+    ]
+  },
+  "macleanup": {
+    "line": "Limpieza de una Mac en 28 partes, cada una con una nota que dice qué borra y si puedes recuperarlo.",
+    "title": "macleanup: a la Papelera o para siempre",
+    "description": "De las 28 secciones de macleanup, unas mueven archivos a la Papelera y otras los borran para siempre. Las que borran preguntan antes, salvo que lo cambies.",
+    "intro": "De las 28 secciones de macleanup, unas mueven archivos a la Papelera y otras los borran para siempre. Conviene saberlo antes de nada.",
+    "sections": [
+      {
+        "heading": "Enterarte",
+        "body": "Cada sección te dice qué borra. Léelo y después haz un ensayo, que no borra nada."
+      },
+      {
+        "heading": "Que te pregunte",
+        "body": "Una sección que borra pregunta antes de hacerlo, salvo que lo cambies."
+      },
+      {
+        "heading": "Licencia",
+        "body": "La línea de comandos tiene licencia MIT y ningún límite."
+      }
+    ]
+  },
+  "native-update": {
+    "line": "Permite a un desarrollador enviar un arreglo a una aplicación que ya está en los teléfonos de la gente.",
+    "title": "Native Update: quién recibe una versión, y cuándo",
+    "description": "Permite enviar un arreglo a una aplicación que ya está en los teléfonos de la gente. Puedes empezar por un porcentaje de personas y revertir una versión mala.",
+    "intro": "Este es para quienes hacen aplicaciones. Native Update entrega una versión nueva del código web de una aplicación a teléfonos que ya la tienen.",
+    "sections": [
+      {
+        "heading": "Control sobre una versión",
+        "body": "Puedes empezar por un porcentaje de personas y revertir una versión que salga mal."
+      },
+      {
+        "heading": "Con qué funciona",
+        "body": "Capacitor, React Native, Flutter y Android. En Flutter actualiza imágenes y configuración; en React Native, el paquete de JavaScript."
+      },
+      {
+        "heading": "Alojamiento y precio",
+        "body": "Usa el servicio alojado, o tu propio servidor si sigue el contrato HTTP documentado. El plan gratis tiene todas las funciones."
+      }
+    ]
+  },
+  "netcage": {
+    "line": "Le corta internet a una aplicación de Android, todo el día o con un horario.",
+    "title": "NetCage: qué puede ver y qué no",
+    "description": "Le corta internet a una aplicación de Android, todo el día o con un horario. Reúne varias aplicaciones en un perfil y ponle sus días y sus horas.",
+    "intro": "Una aplicación que controla tu conexión podría ver mucho. NetCage lee la dirección y el puerto de una conexión. Nunca lee el contenido.",
+    "sections": [
+      {
+        "heading": "Qué hace",
+        "body": "Eliges una aplicación de Android y ya no puede conectarse. Todo lo demás del teléfono sigue igual."
+      },
+      {
+        "heading": "Poner una regla",
+        "body": "Elige wifi, datos móviles o ambos. Reúne varias aplicaciones en un perfil y ponle sus días y sus horas."
+      },
+      {
+        "heading": "Qué no es",
+        "body": "No es un bloqueador de anuncios y no inspecciona el tráfico."
+      }
+    ]
+  },
+  "pregnancypal": {
+    "line": "La presión arterial, las pataditas, las visitas y tus preguntas para el médico, en un solo lugar.",
+    "title": "PregnancyPal: qué hay en el registro",
+    "description": "La presión arterial, las pataditas, las visitas y tus preguntas para el médico, en un solo lugar. Plus y Familia añaden un informe de una página y un PDF.",
+    "intro": "Nuestras páginas de Mamá y bebé sugieren alimentos. Para el registro en sí está PregnancyPal, semana a semana.",
+    "sections": [
+      {
+        "heading": "Qué anotas",
+        "body": "La presión arterial, los síntomas, las pataditas y las visitas, con los medicamentos y las tomas al lado."
+      },
+      {
+        "heading": "Qué ve tu pareja",
+        "body": "Solo lo que tú elijas."
+      },
+      {
+        "heading": "Para la cita",
+        "body": "Guarda ahí tus preguntas. Los planes Plus y Familia añaden un informe de una página para la visita y un registro en PDF."
+      },
+      {
+        "heading": "Qué no es",
+        "body": "No es un médico. Sugiere, y el tuyo aconseja."
+      }
+    ]
+  },
+  "rentparty": {
+    "line": "Un juego de compra y venta de propiedades que puedes dejar a medias y terminar otro día.",
+    "title": "Rent Party: páralo y termínalo días después",
+    "description": "La mayoría de los juegos de propiedades acaban cuando alguien tiene que irse. Una partida de Rent Party se puede pausar, y todo sigue donde lo dejaron.",
+    "intro": "La mayoría de los juegos de propiedades acaban cuando alguien tiene que irse. Una partida de Rent Party se puede pausar, y las propiedades siguen donde las dejaron cuando se reanuda.",
+    "sections": [
+      {
+        "heading": "Quién puede jugar",
+        "body": "Quienes están en la misma habitación se pasan un teléfono. Los amigos que están lejos entran en una sala en línea con su código. Si juegas a solas, puedes enfrentarte a personajes de la CPU."
+      },
+      {
+        "heading": "Qué calcula la aplicación",
+        "body": "Subastas, alquileres, construcciones e hipotecas. No hay billetes que contar ni banca que elegir."
+      },
+      {
+        "heading": "Antes de empezar",
+        "body": "Basta con un navegador. No necesitas cuenta para empezar una partida."
+      }
+    ]
+  },
+  "slackvault": {
+    "line": "Los mensajes de Slack de tu equipo, copiados cada 15 minutos a un almacenamiento que controla el equipo, sin costo.",
+    "title": "SlackVault: qué copia y cada cuánto",
+    "description": "SlackVault guarda el historial de Slack de un equipo en su propio proyecto de Firebase: los mensajes, hilos y reacciones que el plan de Slack todavía devuelve.",
+    "intro": "SlackVault guarda el historial de Slack de un equipo en el propio proyecto de Firebase del equipo. Solo puede copiar lo que el plan de Slack todavía devuelve: mensajes, hilos y reacciones.",
+    "sections": [
+      {
+        "heading": "Cada cuánto",
+        "body": "Cada 15 minutos mientras el navegador está abierto. Lo que faltaba llega en la siguiente pasada."
+      },
+      {
+        "heading": "Permisos",
+        "body": "De solo lectura, todos."
+      },
+      {
+        "heading": "Llevarte los datos",
+        "body": "JSON, CSV, HTML o Markdown, de un canal o de todo. Se puede importar una exportación oficial de Slack."
+      },
+      {
+        "heading": "Precio",
+        "body": "$0. Hay un solo plan."
+      }
+    ]
+  },
+  "smsapp": {
+    "line": "Escribe un mensaje, elige quién lo recibe y tu propio teléfono recorre la lista. Solo números de celular de Pakistán.",
+    "title": "SMS App: qué pasa antes de enviar nada",
+    "description": "Escribe un mensaje, elige quién lo recibe y tu propio teléfono recorre la lista cuando das la orden. Solo números de celular de Pakistán.",
+    "intro": "SMS App envía desde tu propio teléfono Android a números de celular normales de Pakistán. Por eso tiene cuidado con cuándo empieza.",
+    "sections": [
+      {
+        "heading": "Preparar un envío",
+        "body": "Escribe números, elige contactos o carga un archivo CSV. Después, el envío espera a que des la orden."
+      },
+      {
+        "heading": "Mientras envía",
+        "body": "El teléfono deja pausas entre mensajes. Puedes pausar, reanudar o cancelar."
+      },
+      {
+        "heading": "Panel",
+        "body": "Hay uno en la web."
+      }
+    ]
+  },
+  "strata-storage": {
+    "line": "Para desarrolladores: una sola forma de guardar datos, tanto si la aplicación está en un navegador como en un teléfono.",
+    "title": "Strata Storage: qué almacenamiento cubre",
+    "description": "Una aplicación guarda cosas en varios sitios, y cada uno tiene sus reglas. Strata Storage es una sola forma de guardar datos, en el navegador y en el teléfono.",
+    "intro": "Una aplicación guarda cosas en varios sitios, y cada uno tiene sus propias reglas. Para el desarrollador, Strata Storage pone una sola API sobre todos ellos.",
+    "sections": [
+      {
+        "heading": "En la web",
+        "body": "localStorage, IndexedDB y cookies."
+      },
+      {
+        "heading": "En un teléfono",
+        "body": "Almacenamiento nativo en iOS y Android. Los valores que necesitan protección van al Keychain de iOS o a las preferencias cifradas de Android."
+      },
+      {
+        "heading": "Qué añade a tu aplicación",
+        "body": "Ninguna dependencia."
+      }
+    ]
+  },
+  "tilawah": {
+    "line": "Aprende a recitar con clases grabadas o reserva una clase con un maestro que te escucha en directo.",
+    "title": "Tilawah: clases grabadas o un maestro en directo",
+    "description": "Tilawah enseña la recitación del Corán de dos formas, y puedes usar cualquiera: con clases grabadas o con un maestro que te escucha en directo.",
+    "intro": "Tilawah enseña la recitación del Corán de dos formas, y puedes usar cualquiera de las dos.",
+    "sections": [
+      {
+        "heading": "Grabadas",
+        "body": "Cursos de Tajweed y Tafseer, a tu ritmo. Recuerda hasta dónde llegaste."
+      },
+      {
+        "heading": "En directo",
+        "body": "Un maestro, un alumno. Las horas que ves están en tu propia zona horaria."
+      },
+      {
+        "heading": "Niños",
+        "body": "El padre o la madre gestiona el perfil de un alumno pequeño."
+      }
+    ]
+  },
+  "trizlink": {
+    "line": "Enlaces cortos cuyo destino puedes cambiar después de imprimirlos.",
+    "title": "Trizlink: qué puedes cambiar más tarde",
+    "description": "Un enlace corto se imprime, se publica y se reenvía, y luego necesitas que lleve a otro sitio. Con Trizlink puedes cambiar el destino después de imprimirlo.",
+    "intro": "Un enlace corto se imprime, se publica y se reenvía, y después necesitas que lleve a otro sitio. En Trizlink el destino se puede editar y la dirección no cambia.",
+    "sections": [
+      {
+        "heading": "Qué eliges",
+        "body": "El final del enlace y la página que abre."
+      },
+      {
+        "heading": "Qué viene con él",
+        "body": "Un código QR y un recuento de clics que la propia Trizlink llama aproximado."
+      },
+      {
+        "heading": "Qué no está activo todavía",
+        "body": "Puedes redactar borradores de publicaciones para redes, pero publicarlas no está activado."
+      },
+      {
+        "heading": "Costo",
+        "body": "Gratis, en la web y en Android."
+      }
+    ]
+  },
+  "video-controls-plus": {
+    "line": "Añade los controles de velocidad, repetición, sonido y notas que les faltan a los reproductores web.",
+    "title": "Video Controls Plus: qué puedes cambiar",
+    "description": "Añade los controles de velocidad, repetición, sonido y notas que les faltan a los reproductores web. De 0,1× a 16×, fotograma a fotograma o el mismo fragmento.",
+    "intro": "Un reproductor web suele darte reproducir, pausar y una barra de volumen. Esta extensión añade los controles que faltan, y más de 40 tienen un atajo de teclado.",
+    "sections": [
+      {
+        "heading": "Velocidad y posición",
+        "body": "De 0,1× a 16×, fotograma a fotograma o el mismo fragmento una y otra vez."
+      },
+      {
+        "heading": "Sonido e imagen",
+        "body": "El audio bajo sube hasta un 400 por ciento. Para la imagen hay filtros y corrección de color."
+      },
+      {
+        "heading": "Notas",
+        "body": "Cada nota recuerda el momento en que la escribiste. También puedes hacer capturas de pantalla."
+      },
+      {
+        "heading": "Dónde funciona",
+        "body": "Está hecha para Chrome, Firefox y Edge."
+      }
+    ]
+  },
+  "waylock": {
+    "line": "Pone en orden las paradas de un día en Android. Está en pruebas internas, así que por ahora puedes leer las guías.",
+    "title": "Waylock: qué está listo y qué está previsto",
+    "description": "Waylock todavía no se puede instalar. Es un planificador de rutas para Android que ordena las paradas de un día. Está en pruebas internas; sus guías ya se leen.",
+    "intro": "Waylock no es algo que puedas instalar hoy. Es un planificador de rutas para Android en pruebas internas, y sus guías ya están abiertas.",
+    "sections": [
+      {
+        "heading": "Qué hace",
+        "body": "Dale las paradas del día. Calcula un orden y pasa la ruta a Google Maps."
+      },
+      {
+        "heading": "Qué está previsto",
+        "body": "Dejar fija una parada mientras las demás se mueven, y poder elegir si te equivocas de calle: volver a tu ruta o tomar una nueva."
+      }
+    ]
+  },
+  "windowsweep": {
+    "line": "Encuentra las cachés que llenan un disco de Windows y te muestra cada ruta antes de borrar nada.",
+    "title": "windowsweep: qué se niega a tocar",
+    "description": "Lo que preocupa de cualquier limpiador es qué se puede llevar. Este limpia cachés de paquetes, compilaciones, navegadores y aplicaciones, y restos de Windows.",
+    "intro": "Lo que preocupa de cualquier limpiador es qué se puede llevar. windowsweep tiene una lista de lo que no toca: documentos, credenciales y perfiles de navegador.",
+    "sections": [
+      {
+        "heading": "Qué limpia",
+        "body": "Cachés de paquetes, compilaciones, navegadores y aplicaciones, y lo que Windows deja en las carpetas de archivos temporales y de actualizaciones."
+      },
+      {
+        "heading": "Archivos grandes y antiguos",
+        "body": "Los muestra en una lista y ahí se detiene. Eliges tú, fila por fila."
+      },
+      {
+        "heading": "Probarlo",
+        "body": "Empieza por el ensayo, que no borra nada. Ejecútalo con npx o instala la aplicación de escritorio de Windows."
+      }
+    ]
+  },
+  "ztools": {
+    "line": "El sitio al que llevan nuestros enlaces de calculadoras, con varios cientos de herramientas más.",
+    "title": "ZTools: qué herramientas envían tu archivo",
+    "description": "Eat This no tiene calculadoras propias; su página de calculadoras enlaza a ZTools. Si sigues uno de esos enlaces, esto es lo que conviene saber del sitio.",
+    "intro": "Eat This no tiene calculadoras propias; su página de calculadoras enlaza a ZTools. Si sigues uno de esos enlaces, esto es lo que conviene saber del sitio.",
+    "sections": [
+      {
+        "heading": "Tu archivo o tu texto",
+        "body": "Algunas herramientas lo envían a un servidor y otras trabajan dentro de tu navegador. La página de cada herramienta te dice de qué tipo es."
+      },
+      {
+        "heading": "Qué encontrarás",
+        "body": "Más de 500 herramientas: formateadores, conversores, codificadores, generadores."
+      },
+      {
+        "heading": "Otras formas de usarlo",
+        "body": "Google Play y la Chrome Web Store."
+      }
+    ]
+  }
+}

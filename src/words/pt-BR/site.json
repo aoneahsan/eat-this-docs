@@ -1,0 +1,144 @@
+{
+  "title": "Guia do Eat This",
+  "tagline": "Como o Eat This escolhe os alimentos, de onde vem cada número e como usar.",
+  "guideName": "Guia do Eat This",
+  "shareAlt": "Eat This, e aqui está o porquê: três cartões de alimentos para proteína, o melhor, o melhor barato e o que vale pagar mais, cada um com os gramas por porção.",
+  "nav": {
+    "guide": "Guia",
+    "get": "Obter o Eat This",
+    "all": "Todos os aplicativos",
+    "language": "Idioma"
+  },
+  "sidebar": {
+    "mother": "Mãe e bebê",
+    "developers": "Desenvolvedores",
+    "whiteLabel": "White label e licenças",
+    "compare": "Outros aplicativos comparados",
+    "open": "Abrir o Eat This",
+    "plans": "Planos e preços"
+  },
+  "footer": {
+    "start": "Comece aqui",
+    "rank": "Como classificamos",
+    "sources": "Fontes",
+    "developers": "Desenvolvedores",
+    "whiteLabel": "White label",
+    "changed": "O que mudou",
+    "app": "Aplicativo",
+    "webApp": "Eat This na web",
+    "pricing": "Preços",
+    "get": "Obter o Eat This",
+    "more": "Mais da Zaions",
+    "about": "Sobre o desenvolvedor",
+    "project": "A página do projeto Eat This",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "whiteLabelPricing": "Preços do white label",
+    "copyright": "Eat This — desenvolvido com amor pela equipe da Zaions · © {{year}} Eat This. É uma sugestão, não um diagnóstico."
+  },
+  "feed": {
+    "title": "O que mudou",
+    "description": "Todas as páginas do guia do Eat This, da mudança mais nova para a mais antiga, com a data da última mudança e um resumo em uma linha. A mesma lista existe como feed RSS.",
+    "lead": "Todas as páginas do guia, da mudança mais nova para a mais antiga. Você pode acompanhar <feed>o feed RSS</feed>.",
+    "rss": "Como o Eat This funciona: entradas, classificação, fontes, Mãe e bebê, contas e planos."
+  },
+  "apps": {
+    "title": "Obter o Eat This",
+    "metaTitle": "Obter o Eat This: web, aplicativo para Android e guia",
+    "description": "Todos os lugares onde o Eat This está: na web, em qualquer navegador, no aplicativo para Android do Google Play e neste guia, que explica como cada resposta é calculada.",
+    "lead": "O Eat This funciona no navegador de qualquer celular ou computador e como aplicativo para Android. Deixe o guia em uma aba ao lado.",
+    "here": "Você está lendo",
+    "places": {
+      "web": {
+        "name": "Eat This na web",
+        "title": "No seu navegador",
+        "text": "Escolha um nutriente, uma sensação ou a hora do dia e veja o alimento simples que resolve, com o número de uma porção.",
+        "cta": "Abrir o Eat This"
+      },
+      "android": {
+        "name": "Google Play",
+        "title": "No seu celular Android",
+        "text": "Os mesmos alimentos e números, com lembretes nos horários que você escolher. Eles saem do seu celular, então funcionam sem internet.",
+        "cta": "Baixar no Google Play"
+      },
+      "docs": {
+        "name": "Guia",
+        "title": "Este guia",
+        "text": "Como o Eat This classifica os alimentos, de onde vêm os números e quando uma pergunta é para o seu médico.",
+        "cta": "Ler o guia"
+      }
+    }
+  },
+  "eco": {
+    "title": "Mais da Zaions",
+    "bandLead": "A Zaions é a pequena equipe por trás do Eat This. Estas são algumas das outras coisas que fazemos.",
+    "previous": "Produtos anteriores",
+    "next": "Próximos produtos",
+    "of": "{{shown}} de {{total}}",
+    "play": "Reproduzir",
+    "pause": "Pausar",
+    "all": "Ver todos os produtos da Zaions",
+    "visit": "Visitar {{name}}",
+    "details": "Detalhes",
+    "detailsOf": "Detalhes: {{name}}",
+    "metaTitle": "Mais da Zaions: outros {{n}} produtos",
+    "metaDescription": "Todos os outros produtos da equipe da Zaions, de um registro de gravidez a um limpador de Linux: uma linha e uma página sobre cada um, com links para o site e o guia.",
+    "lead": "A Zaions é a pequena equipe por trás do Eat This. Aqui está tudo o mais que fazemos: para que serve cada coisa, onde ela para e onde encontrá-la.",
+    "showAs": "Mostrar como",
+    "views": {
+      "grid": "Cartões",
+      "list": "Lista",
+      "table": "Tabela"
+    },
+    "head": [
+      "Produto",
+      "O que faz",
+      "Tipo",
+      "Links"
+    ],
+    "guideOf": "Guia: {{name}}",
+    "back": "Todos os produtos da Zaions",
+    "nextOf": "Próximo: {{name}}",
+    "kinds": {
+      "developer": "Desenvolvedor",
+      "portfolio": "Portfólio",
+      "web-app": "Aplicativo web",
+      "mobile-app": "Aplicativo para Android",
+      "package": "Pacote para desenvolvedores",
+      "desktop-app-cli": "Desktop e linha de comando",
+      "browser-extension": "Extensão de navegador",
+      "saas-package": "Serviço para desenvolvedores",
+      "wordpress-plugin-saas": "Plugin de WordPress"
+    },
+    "desktop": "Downloads para desktop"
+  },
+  "rival": {
+    "status": {
+      "yes": "Sim",
+      "no": "Não",
+      "partial": "Em parte",
+      "not-stated": "Não informado nas páginas que conferimos"
+    },
+    "notThere": "Não está nas páginas deles",
+    "free": "Grátis",
+    "aMonth": "{{price}} por mês",
+    "aYear": "{{price}} por ano",
+    "read": "lido em {{day}}",
+    "intro": "<b>{{name}}:</b> {{what}} Lido nas próprias páginas do {{name}} em <day>{{day}}</day>. Os preços mudam, por isso as fontes estão no final.",
+    "differTitle": "Em que são diferentes",
+    "whatItDoes": "O que faz",
+    "costsTitle": "Quanto custa",
+    "ourPrice": "Eat This: todos os alimentos, listas e comparações são grátis e sem conta. O Plus e o Família acrescentam mais respostas da IA e um plano do dia; os preços atuais estão na <pricing>página de preços</pricing>.",
+    "besideTitle": "Como usar o Eat This ao lado do {{name}}",
+    "besideLead": "Não há nada para exportar nem importar. O Eat This não tem diário e não precisa de conta, então o {{name}} pode ficar onde está.",
+    "steps": [
+      "Abra o <app>Eat This</app> e diga uma vez como você come: sua dieta, o que deixar de fora e seu orçamento. Veja <filters>Filtros</filters>.",
+      "Comece pelo que você precisa: Agora para esta hora, Preciso de… para um nutriente, Estou me sentindo… para um dia como hoje. Veja <ways>As quatro entradas</ways>.",
+      "Leia as três linhas: o melhor, o melhor barato e o que vale pagar mais. Veja <ranking>Como classificamos</ranking>.",
+      "Toque na etiqueta de fonte de qualquer número para abrir o registro público por trás dele. Veja <sources>De onde vêm os números</sources>."
+    ],
+    "checkTitle": "Confira por conta própria",
+    "checkLead": "Tudo o que esta página diz sobre o {{name}} vem destas páginas, lidas em {{day}}:",
+    "same": "A mesma comparação, com todas as linhas: <app>Eat This e {{name}}</app>."
+  }
+}

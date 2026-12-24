@@ -1,0 +1,506 @@
+{
+  "achat": {
+    "line": "La messagerie où un nom d'utilisateur remplace le numéro de téléphone.",
+    "title": "AchatAI : comment on vous joint",
+    "description": "AchatAI est une messagerie pour le web et Android où votre numéro de téléphone n'est pas votre adresse. Un nom d'utilisateur en fait le travail.",
+    "intro": "AchatAI est une messagerie pour le web et Android où votre numéro de téléphone n'est pas votre adresse.",
+    "sections": [
+      {
+        "heading": "Se faire trouver",
+        "body": "Donnez un nom d'utilisateur, envoyez un lien d'invitation, ou montrez un QR code."
+      },
+      {
+        "heading": "Parler sans compte",
+        "body": "Les salons anonymes le permettent."
+      },
+      {
+        "heading": "Quand vous êtes hors ligne",
+        "body": "Les messages vous attendent."
+      },
+      {
+        "heading": "Une seule appli pour tout",
+        "body": "Discussions privées, groupes et communautés."
+      }
+    ]
+  },
+  "aoneahsan-portfolio": {
+    "line": "Le développeur qui a construit Eat This et écrit ce guide, et comment travailler avec lui.",
+    "title": "Ahsan Mahmood : comment il travaille avec ses clients",
+    "description": "Il a écrit Eat This et ce guide. Depuis Lahore, au Pakistan, il construit aussi des logiciels pour des clients du monde entier. Il cadre le travail, puis chiffre.",
+    "intro": "Il a écrit Eat This et ce guide. Il construit aussi des logiciels pour des clients du monde entier, depuis Lahore, au Pakistan.",
+    "sections": [
+      {
+        "heading": "Comment commence un projet",
+        "body": "Par un appel. Il y cadre le travail, puis fait un devis. Les petites fonctions bien définies commencent à $800."
+      },
+      {
+        "heading": "Ce que reçoit le client",
+        "body": "Le dépôt avec tout son historique, et un README à partir duquel un autre développeur peut démarrer."
+      },
+      {
+        "heading": "Après la remise",
+        "body": "Trente jours de corrections de bugs sont compris, sans frais."
+      }
+    ]
+  },
+  "callvault": {
+    "line": "Un enregistreur d'appels Android pour vos propres appels. Aucun enregistrement ne part dans un cloud tant que vous ne l'activez pas.",
+    "title": "CallVault : où vivent vos enregistrements",
+    "description": "La première question sur un enregistreur d'appels, c'est où va l'enregistrement. Vos propres appels, avec la source audio que le téléphone met à disposition.",
+    "intro": "La première question sur un enregistreur d'appels, c'est où va l'enregistrement. Avec CallVault, il reste sur votre téléphone, et une sauvegarde privée dans le cloud n'existe que si vous l'activez.",
+    "sections": [
+      {
+        "heading": "Ce qu'il peut enregistrer",
+        "body": "Vos propres appels, avec la source audio que le téléphone met à disposition. Cela varie d'un téléphone à l'autre."
+      },
+      {
+        "heading": "Retrouver un appel plus tard",
+        "body": "La bibliothèque a une recherche, la lecture, des notes et l'export."
+      },
+      {
+        "heading": "Vérifier le téléchargement",
+        "body": "Un fichier de somme de contrôle accompagne chaque version."
+      }
+    ]
+  },
+  "capacitor-auth-manager": {
+    "line": "La connexion avec Google pour les applis Capacitor, sans ajouter Firebase.",
+    "title": "Capacitor Auth Manager : ce que fait la version 4",
+    "description": "Un paquet pour les développeurs qui construisent avec Capacitor. Il fait une seule chose : connecter une personne avec Google, sans ajouter Firebase.",
+    "intro": "C'est un paquet pour les développeurs qui construisent avec Capacitor. Il fait une seule chose : connecter une personne.",
+    "sections": [
+      {
+        "heading": "Plateformes",
+        "body": "Le même appel marche sur le web, Android et iOS."
+      },
+      {
+        "heading": "Fournisseurs",
+        "body": "Dans la version 4.x, Google est activé, et aucun autre."
+      },
+      {
+        "heading": "Dépendances",
+        "body": "Vous n'avez pas à ajouter Firebase."
+      }
+    ]
+  },
+  "clearhire": {
+    "line": "Créez un CV, et laissez un ancien employeur confirmer vos dates dans l'entreprise.",
+    "title": "ClearHire : ce que voient les autres, et quand",
+    "description": "Un parcours professionnel est personnel : commencez donc par qui peut le voir. Plus de 50 outils de carrière, de la rédaction du CV au calculateur de salaire.",
+    "intro": "Un parcours professionnel est personnel : commencez donc par qui peut le voir. Sur ClearHire, c'est personne, tant que vous ne publiez pas un profil ou un lien vers votre CV.",
+    "sections": [
+      {
+        "heading": "Ce qu'un employeur peut confirmer",
+        "body": "Trois choses : l'entreprise, l'intitulé du poste et les dates. La réponse s'affiche à côté du poste concerné."
+      },
+      {
+        "heading": "Créer le CV",
+        "body": "L'éditeur utilise des profils structurés et exporte en PDF et en DOCX."
+      },
+      {
+        "heading": "Ce qui est gratuit",
+        "body": "Les outils de carrière, plus de 50, de la rédaction des points forts à un calculateur de salaire."
+      }
+    ]
+  },
+  "empora": {
+    "line": "Une boîte de modules de boutique pour WooCommerce. Activez ceux qu'il vous faut et laissez les autres désactivés.",
+    "title": "Empora : ce qui marche sans licence",
+    "description": "Empora est une extension WordPress pour les boutiques WooCommerce : une boîte de modules où vous activez ceux qu'il vous faut et laissez les autres désactivés.",
+    "intro": "Empora est une extension WordPress pour les boutiques WooCommerce. Elle réunit de nombreux modules, et rien ne tourne tant que le propriétaire de la boutique ne l'active pas.",
+    "sections": [
+      {
+        "heading": "Modules gratuits",
+        "body": "Les listes d'envies, les filtres et la comparaison de produits en font partie. Ils ne cessent pas de marcher faute de licence."
+      },
+      {
+        "heading": "Avec une licence",
+        "body": "Vous gérez les licences dans un tableau de bord web, et vous y connectez vos boutiques si vous le voulez."
+      }
+    ]
+  },
+  "habitforge": {
+    "line": "Suit une habitude sans vous remettre à zéro pour un jour manqué.",
+    "title": "HabitForge : comment marche la corde",
+    "description": "Beaucoup d'applis d'habitudes comptent une série, et un mauvais jour l'efface. HabitForge dessine plutôt une corde, sans remise à zéro pour un jour manqué.",
+    "intro": "Beaucoup d'applis d'habitudes comptent une série, et un mauvais jour l'efface. HabitForge dessine plutôt une corde.",
+    "sections": [
+      {
+        "heading": "Un jour coché",
+        "body": "La corde s'épaissit."
+      },
+      {
+        "heading": "Un jour manqué",
+        "body": "Elle s'effiloche à cet endroit, et le reste tient."
+      },
+      {
+        "heading": "Les autres",
+        "body": "Les amis et les défis sont là si vous aimez la compagnie. Le classement est facultatif, et vous pouvez le quitter à tout moment."
+      },
+      {
+        "heading": "Appareils",
+        "body": "Le web et Android partagent un seul compte."
+      }
+    ]
+  },
+  "labflow": {
+    "line": "Pour les laboratoires d'analyses : chaque résultat est approuvé par une deuxième personne avant que quiconque le reçoive.",
+    "title": "LabFlow : les règles que passe un résultat",
+    "description": "Le chiffre d'un laboratoire ne vaut que par les contrôles derrière lui. LabFlow, un logiciel pour laboratoires d'analyses, les intègre au parcours du résultat.",
+    "intro": "Le chiffre d'un laboratoire ne vaut que par les contrôles derrière lui. LabFlow est un logiciel pour les laboratoires d'analyses, et il intègre ces contrôles au parcours de chaque résultat.",
+    "sections": [
+      {
+        "heading": "Avant la publication",
+        "body": "Une deuxième personne doit approuver. Un résultat critique exige aussi une alerte enregistrée, sans quoi il ne peut pas sortir."
+      },
+      {
+        "heading": "Après la publication",
+        "body": "Rien n'est écrasé. Une correction devient une nouvelle version, et la précédente reste."
+      },
+      {
+        "heading": "Partager un compte rendu",
+        "body": "Un partage ouvre un seul compte rendu figé. Il expire, et il peut être révoqué."
+      },
+      {
+        "heading": "On y trouve aussi",
+        "body": "Patients, demandes, facturation, stocks et contrôle qualité."
+      }
+    ]
+  },
+  "lifewell": {
+    "line": "Pour se souvenir des gens : ce qu'ils vous ont dit, ce qu'ils aiment, et qui étaient leurs grands-parents.",
+    "title": "LifeWell : les parties que vous activez",
+    "description": "LifeWell est un carnet de personnes et de moments. Il commence petit : la santé, l'esprit et les étapes de la vie restent à l'écart tant que vous ne les demandez pas.",
+    "intro": "LifeWell est un carnet de personnes et de moments. Il commence petit : la santé, l'esprit et les étapes de la vie restent à l'écart tant que vous ne les demandez pas.",
+    "sections": [
+      {
+        "heading": "Comment il est organisé",
+        "body": "Par personne. Chacune a sa page, et un arbre généalogique relie les pages d'une génération à l'autre."
+      },
+      {
+        "heading": "Où va une photo",
+        "body": "Avec la personne ou le jour qu'elle concerne, à côté des notes."
+      },
+      {
+        "heading": "Reprendre vos affaires",
+        "body": "Vous pouvez exporter ce que vous y gardez. Il fonctionne sur le web et sur Android."
+      }
+    ]
+  },
+  "linux-cleanup": {
+    "line": "Vide les caches sous Linux, et vous dit ensuite exactement ce qu'il a enlevé.",
+    "title": "linux-cleanup : l'analyse, puis la simulation",
+    "description": "linux-cleanup suit un ordre, et les deux premières étapes ne peuvent rien supprimer. Il vide les caches sous Linux, puis dit exactement ce qu'il a enlevé.",
+    "intro": "linux-cleanup suit un ordre, et les deux premières étapes ne peuvent rien supprimer.",
+    "sections": [
+      {
+        "heading": "1. L'analyse",
+        "body": "Voyez les chemins de cache qu'il pourrait supprimer, et ses limites."
+      },
+      {
+        "heading": "2. La simulation",
+        "body": "Le même travail, sans la suppression."
+      },
+      {
+        "heading": "3. Le vrai passage",
+        "body": "L'application de bureau écrit un reçu ensuite."
+      },
+      {
+        "heading": "L'obtenir",
+        "body": "Une AppImage ou un .deb pour x86_64, ou npx pour la ligne de commande. Les chemins de vos fichiers restent sur votre machine."
+      }
+    ]
+  },
+  "macleanup": {
+    "line": "Le nettoyage du Mac en 28 parties, chacune avec une note qui dit ce qu'elle enlève et si vous pouvez le récupérer.",
+    "title": "macleanup : à la corbeille, ou supprimé pour de bon",
+    "description": "Certaines des 28 sections de macleanup envoient à la corbeille, d'autres suppriment pour de bon. Par défaut, une section qui supprime demande d'abord.",
+    "intro": "Certaines des 28 sections de macleanup envoient des fichiers à la corbeille et d'autres les suppriment pour de bon. Mieux vaut le savoir d'abord.",
+    "sections": [
+      {
+        "heading": "Se renseigner",
+        "body": "Chaque section vous dit ce qu'elle enlève. Lisez-la, puis lancez une simulation, qui ne supprime rien."
+      },
+      {
+        "heading": "Être consulté",
+        "body": "Par défaut, une section qui supprime demande avant de le faire."
+      },
+      {
+        "heading": "Licence",
+        "body": "La ligne de commande est sous licence MIT et n'a aucune limite."
+      }
+    ]
+  },
+  "native-update": {
+    "line": "Permet à un développeur d'envoyer un correctif à une appli déjà installée sur les téléphones.",
+    "title": "Native Update : qui reçoit une version, et quand",
+    "description": "Envoyez un correctif à une appli déjà installée sur les téléphones. Commencez par un pourcentage des utilisateurs, et revenez en arrière si la version est mauvaise.",
+    "intro": "Celui-ci est pour les personnes qui font des applis. Native Update livre une nouvelle version du code web d'une appli aux téléphones qui l'ont déjà.",
+    "sections": [
+      {
+        "heading": "Le contrôle d'une version",
+        "body": "Vous pouvez commencer par un pourcentage des utilisateurs, et revenir en arrière si une version se révèle mauvaise."
+      },
+      {
+        "heading": "Avec quoi il marche",
+        "body": "Capacitor, React Native, Flutter et Android. Pour Flutter, il met à jour les images et la configuration ; pour React Native, le bundle JavaScript."
+      },
+      {
+        "heading": "Hébergement et prix",
+        "body": "Utilisez le service hébergé, ou votre propre serveur qui suit le contrat HTTP documenté. La formule Free contient toutes les fonctions."
+      }
+    ]
+  },
+  "netcage": {
+    "line": "Coupe internet à une seule appli Android, toute la journée ou selon un horaire.",
+    "title": "NetCage : ce qu'il peut voir, et ce qu'il ne voit pas",
+    "description": "Coupe internet à une seule appli Android, toute la journée ou selon un horaire. Réunissez plusieurs applis dans un profil et donnez-lui ses jours et ses heures.",
+    "intro": "Une appli qui contrôle votre connexion pourrait voir beaucoup. NetCage lit l'adresse et le port d'une connexion. Il n'en lit jamais le contenu.",
+    "sections": [
+      {
+        "heading": "Ce qu'il fait",
+        "body": "Vous choisissez une appli Android et elle ne peut plus se connecter. Tout le reste du téléphone continue."
+      },
+      {
+        "heading": "Fixer une règle",
+        "body": "Choisissez le Wi-Fi, les données mobiles ou les deux. Réunissez plusieurs applis dans un profil et donnez-lui ses jours et ses heures."
+      },
+      {
+        "heading": "Ce qu'il n'est pas",
+        "body": "Ce n'est pas un bloqueur de publicités, et il n'inspecte pas le trafic."
+      }
+    ]
+  },
+  "pregnancypal": {
+    "line": "Tension, coups de bébé, rendez-vous et vos questions pour le médecin, au même endroit.",
+    "title": "PregnancyPal : ce que contient le carnet",
+    "description": "Tension, coups de bébé, rendez-vous et questions pour le médecin, au même endroit. Plus et Family ajoutent un compte rendu d'une page et un carnet en PDF.",
+    "intro": "Nos pages Maman et bébé suggèrent des aliments. Pour le carnet lui-même, il y a PregnancyPal, semaine après semaine.",
+    "sections": [
+      {
+        "heading": "Ce que vous notez",
+        "body": "La tension, les symptômes, les coups de bébé et les rendez-vous, avec les médicaments et les tétées à côté."
+      },
+      {
+        "heading": "Ce que voit votre partenaire",
+        "body": "Seulement ce que vous choisissez."
+      },
+      {
+        "heading": "Pour le rendez-vous",
+        "body": "Gardez-y vos questions. Les formules Plus et Family ajoutent un compte rendu d'une page pour la consultation et un carnet en PDF."
+      },
+      {
+        "heading": "Ce qu'il n'est pas",
+        "body": "Ce n'est pas un médecin. Il suggère, et le vôtre conseille."
+      }
+    ]
+  },
+  "rentparty": {
+    "line": "Un jeu de propriétés que vous pouvez arrêter à mi-chemin et finir un autre jour.",
+    "title": "Rent Party : en pause, puis fini des jours plus tard",
+    "description": "La plupart des jeux de propriétés s'arrêtent quand quelqu'un doit partir. Une partie de Rent Party se met en pause, et tout est à sa place à la reprise.",
+    "intro": "La plupart des jeux de propriétés s'arrêtent quand quelqu'un doit partir. Une partie de Rent Party peut être mise en pause, et les titres de propriété sont là où vous les aviez laissés à la reprise.",
+    "sections": [
+      {
+        "heading": "Qui peut jouer",
+        "body": "Dans une même pièce, on se passe un seul téléphone. Des amis ailleurs rejoignent un salon en ligne avec son code. En solo, vous pouvez jouer contre des personnages gérés par l'ordinateur."
+      },
+      {
+        "heading": "Ce que calcule l'appli",
+        "body": "Les enchères, les loyers, les constructions et les hypothèques. Pas de billets à compter ni de banquier à désigner."
+      },
+      {
+        "heading": "Avant de commencer",
+        "body": "Un navigateur suffit. Aucun compte n'est nécessaire pour lancer une partie."
+      }
+    ]
+  },
+  "slackvault": {
+    "line": "Les messages Slack de votre équipe, copiés toutes les 15 minutes dans un stockage que l'équipe contrôle, gratuitement.",
+    "title": "SlackVault : ce qu'il copie, et à quel rythme",
+    "description": "SlackVault garde l'historique Slack d'une équipe dans son propre projet Firebase : les messages, fils et réactions que la formule Slack renvoie encore.",
+    "intro": "SlackVault garde l'historique Slack d'une équipe dans le propre projet Firebase de l'équipe. Il ne peut copier que ce que la formule Slack renvoie encore : les messages, les fils et les réactions.",
+    "sections": [
+      {
+        "heading": "À quel rythme",
+        "body": "Toutes les 15 minutes tant que le navigateur est ouvert. Ce qu'il a manqué arrive au passage suivant."
+      },
+      {
+        "heading": "Autorisations",
+        "body": "En lecture seule, toutes."
+      },
+      {
+        "heading": "Récupérer les données",
+        "body": "En JSON, CSV, HTML ou Markdown, pour un canal ou pour tout. Un export Slack officiel peut être importé."
+      },
+      {
+        "heading": "Prix",
+        "body": "$0. Il n'y a qu'une formule."
+      }
+    ]
+  },
+  "smsapp": {
+    "line": "Écrivez un seul texte, choisissez qui le reçoit, et votre propre téléphone parcourt la liste. Numéros mobiles pakistanais uniquement.",
+    "title": "SMS App : ce qui se passe avant tout envoi",
+    "description": "Écrivez un seul texte, choisissez qui le reçoit, et votre propre téléphone parcourt la liste. Numéros mobiles pakistanais uniquement.",
+    "intro": "SMS App envoie depuis votre propre téléphone Android, vers des numéros mobiles pakistanais ordinaires. Il fait donc attention au moment où il commence.",
+    "sections": [
+      {
+        "heading": "Préparer un envoi",
+        "body": "Tapez des numéros, choisissez des contacts ou chargez un fichier CSV. L'envoi attend ensuite que vous le lanciez."
+      },
+      {
+        "heading": "Pendant l'envoi",
+        "body": "Le téléphone laisse des intervalles entre les messages. Mettez en pause, reprenez ou annulez."
+      },
+      {
+        "heading": "Tableau de bord",
+        "body": "Il y en a un sur le web."
+      }
+    ]
+  },
+  "strata-storage": {
+    "line": "Pour les développeurs : une seule façon d'enregistrer des données, que l'appli tourne dans un navigateur ou sur un téléphone.",
+    "title": "Strata Storage : les stockages qu'il couvre",
+    "description": "Une appli garde des choses à plusieurs endroits, chacun avec ses règles. Pour les développeurs : une seule façon de les enregistrer, navigateur ou téléphone.",
+    "intro": "Une appli garde des choses à plusieurs endroits, et chacun a ses propres règles. Pour le développeur, Strata Storage pose une seule API par-dessus tous.",
+    "sections": [
+      {
+        "heading": "Sur le web",
+        "body": "localStorage, IndexedDB et les cookies."
+      },
+      {
+        "heading": "Sur un téléphone",
+        "body": "Le stockage natif sur iOS et Android. Les valeurs à protéger vont dans le trousseau d'iOS ou dans les préférences chiffrées d'Android."
+      },
+      {
+        "heading": "Ce qu'il ajoute à votre appli",
+        "body": "Aucune dépendance."
+      }
+    ]
+  },
+  "tilawah": {
+    "line": "Apprenez à réciter avec des leçons enregistrées, ou réservez un professeur qui vous écoute en direct.",
+    "title": "Tilawah : leçons enregistrées ou professeur en direct",
+    "description": "Tilawah enseigne la récitation du Coran de deux façons, au choix : des leçons enregistrées, ou un professeur à réserver, qui vous écoute en direct.",
+    "intro": "Tilawah enseigne la récitation du Coran de deux façons, et vous pouvez utiliser l'une ou l'autre.",
+    "sections": [
+      {
+        "heading": "Enregistré",
+        "body": "Des cours de tajwid et de tafsir, à votre rythme. Il retient où vous en êtes."
+      },
+      {
+        "heading": "En direct",
+        "body": "Un professeur, un élève. Les heures affichées sont dans votre propre fuseau horaire."
+      },
+      {
+        "heading": "Enfants",
+        "body": "Un parent gère le profil d'un jeune élève."
+      }
+    ]
+  },
+  "trizlink": {
+    "line": "Des liens courts dont vous pouvez changer la destination une fois imprimés.",
+    "title": "Trizlink : ce que vous pouvez changer plus tard",
+    "description": "Un lien court est imprimé, publié, transféré, puis il doit mener ailleurs. Des liens courts dont vous pouvez changer la destination une fois imprimés.",
+    "intro": "Un lien court est imprimé, publié et transféré, puis il doit mener ailleurs. Sur Trizlink, la destination se modifie et l'adresse ne bouge pas.",
+    "sections": [
+      {
+        "heading": "Ce que vous choisissez",
+        "body": "La fin du lien, et la page qu'il ouvre."
+      },
+      {
+        "heading": "Ce qui vient avec",
+        "body": "Un QR code, et un compteur de clics que Trizlink dit aussi fidèle que possible."
+      },
+      {
+        "heading": "Ce qui n'est pas encore actif",
+        "body": "Vous pouvez préparer des publications pour les réseaux sociaux, mais leur mise en ligne n'est pas activée."
+      },
+      {
+        "heading": "Coût",
+        "body": "Gratuit, sur le web et Android."
+      }
+    ]
+  },
+  "video-controls-plus": {
+    "line": "Ajoute la vitesse, la boucle, le son et les notes que les lecteurs web oublient.",
+    "title": "Video Controls Plus : ce que vous pouvez changer",
+    "description": "Ajoute la vitesse, la boucle, le son et les notes que les lecteurs web oublient. De 0,1× à 16×, image par image, ou le même passage encore et encore.",
+    "intro": "Un lecteur web vous donne en général la lecture, la pause et une barre de volume. Cette extension ajoute les commandes qui manquent, et plus de 40 d'entre elles ont un raccourci clavier.",
+    "sections": [
+      {
+        "heading": "Vitesse et position",
+        "body": "De 0,1× à 16×, image par image, ou le même passage encore et encore."
+      },
+      {
+        "heading": "Son et image",
+        "body": "Un son faible monte jusqu'à 400 %. Pour l'image, il y a des filtres et une correction des couleurs."
+      },
+      {
+        "heading": "Notes",
+        "body": "Chaque note retient le moment où vous l'avez écrite. Vous pouvez aussi faire des captures d'écran."
+      },
+      {
+        "heading": "Où elle marche",
+        "body": "Elle est faite pour Chrome, Firefox et Edge."
+      }
+    ]
+  },
+  "waylock": {
+    "line": "Met les arrêts d'une journée dans l'ordre sur Android. En test interne : pour l'instant, vous pouvez lire les guides.",
+    "title": "Waylock : ce qui est prêt et ce qui est prévu",
+    "description": "Waylock ne s'installe pas encore. Il met les arrêts d'une journée dans l'ordre sur Android ; il est en test interne, et ses guides se lisent déjà.",
+    "intro": "Waylock ne s'installe pas encore aujourd'hui. C'est un planificateur d'itinéraire Android en test interne, et ses guides sont déjà ouverts.",
+    "sections": [
+      {
+        "heading": "Ce qu'il fait",
+        "body": "Donnez-lui les arrêts de la journée. Il établit un ordre et passe l'itinéraire à Google Maps."
+      },
+      {
+        "heading": "Ce qui est prévu",
+        "body": "Garder un arrêt fixe pendant que les autres bougent, et un choix après une erreur de route : revenir à votre itinéraire ou en prendre un nouveau."
+      }
+    ]
+  },
+  "windowsweep": {
+    "line": "Trouve les caches qui remplissent un disque Windows, et vous montre chaque chemin avant que quoi que ce soit parte.",
+    "title": "windowsweep : ce qu'il refuse de toucher",
+    "description": "L'inquiétude avec un nettoyeur, c'est ce qu'il pourrait prendre. Celui-ci vide les caches et ce que Windows laisse dans les dossiers temporaires et de mise à jour.",
+    "intro": "L'inquiétude avec un nettoyeur, c'est ce qu'il pourrait prendre. windowsweep tient une liste de ce qu'il ne prend pas : les documents, les identifiants et les profils de navigateur.",
+    "sections": [
+      {
+        "heading": "Ce qu'il vide",
+        "body": "Les caches de paquets, de compilation, de navigateurs et d'applis, et ce que Windows laisse dans les dossiers temporaires et de mise à jour."
+      },
+      {
+        "heading": "Gros et vieux fichiers",
+        "body": "Il les liste et s'arrête là. Vous choisissez, ligne par ligne."
+      },
+      {
+        "heading": "L'essayer",
+        "body": "Commencez par la simulation, qui ne supprime rien. Lancez-le avec npx, ou installez l'application de bureau Windows."
+      }
+    ]
+  },
+  "ztools": {
+    "line": "Le site où mènent nos liens de calculateurs, avec plusieurs centaines d'autres outils.",
+    "title": "ZTools : quels outils envoient votre fichier ailleurs",
+    "description": "Eat This n'a pas de calculateurs à lui ; sa page Calculateurs renvoie à ZTools. Si vous suivez l'un de ces liens, voici ce qu'il faut savoir du site.",
+    "intro": "Eat This n'a pas de calculateurs à lui ; sa page Calculateurs renvoie à ZTools. Si vous suivez l'un de ces liens, voici ce qu'il faut savoir du site.",
+    "sections": [
+      {
+        "heading": "Votre fichier ou votre texte",
+        "body": "Certains outils l'envoient à un serveur et d'autres travaillent dans votre navigateur. La page de l'outil vous dit lequel des deux c'est."
+      },
+      {
+        "heading": "Ce que vous y trouverez",
+        "body": "Plus de 500 outils : mise en forme, convertisseurs, encodeurs, générateurs."
+      },
+      {
+        "heading": "Autres façons de l'avoir",
+        "body": "Google Play et le Chrome Web Store."
+      }
+    ]
+  }
+}

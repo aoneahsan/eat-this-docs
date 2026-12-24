@@ -17,7 +17,8 @@ const monthly = (name: string, price: string, description: string) => ({
   priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: 'USD', billingDuration: 'P1M', unitText: 'month' },
 });
 
-export const PUBLISHER_GRAPH = {
+/** `lang` is the language of the pages it stands on. */
+export const publisherGraph = (lang: string) => ({
   '@context': 'https://schema.org',
   '@graph': [
     {
@@ -31,7 +32,7 @@ export const PUBLISHER_GRAPH = {
       logo: 'https://zaions.com/assets/logos/zaions-mark.png', founder: { '@id': PERSON_ID }, sameAs: ['https://zaions.com', 'https://github.com/aoneahsan'],
     },
     {
-      '@type': 'WebSite', '@id': `${SITE}/#website`, name: 'Eat This guide', url: `${SITE}/`, inLanguage: 'en-GB',
+      '@type': 'WebSite', '@id': `${SITE}/#website`, name: 'Eat This guide', url: `${SITE}/`, inLanguage: lang,
       publisher: { '@id': ORG_ID }, author: { '@id': PERSON_ID }, about: { '@id': `${APP}/#app` },
     },
     {
@@ -47,4 +48,4 @@ export const PUBLISHER_GRAPH = {
       ],
     },
   ],
-};
+});

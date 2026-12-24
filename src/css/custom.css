@@ -86,3 +86,28 @@ main p > a:not([class*='button'], [class*='card']) {
   text-decoration-thickness: 0.06em;
   text-underline-offset: 0.2em;
 }
+
+/* The language list: a globe in the header at every width, a named button on the footer's last line. */
+.navbar__items--right .dropdown:has(.pick-language) { display: inline-block; }
+.navbar__items--right .pick-language { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 996px) {
+  .navbar__items--right .pick-language { font-size: 0; padding-inline: 0.5rem; }
+  .navbar__items--right .pick-language::after { display: none; }
+}
+.dropdown:has(.pick-language) .dropdown__menu { inset-inline: auto 0; max-height: 70vh; overflow-y: auto; }
+.footer-last { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.5rem 1.5rem; }
+.footer-last .navbar__item { display: inline-block; padding: 0; }
+.footer-last .pick-language { display: inline-flex; align-items: center; min-height: 44px; color: inherit; }
+.footer-last .dropdown__menu { inset-block: auto 100%; inset-inline: 0 auto; }
+
+/* Scripts whose letters need more room, in fonts every phone and computer already carries. */
+[lang='hi'] body, [lang='ar'] body { line-height: 1.8; }
+[lang='ur'] body { line-height: 2.2; }
+[lang='ur'] { --ifm-font-family-base: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', system-ui, serif; --ifm-heading-font-family: var(--ifm-font-family-base); --ifm-heading-line-height: 1.9; }
+[lang='ar'] { --ifm-heading-font-family: 'Noto Naskh Arabic', 'Geeza Pro', 'Segoe UI', serif; --ifm-heading-line-height: 1.5; }
+:is([lang='zh-Hans'], [lang='ja'], [lang='hi']) { --ifm-heading-font-family: var(--ifm-font-family-base); --ifm-heading-line-height: 1.5; }
+[dir='rtl'] :is(pre, code, kbd) { direction: ltr; unicode-bidi: isolate; }
+/* Chinese and Japanese may break between any two signs: a table's short labels and a heading's words stay whole */
+:is([lang='zh-Hans'], [lang='ja']) :is(th, td:first-child strong) { word-break: keep-all; }
+[lang='zh-Hans'] :is(h1, h2, h3) { word-break: keep-all; overflow-wrap: anywhere; }
+[lang='ja'] :is(h1, h2, h3) { word-break: auto-phrase; }

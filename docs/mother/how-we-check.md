@@ -11,7 +11,7 @@ the National Academies RDA and AI for ages 19–30.
 
 ## The calls we made
 
-- Feeling sick or being sick: its warning signs are shown as urgent, contact your midwife or doctor today. That's a step up from the NHS, which lists them as non-urgent.
+- Feeling sick or being sick: its warning signs are shown as urgent, call your midwife or doctor now. That's a step up from the NHS, which lists them as non-urgent.
 - A high temperature and itchy skin in pregnancy are shown as urgent.
 - Fenugreek leaves (methi) get no food-safety row, because a vegetable portion is already a food amount. Fenugreek seeds do have one.
 - Guava and orange were taken off the low iron list, because the NHS line they rested on is about iron tablets.

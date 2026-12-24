@@ -1,0 +1,144 @@
+{
+  "title": "Eat Thisガイド",
+  "tagline": "Eat Thisが食品をどう選び、数値がどこから来ていて、どう使うのか。",
+  "guideName": "Eat Thisガイド",
+  "shareAlt": "Eat This、その理由も：たんぱく質の食品カード3枚。いちばん、安さでいちばん、少し高くても選びたいもの。それぞれ1食分のグラム数つき。",
+  "nav": {
+    "guide": "ガイド",
+    "get": "Eat Thisを入手",
+    "all": "すべてのアプリ",
+    "language": "言語"
+  },
+  "sidebar": {
+    "mother": "ママと赤ちゃん",
+    "developers": "開発者向け",
+    "whiteLabel": "ホワイトラベルとライセンス",
+    "compare": "ほかのアプリとの比較",
+    "open": "Eat Thisを開く",
+    "plans": "プランと料金"
+  },
+  "footer": {
+    "start": "はじめに",
+    "rank": "順位の決め方",
+    "sources": "出典",
+    "developers": "開発者向け",
+    "whiteLabel": "ホワイトラベル",
+    "changed": "更新履歴",
+    "app": "アプリ",
+    "webApp": "Eat Thisウェブアプリ",
+    "pricing": "料金",
+    "get": "Eat Thisを入手",
+    "more": "Zaionsのほかのプロダクト",
+    "about": "開発者について",
+    "project": "Eat Thisのプロジェクトページ",
+    "privacy": "プライバシー",
+    "terms": "利用規約",
+    "whiteLabelPricing": "ホワイトラベルの料金",
+    "copyright": "Eat This — Zaionsチームが心を込めて開発しています · © {{year}} Eat This. これは提案であり、診断ではありません。"
+  },
+  "feed": {
+    "title": "更新履歴",
+    "description": "Eat Thisガイドの全ページを、更新の新しい順に。最後に変わった日と、1行の要約つきです。同じ一覧をRSSフィードでも購読できます。",
+    "lead": "ガイドの全ページを、更新の新しい順に並べています。<feed>RSSフィード</feed>でも購読できます。",
+    "rss": "Eat Thisのしくみ：4つの入り口、順位、出典、ママと赤ちゃん、アカウント、プラン。"
+  },
+  "apps": {
+    "title": "Eat Thisを入手",
+    "metaTitle": "Eat Thisを入手：ウェブ、Android、ガイド",
+    "description": "Eat Thisを使える場所のすべて。どのブラウザでも開けるウェブアプリ、Google PlayのAndroidアプリ、そして答えの出し方を説明するこのガイドです。",
+    "lead": "Eat Thisは、スマートフォンでもパソコンでもブラウザで動き、Androidアプリもあります。ガイドは隣のタブに開いておくと便利です。",
+    "here": "いま読んでいるページです",
+    "places": {
+      "web": {
+        "name": "Eat Thisウェブアプリ",
+        "title": "ブラウザで",
+        "text": "栄養素、不調、時間帯のどれかを選ぶと、それに合うシンプルな食品が、1食分の数値つきでわかります。",
+        "cta": "Eat Thisを開く"
+      },
+      "android": {
+        "name": "Google Play",
+        "title": "Androidスマートフォンで",
+        "text": "食品も数値も同じで、選んだ時刻にリマインダーが届きます。端末から届くので、オフラインでも動きます。",
+        "cta": "Google Playで入手"
+      },
+      "docs": {
+        "name": "ガイド",
+        "title": "このガイド",
+        "text": "食品の順位の決め方、数値の出典、そして医師に聞くべきなのはどんなときか。",
+        "cta": "ガイドを読む"
+      }
+    }
+  },
+  "eco": {
+    "title": "Zaionsのほかのプロダクト",
+    "bandLead": "Zaionsは、Eat Thisを作っている小さなチームです。ほかにもこんなものを作っています。",
+    "previous": "前のプロダクト",
+    "next": "次のプロダクト",
+    "of": "{{total}}件中{{shown}}",
+    "play": "再生",
+    "pause": "一時停止",
+    "all": "Zaionsのプロダクトをすべて見る",
+    "visit": "{{name}}を開く",
+    "details": "詳しく",
+    "detailsOf": "{{name}}について詳しく",
+    "metaTitle": "Zaionsのほかのプロダクト{{n}}件",
+    "metaDescription": "Zaionsチームが作るほかのプロダクトのすべて。妊娠の記録アプリからLinuxの掃除ツールまで、1行の紹介、説明ページ、サイトとガイドへのリンクつきです。",
+    "lead": "Zaionsは、Eat Thisを作っている小さなチームです。ほかに作っているもののすべてを、何ができて、何はしないのか、どこで使えるのかとともに紹介します。",
+    "showAs": "表示方法",
+    "views": {
+      "grid": "カード",
+      "list": "リスト",
+      "table": "表"
+    },
+    "head": [
+      "プロダクト",
+      "できること",
+      "種類",
+      "リンク"
+    ],
+    "guideOf": "{{name}}のガイド",
+    "back": "Zaionsのプロダクト一覧",
+    "nextOf": "次：{{name}}",
+    "kinds": {
+      "developer": "開発者",
+      "portfolio": "ポートフォリオ",
+      "web-app": "ウェブアプリ",
+      "mobile-app": "Androidアプリ",
+      "package": "開発者向けパッケージ",
+      "desktop-app-cli": "デスクトップとコマンドライン",
+      "browser-extension": "ブラウザ拡張機能",
+      "saas-package": "開発者向けサービス",
+      "wordpress-plugin-saas": "WordPressプラグイン"
+    },
+    "desktop": "デスクトップ版のダウンロード"
+  },
+  "rival": {
+    "status": {
+      "yes": "あり",
+      "no": "なし",
+      "partial": "一部",
+      "not-stated": "確認したページに記載なし"
+    },
+    "notThere": "先方のページに記載なし",
+    "free": "無料",
+    "aMonth": "月{{price}}",
+    "aYear": "年{{price}}",
+    "read": "{{day}}に確認",
+    "intro": "<b>{{name}}：</b>{{what}}<day>{{day}}</day>に{{name}}自身のページで確認しました。料金は変わることがあるため、出典を最後に載せています。",
+    "differTitle": "違い",
+    "whatItDoes": "できること",
+    "costsTitle": "料金",
+    "ourPrice": "Eat This：食品、リスト、比較はすべて、アカウントなしで無料です。Plusとファミリーでは、AIへの質問が増え、1日のプランがつきます。現在の料金は<pricing>料金ページ</pricing>にあります。",
+    "besideTitle": "Eat Thisを{{name}}と一緒に使う",
+    "besideLead": "書き出しも読み込みも要りません。Eat Thisは日記をつけず、アカウントも不要なので、{{name}}はそのまま使い続けられます。",
+    "steps": [
+      "<app>Eat This</app>を開き、ふだんの食事を一度だけ設定します。食事スタイル、除く食品、予算です。<filters>絞り込み</filters>をご覧ください。",
+      "必要なものから始めます。この時間なら「いま」、栄養素なら「とりたい栄養…」、今日の体調からなら「気になる不調…」。<ways>4つの入り口</ways>をご覧ください。",
+      "3つの行を読みます。いちばん、安さでいちばん、少し高くても選びたい。<ranking>順位の決め方</ranking>をご覧ください。",
+      "数値の出典ラベルを押すと、もとになった公的な記録が開きます。<sources>数値の出典</sources>をご覧ください。"
+    ],
+    "checkTitle": "ご自身で確かめる",
+    "checkLead": "ここに書いた{{name}}についての事実は、すべて次のページによるもので、{{day}}に確認しました。",
+    "same": "すべての項目を並べた同じ比較は、こちら：<app>Eat Thisと{{name}}</app>"
+  }
+}

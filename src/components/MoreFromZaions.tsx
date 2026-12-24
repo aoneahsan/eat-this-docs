@@ -1,7 +1,10 @@
 import {useCallback, useEffect, useRef, useState} from 'react';
 import Link from '@docusaurus/Link';
-import {ECOSYSTEM_SECTION, pageOf, visit} from '@site/src/data/ecosystem';
+import site from '@words/site.json';
+import {fill} from '@site/src/words';
+import {ECOSYSTEM_SECTION, lineOf, pageOf, visit} from '@site/src/data/ecosystem';
 
+const {eco} = site;
 const SLIDE_MS = 10_000;
 const TOTAL = ECOSYSTEM_SECTION.length;
 
@@ -60,14 +63,14 @@ export default function MoreFromZaions() {
       <div className="container padding-vert--xl">
         <div className="zaions-band__head">
           <div>
-            <h2 id="eco-title">More from Zaions</h2>
-            <p className="zaions-band__lead">Zaions is the small team behind Eat This. These are some of the other things we make.</p>
+            <h2 id="eco-title">{eco.title}</h2>
+            <p className="zaions-band__lead">{eco.bandLead}</p>
           </div>
           <div className="zaions-band__controls">
-            <button type="button" aria-label="Previous products" onClick={() => move(-1)}><span aria-hidden="true">←</span></button>
-            <span className="zaions-band__count">{seen.to > seen.from ? `${seen.from}–${seen.to}` : seen.from} of {TOTAL}</span>
-            <button type="button" aria-label="Next products" onClick={() => move(1)}><span aria-hidden="true">→</span></button>
-            <button type="button" aria-label={paused ? 'Play' : 'Pause'} style={{visibility: calm ? 'hidden' : undefined}} onClick={() => setPaused((p) => !p)}><span aria-hidden="true">{paused ? '▶' : '❚❚'}</span></button>
+            <button type="button" aria-label={eco.previous} onClick={() => move(-1)}><span aria-hidden="true">←</span></button>
+            <span className="zaions-band__count">{fill(eco.of, {shown: seen.to > seen.from ? `${seen.from}–${seen.to}` : seen.from, total: TOTAL})}</span>
+            <button type="button" aria-label={eco.next} onClick={() => move(1)}><span aria-hidden="true">→</span></button>
+            <button type="button" aria-label={paused ? eco.play : eco.pause} style={{visibility: calm ? 'hidden' : undefined}} onClick={() => setPaused((p) => !p)}><span aria-hidden="true">{paused ? '▶' : '❚❚'}</span></button>
           </div>
         </div>
         <ul ref={track} className="zaions-band__track" onScroll={read} aria-live={paused || calm ? 'polite' : 'off'}>
@@ -75,12 +78,12 @@ export default function MoreFromZaions() {
             <li key={p.id} className="zaions-band__card">
               <img className="eco-mark" src={`/img/ecosystem/${p.id}.svg`} alt="" width={48} height={48} loading="lazy" decoding="async" />
               <p className="zaions-band__name">{p.name}</p>
-              <p className="zaions-band__line">{p.line}</p>
-              <p className="eco-links"><a href={p.liveUrl} target="_blank" rel="noopener">{visit(p)}</a><Link to={pageOf(p)} aria-label={`Details: ${p.name}`}>Details</Link></p>
+              <p className="zaions-band__line">{lineOf(p)}</p>
+              <p className="eco-links"><a href={p.liveUrl} target="_blank" rel="noopener">{visit(p)}</a><Link to={pageOf(p)} aria-label={fill(eco.detailsOf, {name: p.name})}>{eco.details}</Link></p>
             </li>
           ))}
         </ul>
-        <Link className="button button--outline zaions-band__all" to="/ecosystem/">See all products from Zaions</Link>
+        <Link className="button button--outline zaions-band__all" to="/ecosystem/">{eco.all}</Link>
       </div>
     </section>
   );

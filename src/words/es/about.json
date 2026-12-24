@@ -1,0 +1,90 @@
+{
+  "title": "Sobre el desarrollador de Eat This",
+  "description": "Ahsan Mahmood creó Eat This y esta guía en Zaions: por qué lo hizo, la historia con fechas de ambos desde el 9 de noviembre de 2026 y cómo están hechos.",
+  "crumb": "Sobre el desarrollador",
+  "heading": "Hecho por Ahsan Mahmood",
+  "lead": "Ahsan Mahmood, conocido en internet como aoneahsan, creó Eat This y la guía que estás leyendo, porque los datos sencillos sobre la comida ya eran públicos y aun así costaba llegar a ellos entre anuncios, videos cortos y vendedores de suplementos.",
+  "portfolio": "Visitar el portafolio de Ahsan",
+  "zaions": "Zaions, el equipo que lo hace",
+  "visionTitle": "La idea de la que partió",
+  "vision": [
+    "El buen conocimiento sobre la comida ya existe. Lo que Ahsan veía una y otra vez es que la gente no llegaba a él, con las redes sociales y la publicidad amontonadas encima. Quería un solo lugar tranquilo donde encontrarlo.",
+    "Eliges lo que necesitas: más proteína, B12, algo para el estómago hinchado, un bocado a las 4 de la tarde. Eat This te dice los alimentos más sencillos y naturales que lo cumplen, explica por qué en una línea y da el número que importa.",
+    "A partir de ahí profundizas todo lo que quieras, y para eso está esta guía. Cada lista muestra la mejor fuente, la mejor económica y una por la que vale pagar más, filtradas según cómo comes de verdad, y estas páginas explican cómo se obtiene cada una. Sugiere y nunca diagnostica."
+  ],
+  "journeyTitle": "Cómo llegaron hasta aquí Eat This y su guía",
+  "journeyLead": "Cada fecha sale de la propia historia del proyecto: los commits de la aplicación, de esta guía y del material del proyecto, y su registro de decisiones.",
+  "journey": [
+    {
+      "date": "2026-11-09",
+      "text": "Ahsan pide Eat This y empieza ese mismo día, con sus primeras decisiones y un catálogo de alimentos naturales, cada valor con su fuente."
+    },
+    {
+      "date": "2026-11-10",
+      "text": "La aplicación se publica en eatthis.aoneahsan.com y, a su lado, esta guía: las cuatro formas de empezar, la clasificación, los filtros, las fuentes, la evidencia y la seguridad, los recordatorios, los planes y la privacidad, y una página para cada una de otras 11 aplicaciones de comida."
+    },
+    {
+      "date": "2026-11-11",
+      "text": "Mamá y bebé llega a la aplicación y a la guía: etapas y necesidades diarias, seguridad de los alimentos, molestias y afecciones, y cómo se comprobó cada dato."
+    },
+    {
+      "date": "2026-11-12",
+      "text": "Páginas de la guía para tu cuenta, Preguntar y Hablar y el plan del día, y el canal propio de la guía con las páginas que cambian."
+    },
+    {
+      "date": "2026-11-13",
+      "text": "La sección de marca blanca y licencias."
+    },
+    {
+      "date": "2026-11-17",
+      "text": "Plus y Familia ya se pueden pagar en la web."
+    },
+    {
+      "date": "2026-11-19",
+      "text": "Eliminar una cuenta pasa a hacerse por cuenta propia en una sola página de la aplicación, y la guía de la cuenta lo recoge."
+    },
+    {
+      "date": "2026-11-21",
+      "text": "La sección para desarrolladores: claves de acceso, la API, asistentes, webhooks, el calendario y el inicio de sesión en dos pasos."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Se reescribe esta página de inicio para que empiece por lo que necesita quien llega por primera vez, con sus preguntas respondidas a la vista."
+    }
+  ],
+  "builtTitle": "Cómo está hecho",
+  "built": [
+    "La guía es un sitio de Docusaurus publicado en GitHub Pages, y cada página es HTML puro antes de que se ejecute ningún script. La aplicación que describe es React y TypeScript, con Supabase a cargo de las cuentas y los ajustes sincronizados.",
+    "Las reglas que explica la guía son las de la propia aplicación: ningún número sin el registro de su fuente, solo alimentos naturales, las señales de alarma antes que cualquier alimento y la misma línea en cada sugerencia: es una sugerencia, no un diagnóstico. Cuando la aplicación cambia una de ellas, la página de la guía cambia también."
+  ],
+  "moreTitle": "Más de Ahsan y Zaions",
+  "moreLead": "Zaions es el pequeño equipo que dirige Ahsan, y Eat This es uno de sus productos.",
+  "more": [
+    {
+      "label": "Todos los demás productos de Zaions, en una línea cada uno",
+      "href": "/ecosystem/"
+    },
+    {
+      "label": "Los proyectos de Ahsan en aoneahsan.com",
+      "href": "https://aoneahsan.com/projects"
+    },
+    {
+      "label": "La página del proyecto Eat This",
+      "href": "https://aoneahsan.com/projects/com.aoneahsan.eatthis"
+    },
+    {
+      "label": "Zaions",
+      "href": "https://zaions.com"
+    },
+    {
+      "label": "Ahsan en GitHub",
+      "href": "https://github.com/aoneahsan"
+    },
+    {
+      "label": "Ahsan en LinkedIn",
+      "href": "https://www.linkedin.com/in/aoneahsan"
+    }
+  ],
+  "touchTitle": "Cómo escribirnos",
+  "touch": "Un número que parece equivocado, una página de la guía que no coincide con la aplicación o una pregunta sobre tu cuenta: escribe a <mail>aoneahsan@gmail.com</mail>. La <faq>página de preguntas</faq> responde antes las más habituales, y en la <app>aplicación web de Eat This</app> están todas las respuestas."
+}
