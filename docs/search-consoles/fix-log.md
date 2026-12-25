@@ -155,3 +155,10 @@ Expected: slashed form 200, slashless 301, canonical slashed, `ldjson` 1, `ogimg
 - Google sitemap: not sent, no service account
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-25 · seo-submit · docs
+
+- IndexNow: nothing new or changed since the last submission
+- Google sitemap: not sent, no service account
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
