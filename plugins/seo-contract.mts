@@ -63,7 +63,7 @@ export function hiddenWordProblems(html: string): string[] {
 
 /** Visible words of an element's HTML: tags, scripts, styles and svg out. */
 const words = (html: string): number => html.replace(/<(script|style|svg|noscript)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').split(/\s+/).filter(Boolean).length;
-const OWN_HOST = /(^|\.)(aoneahsan\.com|zaions\.com|trizlink\.com)$|^(www\.npmjs\.com|github\.com)$/;
+const OWN_HOST = /(^|\.)(aoneahsan\.com|zaions\.com|trizlink\.com|lifewellapp\.com|playrentparty\.com|nativeupdate\.com|emporacommerce\.com)$|^(www\.npmjs\.com|github\.com)$/;
 
 function htmlFiles(dir: string, base = dir): string[] {
   return readdirSync(dir, {withFileTypes: true}).flatMap((entry) => {
