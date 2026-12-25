@@ -29,8 +29,8 @@
       "id": "native-update",
       "name": "Native Update",
       "category": "saas-package",
-      "liveUrl": "https://nativeupdate.aoneahsan.com",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "liveUrl": "https://nativeupdate.com",
+      "docsUrl": "https://docs.nativeupdate.com",
       "mainOrder": 3,
       "accent": "#0EA5E9",
       "platforms": {
@@ -150,8 +150,8 @@
       "id": "empora",
       "name": "Empora",
       "category": "wordpress-plugin-saas",
-      "liveUrl": "https://empora.aoneahsan.com",
-      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "liveUrl": "https://emporacommerce.com",
+      "docsUrl": "https://docs.emporacommerce.com",
       "mainOrder": 13,
       "accent": "#4f46e5",
       "platforms": {}
