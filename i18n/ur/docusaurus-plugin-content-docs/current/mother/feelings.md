@@ -196,7 +196,7 @@ description: "حمل اور دودھ پلانے کے سولہ موقعے، ہر 
 
 **غذائیں:** کوئی نہیں۔ حمل میں ٹانگوں کے کھچاؤ کے لیے کسی غذا کا اچھا ثبوت نہیں۔ NHS کہتا ہے کہ باقاعدہ ہلکی ورزش، خاص طور پر ٹخنوں اور ٹانگوں کی حرکت، کھچاؤ سے بچا سکتی ہے۔
 
-ماخذ: <a href="https://www.cochrane.org/CD010655/PREG_interventions-leg-cramps-pregnancy" target="_blank" rel="noopener noreferrer nofollow">Cochrane Database of Systematic Reviews 2020، Interventions for leg cramps during pregnancy (انگریزی میں)</a> · <a href="https://www.nhs.uk/pregnancy/common-symptoms/common-health-problems/" target="_blank" rel="noopener noreferrer nofollow">NHS، حمل میں صحت کی عام تکلیفیں</a>
+ماخذ: <a href="https://www.cochrane.org/CD010655/PREG_interventions-leg-cramps-pregnancy" target="_blank" rel="noopener noreferrer nofollow">Cochrane Database of Systematic Reviews 2020،‏ Interventions for leg cramps during pregnancy (انگریزی میں)</a> · <a href="https://www.nhs.uk/pregnancy/common-symptoms/common-health-problems/" target="_blank" rel="noopener noreferrer nofollow">NHS، حمل میں صحت کی عام تکلیفیں</a>
 
 ## کمر درد {#back-pain}
 
@@ -362,6 +362,6 @@ description: "حمل اور دودھ پلانے کے سولہ موقعے، ہر 
 
 - کھجور: کچھ ثبوت۔ چھوٹی آزمائشوں میں آخری ہفتوں میں کھجور کھانے کے ساتھ دردِ زہ کا ابتدائی یا فعال مرحلہ چھوٹا پایا گیا؛ آزمائشوں کا معیار کم سے درمیانہ تھا۔
 
-ماخذ: <a href="https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/" target="_blank" rel="noopener noreferrer nofollow">NHS، حمل میں صحت مند خوراک</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32290818/" target="_blank" rel="noopener noreferrer nofollow">BMC Pregnancy Childbirth 2020، Effects of date fruit on labor and delivery outcomes: a systematic review and meta-analysis (انگریزی میں)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32563673/" target="_blank" rel="noopener noreferrer nofollow">Explore (NY) 2021، The effect of late pregnancy date fruit consumption on delivery progress: a meta-analysis (انگریزی میں)</a>
+ماخذ: <a href="https://www.nhs.uk/pregnancy/keeping-well/have-a-healthy-diet/" target="_blank" rel="noopener noreferrer nofollow">NHS، حمل میں صحت مند خوراک</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32290818/" target="_blank" rel="noopener noreferrer nofollow">BMC Pregnancy Childbirth 2020،‏ Effects of date fruit on labor and delivery outcomes: a systematic review and meta-analysis (انگریزی میں)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/32563673/" target="_blank" rel="noopener noreferrer nofollow">Explore (NY) 2021،‏ The effect of late pregnancy date fruit consumption on delivery progress: a meta-analysis (انگریزی میں)</a>
 
 یہ مشورہ ہے، تشخیص نہیں۔ اپنے ڈاکٹر یا مڈوائف سے پوچھ لیں۔

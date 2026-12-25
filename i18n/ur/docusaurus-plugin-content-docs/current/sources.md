@@ -9,10 +9,10 @@ description: "ہر عدد کہاں سے آیا: 124 غذائیں USDA FoodData C
 
 | کیا | ماخذ |
 |---|---|
-| 124 غذائیں | USDA FoodData Central، SR Legacy (اپریل 2018)، سب کے لیے آزاد |
+| 124 غذائیں | USDA FoodData Central،‏ SR Legacy (اپریل 2018)، سب کے لیے آزاد |
 | آملہ، پنیر، رہو، میتھی کے پتے | Indian Food Composition Tables 2017 (National Institute of Nutrition، حیدرآباد) |
 | آملے کی سرونگ (‎30 g) | PROTA، *Phyllanthus emblica*: کاشت کیے ہوئے پھل کا وزن ‎28–50 g |
-| یومیہ مقداریں | FDA: پروٹین ‎50 g، B12 ‎2.4 µg، وٹامن C ‎90 mg، آئرن ‎18 mg، کیلشیم ‎1,300 mg، میگنیشیم ‎420 mg، فائبر ‎28 g، زنک ‎11 mg، وٹامن D ‎20 µg |
+| یومیہ مقداریں | FDA: پروٹین ‎50 g،‏ B12 ‎2.4 µg، وٹامن C ‎90 mg، آئرن ‎18 mg، کیلشیم ‎1,300 mg، میگنیشیم ‎420 mg، فائبر ‎28 g، زنک ‎11 mg، وٹامن D ‎20 µg |
 | پودوں کا اومیگا 3 | Institute of Medicine (2002) کی مناسب مقدار: مردوں کے لیے دن میں ‎1.6 g، عورتوں کے لیے ‎1.1 g |
 
 ## ایک حساب کر کے دیکھیں: آملہ اور مالٹا {#a-worked-check-amla-against-orange}
