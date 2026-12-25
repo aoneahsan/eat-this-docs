@@ -5,8 +5,8 @@
       "id": "rentparty",
       "name": "Rent Party",
       "category": "web-app",
-      "liveUrl": "https://rentparty.aoneahsan.com",
-      "docsUrl": "https://rentparty-docs.aoneahsan.com",
+      "liveUrl": "https://playrentparty.com",
+      "docsUrl": "https://docs.playrentparty.com",
       "mainOrder": 1,
       "accent": "#861d77",
       "platforms": {
@@ -17,8 +17,8 @@
       "id": "lifewell",
       "name": "LifeWell",
       "category": "web-app",
-      "liveUrl": "https://lifewell.aoneahsan.com",
-      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "liveUrl": "https://lifewellapp.com",
+      "docsUrl": "https://docs.lifewellapp.com",
       "mainOrder": 2,
       "accent": "#14B8A6",
       "platforms": {
