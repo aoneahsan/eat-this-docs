@@ -1,6 +1,6 @@
 /* Eat This docs: the app's Haldi treatment (hue 59) on cream paper. */
 :root {
-  --ifm-color-primary: #a65c0f;
+  --ifm-color-primary: #9c560c;
   --ifm-color-primary-dark: #95530e;
   --ifm-color-primary-darker: #8d4e0d;
   --ifm-color-primary-darkest: #74400b;
@@ -111,3 +111,18 @@ main p > a:not([class*='button'], [class*='card']) {
 :is([lang='zh-Hans'], [lang='ja']) :is(th, td:first-child strong) { word-break: keep-all; }
 [lang='zh-Hans'] :is(h1, h2, h3) { word-break: keep-all; overflow-wrap: anywhere; }
 [lang='ja'] :is(h1, h2, h3) { word-break: auto-phrase; }
+
+/* Every control is at least 44 px to a finger, and a line of reading stays near 70 characters on a wide screen. */
+.navbar__toggle, .navbar-sidebar__close, .navbar button[class*='toggleButton'], .menu__caret { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.navbar__items:not(.navbar__items--right) > .navbar__toggle { flex: none; margin-inline-end: 0.25rem; }
+@media (min-width: 997px) { .navbar__toggle { display: none; } }
+.navbar__brand, .navbar__link, .menu__link, .dropdown__link, .breadcrumbs__link, .footer__link-item, .table-of-contents__link, .button { min-height: 44px; min-width: 44px; align-items: center; }
+.navbar__brand, .navbar__link, .breadcrumbs__link, .footer__link-item, .table-of-contents__link, .button { display: inline-flex; }
+.dropdown__link { display: flex; }
+.button { justify-content: center; }
+.footer__item { margin-top: 0; }
+.eco-links > a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
+main :is(p, li, td, dd) > a:not(.button, .breadcrumbs__link, .table-of-contents__link) { padding-block: 0.7rem; }
+main :is(p, dd, td), main :is(ul, ol):not(.pagination-nav, .breadcrumbs, .table-of-contents) > li, .footer__copyright, .zaions-band__lead, .hero__subtitle { max-width: 60ch; }
+button[class*='tocCollapsibleButton'] { min-height: 44px; }
+.navbar [class*='colorModeToggle'] { width: 44px; height: 44px; }

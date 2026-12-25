@@ -5,8 +5,8 @@
  "runs": {
   "docs-live": {
    "verdict": "GATE SEO: PASS (0 open, 0 waived, 0 not run, 10 waiting on consoles)",
-   "pages": 48,
-   "of": 48,
+   "pages": 500,
+   "of": 720,
    "results": [
     {
      "id": "SEO-01",
@@ -53,8 +53,8 @@
     {
      "id": "SEO-08",
      "severity": "major",
-     "status": "na",
-     "why": "one language"
+     "status": "pass",
+     "count": 0
     },
     {
      "id": "SEO-09",

@@ -157,7 +157,7 @@ const config: Config = {
     colorMode: { respectPrefersColorScheme: true },
     navbar: {
       title: 'Eat This',
-      logo: { alt: 'Eat This', src: 'img/logo.svg', width: 32, height: 32 },
+      logo: { alt: '', src: 'img/logo.svg', width: 32, height: 32 },
       items: [
         { type: 'docSidebar', sidebarId: 'guide', position: 'left', label: words.nav.guide },
         { type: 'dropdown', label: words.nav.get, position: 'right', items: PLACES },

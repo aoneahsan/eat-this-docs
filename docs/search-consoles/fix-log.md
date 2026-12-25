@@ -141,3 +141,10 @@ Expected: slashed form 200, slashless 301, canonical slashed, `ldjson` 1, `ogimg
 - Google sitemap: sc-domain:aoneahsan.com, 204
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-24 · seo-submit · docs
+
+- IndexNow: 673 new or changed addresses in groups of 100, 200
+- Google sitemap: not sent, no service account
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
