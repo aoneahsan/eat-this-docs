@@ -120,7 +120,7 @@ curl -s -X DELETE "$BASE/favourites/FOOD_ID" -H "Authorization: Bearer $EATTHIS_
 | `at_local` | الوقت من اليوم، مثل `13:30` |
 | `slot` | يُستنتج من الوقت: `early-morning` ‏04:00–06:59، و`breakfast` ‏07:00–09:59، و`mid-morning` ‏10:00–11:59، و`lunch` ‏12:00–14:59، و`afternoon` ‏15:00–17:59، و`evening` ‏18:00–20:59، و`late-night` لما بقي |
 | `is_on` | تُبقي `false` الوقت ولا ترسل تذكيرًا، والأوقات الجديدة مفعّلة ما لم ترسل `false` |
-| `created_at`، `updated_at` | متى أُضيف ومتى تغيّر آخر مرة |
+| `created_at`،‏ `updated_at` | متى أُضيف ومتى تغيّر آخر مرة |
 
 يتسع المجاني لـ3 أوقات تذكير، وPlus والعائلة لـ8. والوقت الجديد الذي يتجاوز ذلك يرد بـ `409`.
 
@@ -149,12 +149,12 @@ curl -s -X DELETE "$BASE/reminders/REMINDER_ID" -H "Authorization: Bearer $EATTH
 
 | الحقل | القيم |
 |---|---|
-| `diet` | `everything`، `pescatarian`، `eggetarian`، `vegetarian`، `vegan` |
-| `exclude_allergens` | الأطعمة المستبعدة، أي من `dairy`، `eggs`، `fish`، `gluten`، `peanuts`، `sesame`، `shellfish`، `soy`، `tree-nuts` |
+| `diet` | `everything`،‏ `pescatarian`،‏ `eggetarian`،‏ `vegetarian`،‏ `vegan` |
+| `exclude_allergens` | الأطعمة المستبعدة، أي من `dairy`،‏ `eggs`،‏ `fish`،‏ `gluten`،‏ `peanuts`،‏ `sesame`،‏ `shellfish`،‏ `soy`،‏ `tree-nuts` |
 | `region_code` | أين تشتري الطعام، مثل `PK` |
 | `units` | `metric` أو `us` |
-| `quiet_from`، `quiet_to` | ساعات الهدوء، `HH:MM` |
-| `id`، `updated_at` | للقراءة فقط |
+| `quiet_from`،‏ `quiet_to` | ساعات الهدوء، `HH:MM` |
+| `id`،‏ `updated_at` | للقراءة فقط |
 
 ```bash
 # read: preferences:read (a list of one)

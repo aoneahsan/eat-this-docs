@@ -82,7 +82,7 @@ curl -s "$BASE/favourites?limit=50&sort=created_at&cursor=CURSOR_FROM_META" -H "
 
 ## درخواستوں کی حد {#rate-limits}
 
-ہر جواب میں `RateLimit-Limit`، `RateLimit-Remaining` اور `RateLimit-Reset` (حد کے نئے سرے سے شروع ہونے میں باقی سیکنڈ) ہوتے ہیں، اس حد کے لیے جو سب سے قریب ہو۔ `429` کے ساتھ `Retry-After` بھی آتا ہے۔ ہر کلید ایک منٹ میں 120 درخواستیں کر سکتی ہے؛ ہر فرد دن میں مفت پلان پر 5,000،‏ Plus پر 50,000 اور فیملی پر 100,000، تمام کلیدیں اور اسسٹنٹ ملا کر، اور گنتی UTC کی آدھی رات کو نئے سرے سے شروع ہوتی ہے۔
+ہر جواب میں `RateLimit-Limit`،‏ `RateLimit-Remaining` اور `RateLimit-Reset` (حد کے نئے سرے سے شروع ہونے میں باقی سیکنڈ) ہوتے ہیں، اس حد کے لیے جو سب سے قریب ہو۔ `429` کے ساتھ `Retry-After` بھی آتا ہے۔ ہر کلید ایک منٹ میں 120 درخواستیں کر سکتی ہے؛ ہر فرد دن میں مفت پلان پر 5,000،‏ Plus پر 50,000 اور فیملی پر 100,000، تمام کلیدیں اور اسسٹنٹ ملا کر، اور گنتی UTC کی آدھی رات کو نئے سرے سے شروع ہوتی ہے۔
 
 ## پسندیدہ {#favourites}
 
@@ -118,9 +118,9 @@ Eat This آپ کو کھانے کی یاد کب دلاتا ہے۔ آپ وقت ا�
 |---|---|
 | `id` | یاد دہانی کا وقت |
 | `at_local` | دن کا وقت، جیسے `13:30` |
-| `slot` | وقت سے نکلتا ہے: `early-morning` ‎04:00–06:59، `breakfast` ‎07:00–09:59، `mid-morning` ‎10:00–11:59، `lunch` ‎12:00–14:59، `afternoon` ‎15:00–17:59، `evening` ‎18:00–20:59، `late-night` باقی وقت |
+| `slot` | وقت سے نکلتا ہے: `early-morning` ‎04:00–06:59،‏ `breakfast` ‎07:00–09:59،‏ `mid-morning` ‎10:00–11:59،‏ `lunch` ‎12:00–14:59،‏ `afternoon` ‎15:00–17:59،‏ `evening` ‎18:00–20:59،‏ `late-night` باقی وقت |
 | `is_on` | `false` سے وقت رہتا ہے مگر یاد دہانی نہیں آتی؛ نیا وقت چالو ہوتا ہے، جب تک آپ `false` نہ بھیجیں |
-| `created_at`، `updated_at` | کب شامل ہوا اور آخری بار کب بدلا |
+| `created_at`،‏ `updated_at` | کب شامل ہوا اور آخری بار کب بدلا |
 
 مفت پلان میں یاد دہانی کے 3 اوقات رکھے جا سکتے ہیں، Plus اور فیملی میں 8۔ اس سے آگے نیا وقت بھیجیں تو جواب `409` ہے۔
 
@@ -149,12 +149,12 @@ curl -s -X DELETE "$BASE/reminders/REMINDER_ID" -H "Authorization: Bearer $EATTH
 
 | فیلڈ | قدریں |
 |---|---|
-| `diet` | `everything`، `pescatarian`، `eggetarian`، `vegetarian`، `vegan` |
-| `exclude_allergens` | وہ غذائیں جو آپ نہیں کھاتے، ان میں سے کوئی بھی: `dairy`، `eggs`، `fish`، `gluten`، `peanuts`، `sesame`، `shellfish`، `soy`، `tree-nuts` |
+| `diet` | `everything`،‏ `pescatarian`،‏ `eggetarian`،‏ `vegetarian`،‏ `vegan` |
+| `exclude_allergens` | وہ غذائیں جو آپ نہیں کھاتے، ان میں سے کوئی بھی: `dairy`،‏ `eggs`،‏ `fish`،‏ `gluten`،‏ `peanuts`،‏ `sesame`،‏ `shellfish`،‏ `soy`،‏ `tree-nuts` |
 | `region_code` | آپ غذا کہاں سے خریدتے ہیں، جیسے `PK` |
 | `units` | `metric` یا `us` |
-| `quiet_from`، `quiet_to` | خاموشی کا وقت، `HH:MM` |
-| `id`، `updated_at` | صرف پڑھنے کے لیے |
+| `quiet_from`،‏ `quiet_to` | خاموشی کا وقت، `HH:MM` |
+| `id`،‏ `updated_at` | صرف پڑھنے کے لیے |
 
 ```bash
 # read: preferences:read (a list of one)
@@ -172,9 +172,9 @@ curl -s -X PATCH "$BASE/preferences/PREFERENCES_ID" -H "Authorization: Bearer $E
 
 ان تینوں کے لیے `account:read` چاہیے، اور یہ صرف پڑھے جا سکتے ہیں۔
 
-- **`account`**، ایک ریکارڈ: `plan`، `plan_name`، `plan_source` (`polar`، `admin` یا `referral`)، `plan_ends_at`، `renews`، `limits` (آپ کا پلان کتنے کی اجازت دیتا ہے)، `ai_questions_today`، `ai_questions_per_day`، اور آپ کی دعوتیں: `invites_confirmed`، `invites_pending`، `invites_needed`۔
-- **`plans`**، آپ کا ہر پلان، تازہ ترین پہلے: `plan`، `source`، `starts_at`، `ends_at`، `renews`، `created_at`۔
-- **`ai_usage`**، ہر دن کتنے سوال پوچھے گئے، تازہ ترین پہلے: `day`، `questions`۔ `day.gte` اور `day.lt` سے فلٹر کریں۔
+- **`account`**، ایک ریکارڈ: `plan`،‏ `plan_name`،‏ `plan_source` (`polar`،‏ `admin` یا `referral`)،‏ `plan_ends_at`،‏ `renews`،‏ `limits` (آپ کا پلان کتنے کی اجازت دیتا ہے)،‏ `ai_questions_today`،‏ `ai_questions_per_day`، اور آپ کی دعوتیں: `invites_confirmed`،‏ `invites_pending`،‏ `invites_needed`۔
+- **`plans`**، آپ کا ہر پلان، تازہ ترین پہلے: `plan`،‏ `source`،‏ `starts_at`،‏ `ends_at`،‏ `renews`،‏ `created_at`۔
+- **`ai_usage`**، ہر دن کتنے سوال پوچھے گئے، تازہ ترین پہلے: `day`،‏ `questions`۔ `day.gte` اور `day.lt` سے فلٹر کریں۔
 
 ```bash
 curl -s "$BASE/account" -H "Authorization: Bearer $EATTHIS_KEY"
@@ -189,8 +189,8 @@ curl -s "$BASE/ai_usage/USAGE_ID" -H "Authorization: Bearer $EATTHIS_KEY"
 
 `household:read` کے ساتھ صرف پڑھی جا سکتی ہے، کیونکہ اس میں دوسرے لوگ بھی ہیں: کوئی کلید یا اسسٹنٹ نہ دعوت دے سکتا ہے، نہ شامل ہو سکتا ہے، نہ نکل سکتا ہے۔ کچھ لکھنے پر جواب `405` ہے۔
 
-- **`household`**: `seats`، `members`، `my_role` (`owner` یا `member`)، `created_at`۔
-- **`household_members`**: اس میں شامل ہر فرد، اسی نام سے جو وہ دکھاتا ہے: `household_id`، `display_name`، `role`، `joined_at`۔ ای میل کبھی نہیں۔
+- **`household`**: `seats`،‏ `members`،‏ `my_role` (`owner` یا `member`)،‏ `created_at`۔
+- **`household_members`**: اس میں شامل ہر فرد، اسی نام سے جو وہ دکھاتا ہے: `household_id`،‏ `display_name`،‏ `role`،‏ `joined_at`۔ ای میل کبھی نہیں۔
 
 ```bash
 curl -s "$BASE/household" -H "Authorization: Bearer $EATTHIS_KEY"
@@ -201,7 +201,7 @@ curl -s "$BASE/household_members/MEMBER_ID" -H "Authorization: Bearer $EATTHIS_K
 
 ## یاد دہانی کے دن {#reminder-days}
 
-آپ کی یاد دہانی کے چالو اوقات، ہر دن کا ایک ایونٹ، ایک ہفتہ پہلے سے آٹھ ہفتے آگے تک، آپ کے علاقے کے وقت کے مطابق: `reminder_id`، `title` (جیسے "Breakfast · Eat This")، `starts_at`، `ends_at` (15 منٹ بعد)، `updated_at`۔ اس کے لیے `reminders:read` چاہیے۔ [کیلنڈر فیڈ](./calendar-feed.md) بھی یہی ایونٹ دیتی ہے۔
+آپ کی یاد دہانی کے چالو اوقات، ہر دن کا ایک ایونٹ، ایک ہفتہ پہلے سے آٹھ ہفتے آگے تک، آپ کے علاقے کے وقت کے مطابق: `reminder_id`،‏ `title` (جیسے "Breakfast · Eat This")،‏ `starts_at`،‏ `ends_at` (15 منٹ بعد)،‏ `updated_at`۔ اس کے لیے `reminders:read` چاہیے۔ [کیلنڈر فیڈ](./calendar-feed.md) بھی یہی ایونٹ دیتی ہے۔
 
 ```bash
 curl -s "$BASE/reminder_days?limit=50" -H "Authorization: Bearer $EATTHIS_KEY"
@@ -212,11 +212,11 @@ curl -s "$BASE/reminder_days/REMINDER_DAY_ID" -H "Authorization: Bearer $EATTHIS
 
 غذائیں، غذائی اجزا اور کیفیات عوامی ہیں، اور ہر کلید اور اسسٹنٹ انہیں بغیر نشان کے پڑھ سکتا ہے۔ صرف شائع شدہ غذائیں آتی ہیں، جیسے سائٹ پر۔
 
-- **`foods`**: `slug`، `name`، `food_group`، `diet` (`plant`، `dairy`، `egg`، `fish`، `shellfish`، `meat`)، `allergens`، `prep` (`ready`، `cook`، `soak`، `grind`)، `serving_grams`، `serving_label`۔ `slug.eq` سے فلٹر کریں۔
-- **`nutrients`**: وہ دس غذائی اجزا جو Eat This ناپتا ہے، ہر ایک اپنی `id` (جیسے `magnesium`)، `name`، `unit` اور `daily_value` کے ساتھ۔
-- **`food_nutrients`**: غذا کے 100 گرام میں کوئی جزو کتنا ہے (`per_100g`)، ساتھ وہ عوامی ریکارڈ جہاں سے یہ آیا (`source_ref`، `source_checked_on`)۔ خالی کا مطلب ہے کہ ناپا نہیں گیا۔ `food_id.eq` اور `nutrient_key.eq` سے فلٹر کریں۔
-- **`feelings`**: `slug`، `name`، `nutrients_of_interest`، اور `red_flags`: وہ علامات جن میں غذا نہیں، ڈاکٹر یا ایمرجنسی کی مدد چاہیے، سب سے سنگین پہلے۔
-- **`feeling_foods`**: کسی کیفیت کے لیے بتائی گئی غذائیں، ساتھ `evidence` (`strong`، `some` یا `traditional`)، `basis` اور `citation_refs`۔ `feeling_id.eq` سے فلٹر کریں۔
+- **`foods`**: `slug`،‏ `name`،‏ `food_group`،‏ `diet` (`plant`،‏ `dairy`،‏ `egg`،‏ `fish`،‏ `shellfish`،‏ `meat`)،‏ `allergens`،‏ `prep` (`ready`،‏ `cook`،‏ `soak`،‏ `grind`)،‏ `serving_grams`،‏ `serving_label`۔ `slug.eq` سے فلٹر کریں۔
+- **`nutrients`**: وہ دس غذائی اجزا جو Eat This ناپتا ہے، ہر ایک اپنی `id` (جیسے `magnesium`)،‏ `name`،‏ `unit` اور `daily_value` کے ساتھ۔
+- **`food_nutrients`**: غذا کے 100 گرام میں کوئی جزو کتنا ہے (`per_100g`)، ساتھ وہ عوامی ریکارڈ جہاں سے یہ آیا (`source_ref`،‏ `source_checked_on`)۔ خالی کا مطلب ہے کہ ناپا نہیں گیا۔ `food_id.eq` اور `nutrient_key.eq` سے فلٹر کریں۔
+- **`feelings`**: `slug`،‏ `name`،‏ `nutrients_of_interest`، اور `red_flags`: وہ علامات جن میں غذا نہیں، ڈاکٹر یا ایمرجنسی کی مدد چاہیے، سب سے سنگین پہلے۔
+- **`feeling_foods`**: کسی کیفیت کے لیے بتائی گئی غذائیں، ساتھ `evidence` (`strong`،‏ `some` یا `traditional`)،‏ `basis` اور `citation_refs`۔ `feeling_id.eq` سے فلٹر کریں۔
 
 ```bash
 curl -s "$BASE/foods?slug.eq=almonds" -H "Authorization: Bearer $EATTHIS_KEY"

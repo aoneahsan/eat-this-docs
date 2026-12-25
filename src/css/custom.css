@@ -103,6 +103,8 @@ main p > a:not([class*='button'], [class*='card']) {
 /* Scripts whose letters need more room, in fonts every phone and computer already carries. */
 [lang='hi'] body, [lang='ar'] body { line-height: 1.8; }
 [lang='ur'] body { line-height: 2.2; }
+/* Nastaliq hangs far below its line, and the sidebar cuts each label to its own box */
+[lang='ur'] .menu__link { line-height: 2.2; --ifm-menu-link-padding-vertical: 0.125rem; }
 [lang='ur'] { --ifm-font-family-base: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', system-ui, serif; --ifm-heading-font-family: var(--ifm-font-family-base); --ifm-heading-line-height: 1.9; }
 [lang='ar'] { --ifm-heading-font-family: 'Noto Naskh Arabic', 'Geeza Pro', 'Segoe UI', serif; --ifm-heading-line-height: 1.5; }
 :is([lang='zh-Hans'], [lang='ja'], [lang='hi']) { --ifm-heading-font-family: var(--ifm-font-family-base); --ifm-heading-line-height: 1.5; }

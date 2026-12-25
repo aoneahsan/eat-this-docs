@@ -37,15 +37,15 @@ description: "غذا محفوظ ہو، یاد دہانی کا وقت بدلے ی
 
 | ایونٹ | کب | `data` |
 |---|---|---|
-| `favourite.added` | غذا محفوظ ہوتی ہے | `id` (غذا کی)، `food_slug`، `food_name`، `created_at` |
+| `favourite.added` | غذا محفوظ ہوتی ہے | `id` (غذا کی)،‏ `food_slug`،‏ `food_name`،‏ `created_at` |
 | `favourite.removed` | محفوظ غذا ہٹائی جاتی ہے | وہی |
-| `reminder.created` | وقت شامل ہوتا ہے | `id`، `slot`، `at_local`، `is_on`، `created_at`، `updated_at` |
+| `reminder.created` | وقت شامل ہوتا ہے | `id`،‏ `slot`،‏ `at_local`،‏ `is_on`،‏ `created_at`،‏ `updated_at` |
 | `reminder.updated` | وقت بدلتا ہے، یا چالو یا بند ہوتا ہے | وہی |
 | `reminder.deleted` | وقت ہٹایا جاتا ہے | وہی |
 | `preferences.updated` | خوراک، نہ کھانے والی غذائیں، اکائیاں، علاقہ یا خاموشی کا وقت بدلتا ہے | صرف `id` |
-| `plan.started` | Plus یا فیملی شروع ہوتا ہے | `id`، `plan`، `source`، `starts_at`، `ends_at`، `renews`، `created_at` |
+| `plan.started` | Plus یا فیملی شروع ہوتا ہے | `id`،‏ `plan`،‏ `source`،‏ `starts_at`،‏ `ends_at`،‏ `renews`،‏ `created_at` |
 | `plan.ended` | پلان ختم ہوتا ہے، وقت سے پہلے بھی | وہی |
-| `household.member_joined` | کوئی آپ کی فیملی میں شامل ہوتا ہے | `id` (اس فرد کی)، `household_id`، `display_name`، `role`، `joined_at` |
+| `household.member_joined` | کوئی آپ کی فیملی میں شامل ہوتا ہے | `id` (اس فرد کی)،‏ `household_id`،‏ `display_name`،‏ `role`،‏ `joined_at` |
 | `household.member_left` | کوئی آپ کی فیملی سے نکلتا ہے | وہی |
 | `webhook.test` | آپ **آزمائشی ایونٹ بھیجیں** دباتے ہیں | `{ "message": "Test event" }` |
 
@@ -57,11 +57,11 @@ description: "غذا محفوظ ہو، یاد دہانی کا وقت بدلے ی
 
 | ہیڈر | اس میں کیا ہے |
 |---|---|
-| `webhook-id` | ایونٹ کی id، `msg_…`، ہر دوبارہ کوشش پر وہی |
+| `webhook-id` | ایونٹ کی id،‏ `msg_…`، ہر دوبارہ کوشش پر وہی |
 | `webhook-timestamp` | یہ کوشش کب بھیجی گئی، Unix سیکنڈ میں |
 | `webhook-signature` | `v1,` اور base64 میں HMAC-SHA256؛ سیکرٹ بدلا جا رہا ہو تو دو دستخط، بیچ میں خالی جگہ کے ساتھ |
 
-دستخط `webhook-id`، `.`، `webhook-timestamp`، `.` اور خام مواد کا HMAC-SHA256 ہے، جس کی کلید سیکرٹ کا `whsec_` کے بعد والا حصہ ہے، base64 سے کھولا ہوا۔ اسے مواد سے بالکل اسی حالت میں ملائیں جس میں وہ پہنچا، JSON پارس کرنے سے پہلے، اور جو timestamp پانچ منٹ سے زیادہ آگے یا پیچھے ہو اسے رد کر دیں۔
+دستخط `webhook-id`، `.`،‏ `webhook-timestamp`، `.` اور خام مواد کا HMAC-SHA256 ہے، جس کی کلید سیکرٹ کا `whsec_` کے بعد والا حصہ ہے، base64 سے کھولا ہوا۔ اسے مواد سے بالکل اسی حالت میں ملائیں جس میں وہ پہنچا، JSON پارس کرنے سے پہلے، اور جو timestamp پانچ منٹ سے زیادہ آگے یا پیچھے ہو اسے رد کر دیں۔
 
 ### Node {#node}
 

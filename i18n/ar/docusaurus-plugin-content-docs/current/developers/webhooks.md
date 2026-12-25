@@ -37,15 +37,15 @@ description: "اجعل Eat This يخبر خادمك حين يُحفظ طعام �
 
 | الحدث | متى | `data` |
 |---|---|---|
-| `favourite.added` | حُفظ طعام | `id` (للطعام)، `food_slug`، `food_name`، `created_at` |
+| `favourite.added` | حُفظ طعام | `id` (للطعام)،‏ `food_slug`،‏ `food_name`،‏ `created_at` |
 | `favourite.removed` | أُزيل طعام محفوظ | الحقول نفسها |
-| `reminder.created` | أُضيف وقت | `id`، `slot`، `at_local`، `is_on`، `created_at`، `updated_at` |
+| `reminder.created` | أُضيف وقت | `id`،‏ `slot`،‏ `at_local`،‏ `is_on`،‏ `created_at`،‏ `updated_at` |
 | `reminder.updated` | نُقل وقت أو شُغّل أو أُوقف | الحقول نفسها |
 | `reminder.deleted` | أُزيل وقت | الحقول نفسها |
 | `preferences.updated` | تغيّر النظام الغذائي أو الأطعمة المستبعدة أو الوحدات أو المنطقة أو ساعات الهدوء | `id` فقط |
-| `plan.started` | بدأت خطة Plus أو العائلة | `id`، `plan`، `source`، `starts_at`، `ends_at`، `renews`، `created_at` |
+| `plan.started` | بدأت خطة Plus أو العائلة | `id`،‏ `plan`،‏ `source`،‏ `starts_at`،‏ `ends_at`،‏ `renews`،‏ `created_at` |
 | `plan.ended` | انتهت خطة، ولو قبل موعدها | الحقول نفسها |
-| `household.member_joined` | انضم شخص إلى عائلتك | `id` (للشخص)، `household_id`، `display_name`، `role`، `joined_at` |
+| `household.member_joined` | انضم شخص إلى عائلتك | `id` (للشخص)،‏ `household_id`،‏ `display_name`،‏ `role`،‏ `joined_at` |
 | `household.member_left` | غادر شخص عائلتك | الحقول نفسها |
 | `webhook.test` | ضغطت **إرسال حدث تجريبي** | `{ "message": "Test event" }` |
 
