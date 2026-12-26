@@ -6,7 +6,7 @@
  *
  * It only adds. A tag, JSON-LD type or file the build already makes is left as it is, except that the app node
  * takes its description and missing fields from the facts file. Visible words are never added here: they belong
- * in the product's own pages. The same file in every Zaions site, version 1.1.5.
+ * in the product's own pages. The same file in every Zaions site, version 1.1.7.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -98,11 +98,13 @@ function trail(page) {
   return items.length > 1 ? { '@type': 'BreadcrumbList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, ...it })) } : null;
 }
 
-const FAQ_HEADING = /^(faq|frequently asked questions|questions)\b|questions people ask|common questions/i;
+/* A questions section in any of the ten languages (1.1.6). */
+const FAQ_HEADING = /^(faq|frequently asked questions|questions)\b|questions people ask|common questions|الأسئلة (المتكررة|الشائعة)|preguntas frecuentes|questions fréquentes|foire aux questions|अक्सर पूछे जाने वाले (सवाल|प्रश्न)|よくある(ご)?質問|perguntas frequentes|част(ые|о задаваемые) вопросы|اکثر پوچھے (گئے|جانے والے) سوالات|常见问题/i;
 
 /** Questions and answers a visible questions section already shows, word for word; null when there are none. */
 function questions(html) {
-  const flat = html.replace(/<a\b[^>]*hash-link[^>]*>[\s\S]*?<\/a>/gi, '').replace(/<(script|style|svg|nav|footer)\b[\s\S]*?<\/\1>/gi, '');
+  /* A note for screen readers inside an answer ("opens in a new tab") is part of the link, not of the answer (1.1.7). */
+  const flat = html.replace(/<a\b[^>]*hash-link[^>]*>[\s\S]*?<\/a>/gi, '').replace(/<span\b[^>]*class=["']?[^"'>]*\b(?:sr-only|visually-hidden|visuallyhidden)\b[^>]*>[\s\S]*?<\/span>/gi, '').replace(/<(script|style|svg|nav|footer)\b[\s\S]*?<\/\1>/gi, '');
   /* Every heading that reads like a questions section is tried in order; the first that holds questions wins. A page can
      open a section called "Questions worth asking back." that holds none before its real "Questions." (1.1.1). */
   for (const open of [...flat.matchAll(/<h([1-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].filter((m) => FAQ_HEADING.test(words(m[2])))) {
@@ -122,7 +124,7 @@ function sectionQuestions(flat, open) {
     ...section.matchAll(/<summary\b[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/gi),
     ...section.matchAll(/<h[2-5]\b[^>]*>([\s\S]*?)<\/h[2-5]>([\s\S]*?)(?=<h[1-5]\b|$)/gi),
     ...section.matchAll(/<(?:p|dt)\b[^>]*>\s*(?:<strong>)?([^<]*\?)(?:<\/strong>)?\s*(?:<\/p>|<\/dt>|<br\s*\/?>)([\s\S]*?)(?=<(?:p|dt)\b[^>]*>\s*(?:<strong>)?[^<]*\?|$)/gi),
-  ].map((m) => ({ name: words(m[1]), text: words(m[2]).replace(/[ \t\r\n]+([,.?!;:)])/g, '$1') })).filter((q) => q.name.endsWith('?') && q.text);
+  ].map((m) => ({ name: words(m[1]), text: words(m[2]).replace(/[ \t\r\n]+([,.?!;:)])/g, '$1') })).filter((q) => /[?؟？]$|か$/.test(q.name) && q.text);
   return found.filter((q, i) => found.findIndex((o) => o.name === q.name) === i);
 }
 
