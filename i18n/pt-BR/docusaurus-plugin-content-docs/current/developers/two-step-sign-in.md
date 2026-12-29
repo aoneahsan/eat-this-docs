@@ -1,6 +1,6 @@
 ---
 title: "Login em duas etapas"
-description: "Ative o login em duas etapas do Eat This com um aplicativo autenticador, guarde dez códigos de recuperação, lembre o navegador por 7 dias e volte se perder o celular."
+description: "Ative o login em duas etapas do Eat This com um aplicativo autenticador, guarde dez códigos de recuperação, lembre o navegador por 30 dias e volte se perder o celular."
 ---
 
 # Login em duas etapas
@@ -24,7 +24,7 @@ Cada código funciona uma vez, no lugar dos seis dígitos. Em Configurações �
 
 ## Lembrar um navegador {#remembering-a-browser}
 
-Depois de um código, marque **Lembrar este navegador por 7 dias**, e esse navegador entra só com o Google até a data mostrada. Marque só no seu próprio celular ou computador. Os 7 dias contam a partir desse login e não aumentam com as visitas. Mostrar uma chave ou um segredo, mudar o login em duas etapas e abrir as telas de administração continuam pedindo um código.
+Depois de um código, marque **Lembrar este navegador por 30 dias**, e esse navegador entra só com o Google até a data mostrada. Marque só no seu próprio celular ou computador. Os 30 dias contam a partir desse login e não aumentam com as visitas. Mostrar uma chave ou um segredo, mudar o login em duas etapas e abrir as telas de administração continuam pedindo um código.
 
 Configurações → Segurança lista cada navegador lembrado, marca aquele em que você está e deixa você **Esquecer** um ou **Esquecer todos os navegadores**. Ao sair, o navegador de onde você sai é esquecido. Desativar o login em duas etapas esquece todos.
 

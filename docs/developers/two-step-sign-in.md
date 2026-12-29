@@ -1,6 +1,6 @@
 ---
 title: Two-step sign-in
-description: Turn on two-step sign-in for Eat This with an authenticator app, keep ten recovery codes, trust your browser for 7 days, and get back in if you lose your phone.
+description: Turn on two-step sign-in for Eat This with an authenticator app, keep ten recovery codes, trust your browser for 30 days, and get back in if you lose your phone.
 ---
 
 # Two-step sign-in
@@ -32,8 +32,8 @@ the old ones stop working at once. Keep them somewhere other than your phone. We
 
 ## Remembering a browser
 
-After a code, tick **Remember this browser for 7 days** and that browser signs in with Google alone until the date
-shown. Only tick it on your own phone or computer. The 7 days run from that sign-in and aren't extended by visits.
+After a code, tick **Remember this browser for 30 days** and that browser signs in with Google alone until the date
+shown. Only tick it on your own phone or computer. The 30 days run from that sign-in and aren't extended by visits.
 Showing a key or secret, changing two-step sign-in, and admin screens still ask for a code.
 
 Settings → Security lists every remembered browser, marks the one you're on, and lets you **Forget** one or **Forget

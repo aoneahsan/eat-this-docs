@@ -1,6 +1,6 @@
 ---
 title: "Connexion en deux étapes"
-description: "Activez la connexion en deux étapes avec une appli d'authentification, gardez dix codes de secours, mémorisez un navigateur 7 jours, et gérez un téléphone perdu."
+description: "Activez la connexion en deux étapes avec une appli d'authentification, gardez dix codes de secours, mémorisez un navigateur 30 jours, et gérez un téléphone perdu."
 ---
 
 # Connexion en deux étapes
@@ -24,7 +24,7 @@ Chaque code sert une seule fois, à la place des six chiffres. Réglages → Sé
 
 ## Mémoriser un navigateur {#remembering-a-browser}
 
-Après un code, cochez **Mémoriser ce navigateur pendant 7 jours** et ce navigateur se connecte avec Google seul jusqu'à la date affichée. À cocher seulement sur votre propre téléphone ou ordinateur. Les 7 jours courent à partir de cette connexion et vos visites ne les prolongent pas. Afficher une clé ou un secret, modifier la connexion en deux étapes et ouvrir les écrans d'administration demandent toujours un code.
+Après un code, cochez **Mémoriser ce navigateur pendant 30 jours** et ce navigateur se connecte avec Google seul jusqu'à la date affichée. À cocher seulement sur votre propre téléphone ou ordinateur. Les 30 jours courent à partir de cette connexion et vos visites ne les prolongent pas. Afficher une clé ou un secret, modifier la connexion en deux étapes et ouvrir les écrans d'administration demandent toujours un code.
 
 Réglages → Sécurité liste tous les navigateurs mémorisés, signale celui que vous utilisez, et vous laisse en **Oublier** un ou **Oublier tous les navigateurs**. Se déconnecter fait oublier le navigateur que vous quittez. Désactiver la connexion en deux étapes les fait tous oublier.
 
