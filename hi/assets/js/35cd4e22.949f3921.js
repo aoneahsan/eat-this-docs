@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunkeat_this_docs||=[]).push([[6127],{9742(s){s.exports={id:"trizlink"}}}]);

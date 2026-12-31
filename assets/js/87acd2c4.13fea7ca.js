@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkeat_this_docs)?globalThis.webpackChunkeat_this_docs:globalThis.webpackChunkeat_this_docs=[]).push([[1431],{8315(s){s.exports=JSON.parse('{"id":"pregnancypal"}')}}]);
