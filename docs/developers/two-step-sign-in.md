@@ -34,7 +34,7 @@ the old ones stop working at once. Keep them somewhere other than your phone. We
 
 After a code, tick **Remember this browser for 30 days** and that browser signs in with Google alone until the date
 shown. Only tick it on your own phone or computer. The 30 days run from that sign-in and aren't extended by visits.
-Showing a key or secret, changing two-step sign-in, and admin screens still ask for a code.
+Showing a key or secret and changing two-step sign-in still ask for a code.
 
 Settings → Security lists every remembered browser, marks the one you're on, and lets you **Forget** one or **Forget
 every browser**. Signing out forgets the browser you sign out of. Turning two-step sign-in off forgets them all.

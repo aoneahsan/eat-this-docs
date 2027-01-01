@@ -24,7 +24,7 @@ Cada código funciona uma vez, no lugar dos seis dígitos. Em Configurações �
 
 ## Lembrar um navegador {#remembering-a-browser}
 
-Depois de um código, marque **Lembrar este navegador por 30 dias**, e esse navegador entra só com o Google até a data mostrada. Marque só no seu próprio celular ou computador. Os 30 dias contam a partir desse login e não aumentam com as visitas. Mostrar uma chave ou um segredo, mudar o login em duas etapas e abrir as telas de administração continuam pedindo um código.
+Depois de um código, marque **Lembrar este navegador por 30 dias**, e esse navegador entra só com o Google até a data mostrada. Marque só no seu próprio celular ou computador. Os 30 dias contam a partir desse login e não aumentam com as visitas. Mostrar uma chave ou um segredo e mudar o login em duas etapas continuam pedindo um código.
 
 Configurações → Segurança lista cada navegador lembrado, marca aquele em que você está e deixa você **Esquecer** um ou **Esquecer todos os navegadores**. Ao sair, o navegador de onde você sai é esquecido. Desativar o login em duas etapas esquece todos.
 

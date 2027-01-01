@@ -34,7 +34,7 @@ los anteriores dejan de funcionar al instante. Guárdalos en un lugar que no sea
 
 Después de un código, marca **Recordar este navegador 30 días** y ese navegador inicia sesión solo con Google hasta la fecha
 que se muestra. Márcalo solo en tu propio teléfono o computadora. Los 30 días cuentan desde ese inicio de sesión, y las visitas no los alargan.
-Mostrar una clave o un secreto, cambiar el inicio de sesión en dos pasos y las pantallas de administración siguen pidiendo un código.
+Mostrar una clave o un secreto y cambiar el inicio de sesión en dos pasos siguen pidiendo un código.
 
 Ajustes → Seguridad muestra todos los navegadores recordados, señala el que estás usando y te deja **Olvidar** uno u **Olvidar
 todos los navegadores**. Al cerrar sesión se olvida el navegador en el que la cierras. Al desactivar el inicio de sesión en dos pasos se olvidan todos.
