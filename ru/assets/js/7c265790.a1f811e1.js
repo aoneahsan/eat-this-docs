@@ -1,1 +1,0 @@
-"use strict";(Array.isArray(globalThis.webpackChunkeat_this_docs)?globalThis.webpackChunkeat_this_docs:globalThis.webpackChunkeat_this_docs=[]).push([[9122],{7805(s){s.exports=JSON.parse('{"name":"eatthis-guide-feed","id":"default"}')}}]);

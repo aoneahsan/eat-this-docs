@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkeat_this_docs||=[]).push([[672],{9602(s){s.exports=JSON.parse('{"name":"eatthis-product-pages","id":"default"}')}}]);
