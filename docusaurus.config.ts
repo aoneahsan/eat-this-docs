@@ -33,7 +33,7 @@ interface FeedItem { title: string; description: string; url: string; path: stri
 /** Every guide page, newest change first: its title, description and the date git last changed it (truthful). */
 function guideItems(): FeedItem[] {
   const walk = (d: string): string[] => readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : /\.mdx?$/.test(e.name) ? [join(d, e.name)] : []));
-  return walk('docs').filter((f) => !f.includes('search-consoles')).map((source) => {
+  return walk('docs').filter((f) => !f.includes('search-consoles') && !f.endsWith('PACKAGES.md')).map((source) => {
     const translated = source.split(sep).join('/').replace(/^docs\//, `i18n/${LANG}/docusaurus-plugin-content-docs/current/`);
     const f = LANG !== 'en' && existsSync(translated) ? translated : source;
     const text = readFileSync(f, 'utf8');
@@ -115,8 +115,8 @@ const config: Config = {
           routeBasePath: 'guide',
           sidebarPath: './sidebars.ts',
           // `exclude` replaces the plugin defaults, so they are restated. docs/search-consoles/ is the fleet's
-          // fixed-path record of search-console work (fix-log.md), never a page.
-          exclude: ['**/_*.{js,jsx,ts,tsx,md,mdx}', '**/_*/**', '**/*.test.{js,jsx,ts,tsx}', '**/__tests__/**', 'search-consoles/**'],
+          // fixed-path record of search-console work (fix-log.md) and docs/PACKAGES.md the package list, never pages.
+          exclude: ['**/_*.{js,jsx,ts,tsx,md,mdx}', '**/_*/**', '**/*.test.{js,jsx,ts,tsx}', '**/__tests__/**', 'search-consoles/**', 'PACKAGES.md'],
         },
         blog: false,
         theme: { customCss: './src/css/custom.css' },

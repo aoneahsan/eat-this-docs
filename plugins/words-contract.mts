@@ -16,7 +16,7 @@ const PERSONAL = /^\/(?:account|ask|developers|favourites|plan|reminders|setting
 const json = (file: string): unknown => JSON.parse(readFileSync(file, 'utf8'));
 
 function pages(dir: string, base = dir): string[] {
-  return readdirSync(dir, {withFileTypes: true}).flatMap((e) => (e.isDirectory() ? (e.name === 'search-consoles' ? [] : pages(path.join(dir, e.name), base)) : /\.mdx?$/.test(e.name) ? [path.relative(base, path.join(dir, e.name))] : []));
+  return readdirSync(dir, {withFileTypes: true}).flatMap((e) => (e.isDirectory() ? (e.name === 'search-consoles' ? [] : pages(path.join(dir, e.name), base)) : /\.mdx?$/.test(e.name) && e.name !== 'PACKAGES.md' ? [path.relative(base, path.join(dir, e.name))] : []));
 }
 
 const fences = (s: string): string[] => [...s.matchAll(/^\s*```[\s\S]*?^\s*```/gm)].map((m) => m[0]);
